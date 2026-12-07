@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RRB PO Mains &amp; RBI Grade A — MCQ Practice Hub</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .fade-in {
+      animation: fadeIn 180ms ease-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.35); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(148, 163, 184, 0.6); }
+
+    .zen-active #mainHeader { display: none; }
+    .zen-active #quizSidebar { display: none !important; }
+    .zen-active #quizGrid {
+      grid-template-columns: minmax(0, 1fr) !important;
+      max-width: 50rem;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-200">
+
+  <!-- Minimal Sticky Header -->
+  <header id="mainHeader" class="sticky top-0 z-30 bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
+      <!-- Brand / Back to Home -->
+      <button id="brandBtn" type="button" class="flex items-center gap-2.5 text-left focus:outline-none group">
+        <div class="w-8 h-8 rounded-lg bg-indigo-600 text-white flex items-center justify-center font-bold text-xs tracking-wide shadow-sm group-hover:bg-indigo-700 transition-colors">
+          MCQ
+        </div>
+        <div class="leading-tight">
+          <div class="text-sm font-semibold tracking-tight text-slate-900 dark:text-white">RRB &amp; RBI Exam Hub</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400">Mains &amp; Grade A Practice</div>
+        </div>
+      </button>
+
+      <!-- Active Quiz Controls (hidden on Home) -->
+      <div id="quizHeaderControls" class="hidden items-center gap-1.5 sm:gap-2">
+        <button id="backHomeBtn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors flex items-center gap-1">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span>Home</span>
+        </button>
+        <div class="flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 rounded-lg text-xs font-medium">
+          <button id="modePracticeBtn" type="button" class="px-2.5 py-1 rounded-md transition-colors">Practice</button>
+          <button id="modeTestBtn" type="button" class="px-2.5 py-1 rounded-md transition-colors">Test</button>
+        </div>
+        <span id="timerBadge" class="hidden px-2.5 py-1 rounded-lg bg-amber-50 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800/60 text-xs font-semibold tabular-nums">
+          00:00
+        </span>
+      </div>
+
+      <!-- Right Utility Buttons -->
+      <div class="flex items-center gap-1.5">
+        <button id="zenToggleBtn" type="button" title="Toggle Distraction-Free Focus Mode (Z)" class="hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle Focus Mode">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4" />
+          </svg>
+        </button>
+        <button id="themeToggleBtn" type="button" title="Toggle Dark/Light Theme" class="p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle Theme">
+          <svg class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M7.05 16.95l-1.414 1.414m12.728 0l-1.414-1.414M7.05 7.05L5.636 5.636M12 8a4 4 0 100 8 4 4 0 000-8z" />
+          </svg>
+          <svg class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Floating Exit Zen Button -->
+  <button id="exitZenBtn" type="button" class="hidden fixed top-3 right-4 z-50 px-3 py-1.5 rounded-full bg-slate-900/90 dark:bg-white/90 text-white dark:text-slate-900 text-xs font-semibold shadow-lg hover:opacity-95 transition-opacity">
+    Exit Focus (Z)
+  </button>
+
+  <!-- ==================== HOME VIEW (EXACTLY 5 CARDS) ==================== -->
+  <main id="homeView" class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 fade-in">
+    <div class="mb-8 text-center sm:text-left">
+      <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+        Select a Practice Module
+      </h1>
+      <p class="mt-1.5 text-sm text-slate-500 dark:text-slate-400">
+        RRB PO Mains &amp; RBI Grade A — Current Affairs, Banking Awareness, and Computer Knowledge.
+      </p>
+    </div>
+
+    <!-- 5 Module Cards Grid -->
+    <div id="cardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+      <!-- Card 1: September 2026 (1.json) -->
+      <button type="button" data-module="1" class="module-card group text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-indigo-400 dark:hover:border-indigo-500 transition-all flex flex-col justify-between min-h-[188px]">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 text-indigo-700 dark:bg-indigo-950/70 dark:text-indigo-300">
+              Monthly CA • 01
+            </span>
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">1.json</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
+            September 2026 Current Affairs
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            Weekly &amp; monthly current affairs from 31 Aug to 3 Oct 2026 with merged key facts.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium">
+          <span id="stat-1" class="text-slate-500 dark:text-slate-400">Start Practice</span>
+          <span class="text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition-transform">Open &rarr;</span>
+        </div>
+      </button>
+
+      <!-- Card 2: October 2026 (2.json) -->
+      <button type="button" data-module="2" class="module-card group text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-emerald-400 dark:hover:border-emerald-500 transition-all flex flex-col justify-between min-h-[188px]">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-700 dark:bg-emerald-950/70 dark:text-emerald-300">
+              Monthly CA • 02
+            </span>
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">2.json</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
+            October 2026 Current Affairs
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            Complete October 2026 coverage including Nobel Prizes, RBI norms, Asian Games &amp; schemes.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium">
+          <span id="stat-2" class="text-slate-500 dark:text-slate-400">Start Practice</span>
+          <span class="text-emerald-600 dark:text-emerald-400 group-hover:translate-x-0.5 transition-transform">Open &rarr;</span>
+        </div>
+      </button>
+
+      <!-- Card 3: November & Dec Week 1 (3.json) -->
+      <button type="button" data-module="3" class="module-card group text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-sky-400 dark:hover:border-sky-500 transition-all flex flex-col justify-between min-h-[188px]">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-sky-50 text-sky-700 dark:bg-sky-950/70 dark:text-sky-300">
+              Monthly CA • 03
+            </span>
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">3.json</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition-colors">
+            Nov &amp; Dec Week 1 Current Affairs
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            November to 5 December 2026 updates: 64th MPC, HDR 2026, UCB/SFB norms &amp; Cabinet packages.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium">
+          <span id="stat-3" class="text-slate-500 dark:text-slate-400">Start Practice</span>
+          <span class="text-sky-600 dark:text-sky-400 group-hover:translate-x-0.5 transition-transform">Open &rarr;</span>
+        </div>
+      </button>
+
+      <!-- Card 4: Banking Awareness, Schemes & Officials (4.json) -->
+      <button type="button" data-module="4" class="module-card group text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-amber-400 dark:hover:border-amber-500 transition-all flex flex-col justify-between min-h-[188px]">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-amber-50 text-amber-700 dark:bg-amber-950/70 dark:text-amber-300">
+              Banking &amp; PIB • 04
+            </span>
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">4.json</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors">
+            Banking, Schemes &amp; Officials
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            RBI/SEBI regulations, flagship PIB government schemes, and key officials holding important posts.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium">
+          <span id="stat-4" class="text-slate-500 dark:text-slate-400">Start Practice</span>
+          <span class="text-amber-600 dark:text-amber-400 group-hover:translate-x-0.5 transition-transform">Open &rarr;</span>
+        </div>
+      </button>
+
+      <!-- Card 5: Computer Knowledge Mock (computer_mcq.html) -->
+      <button type="button" id="computerCardBtn" class="group text-left bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 shadow-sm hover:shadow-md hover:border-violet-400 dark:hover:border-violet-500 transition-all flex flex-col justify-between min-h-[188px]">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-violet-50 text-violet-700 dark:bg-violet-950/70 dark:text-violet-300">
+              Computer CBT • 05
+            </span>
+            <span class="text-[11px] font-mono text-slate-400 dark:text-slate-500">computer_mcq.html</span>
+          </div>
+          <h2 class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white group-hover:text-violet-600 dark:group-hover:text-violet-400 transition-colors">
+            Computer Knowledge (500 MCQs)
+          </h2>
+          <p class="mt-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+            Dedicated IBPS RRB PO &amp; Clerk Mains 500-question Computer Awareness CBT platform.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-medium">
+          <span class="text-slate-500 dark:text-slate-400">Standalone Mock</span>
+          <span class="text-violet-600 dark:text-violet-400 group-hover:translate-x-0.5 transition-transform">Launch &rarr;</span>
+        </div>
+      </button>
+    </div>
+  </main>
+
+  <!-- ==================== QUIZ / PRACTICE VIEW ==================== -->
+  <section id="quizView" class="hidden flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-5 sm:py-6 fade-in">
+    <!-- Loading State -->
+    <div id="loadingBox" class="hidden py-16 text-center">
+      <div class="inline-block w-8 h-8 border-2 border-indigo-600 border-t-transparent rounded-full animate-spin"></div>
+      <p id="loadingText" class="mt-3 text-sm text-slate-500 dark:text-slate-400">Loading questions...</p>
+    </div>
+
+    <!-- Fallback / File Missing State (for local testing or before GitHub upload) -->
+    <div id="fallbackBox" class="hidden max-w-lg mx-auto my-8 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm text-center">
+      <div class="w-11 h-11 mx-auto rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-3">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4c-.77-1.33-2.69-1.33-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z" />
+        </svg>
+      </div>
+      <h3 id="fallbackTitle" class="text-base font-semibold text-slate-900 dark:text-white">Could not auto-load JSON file</h3>
+      <p id="fallbackDesc" class="mt-1.5 text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+        When hosted on GitHub Pages with 1.json–4.json in the same folder, this loads automatically. You can test right now by picking a local JSON/TXT file or loading sample questions.
+      </p>
+      <div class="mt-5 flex flex-wrap items-center justify-center gap-2.5">
+        <label class="cursor-pointer px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-medium transition-colors">
+          Load Local JSON / TXT
+          <input id="localFileInput" type="file" accept=".json,.txt" class="hidden" />
+        </label>
+        <button id="loadSampleBtn" type="button" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs sm:text-sm font-medium transition-colors">
+          Try Sample Questions
+        </button>
+      </div>
+    </div>
+
+    <!-- Active Quiz Workspace -->
+    <div id="quizWorkspace" class="hidden">
+      <!-- Top Filter & Progress Bar -->
+      <div class="mb-4 flex flex-wrap items-center justify-between gap-2.5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl px-3.5 py-2.5">
+        <div class="min-w-0">
+          <div id="activeSectionTitle" class="text-sm font-semibold text-slate-900 dark:text-white truncate">Section Title</div>
+          <div id="activeSectionMeta" class="text-[11px] text-slate-500 dark:text-slate-400">0 Questions</div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <select id="categoryFilter" aria-label="Filter by Category" class="text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="ALL">All Categories</option>
+          </select>
+          <button id="bookmarkFilterBtn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            Saved (0)
+          </button>
+          <button id="resetProgressBtn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-medium text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
+            Reset
+          </button>
+        </div>
+      </div>
+
+      <!-- Two-Column Grid: Question + Palette -->
+      <div id="quizGrid" class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_270px] gap-5 items-start">
+        <!-- Main Question Column -->
+        <div class="space-y-4">
+          <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm">
+            <!-- Meta Badges Row -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span id="qCounterBadge" class="px-2.5 py-0.5 rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 text-xs font-semibold">Q 1 / 1</span>
+                <span id="qCategoryBadge" class="px-2.5 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-medium">Category</span>
+                <span id="qDifficultyBadge" class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-[11px] font-medium">Hard</span>
+              </div>
+              <button id="bookmarkBtn" type="button" class="px-2.5 py-1 rounded-lg text-xs font-medium border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors flex items-center gap-1">
+                <span id="bookmarkIcon">&#9734;</span>
+                <span id="bookmarkLabel">Save</span>
+              </button>
+            </div>
+
+            <!-- Topic Subtitle -->
+            <div id="qTopic" class="text-xs font-medium text-indigo-600 dark:text-indigo-400 mb-2"></div>
+
+            <!-- Question Stem -->
+            <div id="qStem" class="text-sm sm:text-base font-medium text-slate-900 dark:text-slate-100 leading-relaxed whitespace-pre-line mb-5"></div>
+
+            <!-- Options Container -->
+            <div id="optionsList" class="space-y-2.5"></div>
+
+            <!-- Bottom Nav Actions -->
+            <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <button id="prevBtn" type="button" class="px-3.5 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 transition-colors">
+                  &larr; Prev
+                </button>
+                <button id="clearChoiceBtn" type="button" class="px-3 py-2 rounded-xl text-xs font-medium text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+                  Clear
+                </button>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="submitTestBtn" type="button" class="hidden px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors">
+                  Submit Test
+                </button>
+                <button id="nextBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold disabled:opacity-40 transition-colors">
+                  Next &rarr;
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Explanation & Key Facts Panel -->
+          <div id="explanationCard" class="hidden bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-6 shadow-sm fade-in">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span id="answerStatusPill" class="px-2.5 py-0.5 rounded-full text-xs font-semibold"></span>
+              <span id="correctAnsBadge" class="text-xs font-semibold text-slate-600 dark:text-slate-300"></span>
+            </div>
+            <p id="qExplanation" class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed"></p>
+
+            <div id="keyFactsWrap" class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800">
+              <div class="text-xs font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 mb-2">
+                Key Exam Facts
+              </div>
+              <ul id="keyFactsList" class="space-y-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300 list-disc pl-4"></ul>
+            </div>
+
+            <div id="sourcesWrap" class="mt-3 pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-1.5"></div>
+          </div>
+        </div>
+
+        <!-- Right Sidebar: Stats & Question Palette -->
+        <aside id="quizSidebar" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 shadow-sm lg:sticky lg:top-20">
+          <!-- Mini Stats -->
+          <div class="grid grid-cols-3 gap-2 mb-4 text-center">
+            <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-2">
+              <div id="statAttempted" class="text-sm font-bold text-slate-900 dark:text-white">0</div>
+              <div class="text-[10px] text-slate-500 dark:text-slate-400">Done</div>
+            </div>
+            <div class="rounded-xl bg-emerald-50 dark:bg-emerald-950/50 p-2">
+              <div id="statCorrect" class="text-sm font-bold text-emerald-700 dark:text-emerald-400">0</div>
+              <div class="text-[10px] text-emerald-600 dark:text-emerald-400">Correct</div>
+            </div>
+            <div class="rounded-xl bg-rose-50 dark:bg-rose-950/50 p-2">
+              <div id="statWrong" class="text-sm font-bold text-rose-700 dark:text-rose-400">0</div>
+              <div class="text-[10px] text-rose-600 dark:text-rose-400">Wrong</div>
+            </div>
+          </div>
+
+          <div class="text-xs font-semibold text-slate-700 dark:text-slate-300 mb-2.5 flex items-center justify-between">
+            <span>Question Palette</span>
+            <span class="text-[10px] font-normal text-slate-400">Keys: A-D, &larr;/&rarr;, Z</span>
+          </div>
+
+          <div id="paletteGrid" class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5 max-h-[340px] overflow-y-auto pr-1"></div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Test Summary Card -->
+    <div id="testSummaryBox" class="hidden max-w-2xl mx-auto my-6 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm fade-in">
+      <div class="text-center mb-6">
+        <span class="inline-flex px-3 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300 text-xs font-semibold mb-2">Test Completed</span>
+        <h2 id="summaryTitle" class="text-xl font-bold text-slate-900 dark:text-white">Scorecard</h2>
+        <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Marking Scheme: +1 Correct, -0.25 Wrong</p>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6 text-center">
+        <div class="p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/50">
+          <div id="sumScore" class="text-xl font-bold text-indigo-700 dark:text-indigo-300">0</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400">Net Score</div>
+        </div>
+        <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/50">
+          <div id="sumCorrect" class="text-xl font-bold text-emerald-700 dark:text-emerald-400">0</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400">Correct</div>
+        </div>
+        <div class="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/50">
+          <div id="sumWrong" class="text-xl font-bold text-rose-700 dark:text-rose-400">0</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400">Wrong</div>
+        </div>
+        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-800">
+          <div id="sumAccuracy" class="text-xl font-bold text-slate-800 dark:text-slate-200">0%</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400">Accuracy</div>
+        </div>
+      </div>
+      <div class="flex flex-wrap justify-center gap-3">
+        <button id="reviewAnswersBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium transition-colors">
+          Review Answers &amp; Facts
+        </button>
+        <button id="retakeTestBtn" type="button" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-sm font-medium transition-colors">
+          Retake
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- In-Page Modal for computer_mcq.html fallback / confirmations -->
+  <div id="infoModal" class="hidden fixed inset-0 z-50 bg-slate-950/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-5 shadow-xl fade-in">
+      <h3 id="modalTitle" class="text-base font-semibold text-slate-900 dark:text-white">Notice</h3>
+      <p id="modalMessage" class="mt-2 text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed"></p>
+      <div class="mt-5 flex justify-end gap-2">
+        <button id="modalCloseBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-medium transition-colors">
+          Got it
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-medium shadow-lg"></div>
+
+  <script>
+    (function () {
+      const MODULES = {
+        '1': { file: '1.json', title: 'September 2026 Current Affairs' },
+        '2': { file: '2.json', title: 'October 2026 Current Affairs' },
+        '3': { file: '3.json', title: 'Nov & Dec Week 1 Current Affairs' },
+        '4': { file: '4.json', title: 'Banking, Schemes & Officials' }
+      };
+
+      const SAMPLE_DATA = {
+        section_metadata: {
+          section_title: 'Sample Preview — RRB PO Mains & RBI Grade A',
+          coverage_period: '2026 Preview Pack'
+        },
+        questions: [
+          {
+            id: 'SAMPLE-01',
+            category: 'Banking, Finance & Economy',
+            topic: 'RBI 64th MPC Review (December 2026)',
+            difficulty: 'Hard',
+            question_type: 'Statement-Based',
+            question: 'Consider the following statements regarding the 64th MPC review (4 December 2026):\n1. RBI hiked the Repo Rate by 50 bps to 6.00% under a Calibrated Tightening stance.\n2. SDF moved to 5.75%, while MSF and Bank Rate moved to 6.25%.\nWhich of the above statements is/are correct?',
+            options: { A: '1 only', B: '2 only', C: 'Both 1 and 2', D: 'Neither 1 nor 2' },
+            correct_answer: 'C',
+            explanation: 'Both statements are accurate. In the 64th MPC meeting chaired by Governor Sanjay Malhotra, Repo rose to 6.00%, SDF to 5.75%, and MSF/Bank Rate to 6.25%.',
+            key_facts: [
+              'Repo Rate: 6.00% (+50 bps); SDF: 5.75%; MSF & Bank Rate: 6.25%.',
+              'FY27 Real GDP forecast revised to 7.5%; CPI inflation forecast 5.3%.'
+            ],
+            sources: ['Sample Preview']
+          },
+          {
+            id: 'SAMPLE-02',
+            category: 'Government Schemes',
+            topic: 'Green Energy Corridor Phase-III / PM-DHARA',
+            difficulty: 'Hard',
+            question_type: 'Multi-Fact Direct',
+            question: 'What is the total approved financial outlay for the Green Energy Corridor Phase-III (renamed PM-DHARA) targeting FY 2032–33?',
+            options: { A: '₹1,27,500 crore', B: '₹1,86,405 crore', C: '₹53,428 crore', D: '₹25,473 crore' },
+            correct_answer: 'B',
+            explanation: 'PM-DHARA has a total outlay of ₹1,86,405 crore (₹1,36,378 cr for intra-state transmission + ₹50,000 cr for 50 GWh BESS; Central support ₹54,082 cr).',
+            key_facts: [
+              'PM-DHARA: PM-Developing Harmonized and Accelerated Renewable-energy Access.',
+              'Semicon 2.0 outlay is ₹1,27,500 crore; NSAP (2026–31) outlay is ₹53,428 crore.'
+            ],
+            sources: ['Sample Preview']
+          },
+          {
+            id: 'SAMPLE-03',
+            category: 'Important Government Officials',
+            topic: 'Key Regulatory & Defence Heads (Dec 2026)',
+            difficulty: 'Moderate',
+            question_type: 'Match-the-Following',
+            question: 'Who was appointed as the 15th Chairman of DRDO in December 2026?',
+            options: { A: 'Jagannath Nayak', B: 'Tuhin Kanta Pandey', C: 'Rahul Madan', D: 'Gagan Narang' },
+            correct_answer: 'A',
+            explanation: 'Jagannath Nayak was appointed 15th Chairman of DRDO, succeeding Dr. Samir V. Kamat (with Rajesh Kumar Singh having held interim charge).',
+            key_facts: [
+              'Tuhin Kanta Pandey: SEBI Chairman; Rahul Madan: IBBI Chairperson; Gagan Narang: IOA President (2026–30).'
+            ],
+            sources: ['Sample Preview']
+          }
+        ]
+      };
+
+      const state = {
+        moduleId: null,
+        metadata: null,
+        allQuestions: [],
+        filteredQuestions: [],
+        currentIndex: 0,
+        mode: 'practice', // 'practice' | 'test'
+        testSubmitted: false,
+        categoryFilter: 'ALL',
+        onlyBookmarked: false,
+        answers: {},      // { [questionId]: 'A'|'B'|'C'|'D' }
+        bookmarks: {},    // { [questionId]: true }
+        timerSeconds: 0,
+        timerHandle: null,
+        zen: false
+      };
+
+      const $ = (id) => document.getElementById(id);
+
+      // Safe localStorage helpers
+      function readStore(key, fallback) {
+        try {
+          const raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (_) {
+          return fallback;
+        }
+      }
+      function writeStore(key, val) {
+        try {
+          localStorage.setItem(key, JSON.stringify(val));
+        } catch (_) {}
+      }
+
+      // Theme init
+      function applyTheme(theme) {
+        document.documentElement.classList.toggle('dark', theme === 'dark');
+        writeStore('mcq_hub_theme', theme);
+      }
+      const savedTheme = readStore('mcq_hub_theme', 'light');
+      applyTheme(savedTheme);
+
+      $('themeToggleBtn').addEventListener('click', () => {
+        const isDark = document.documentElement.classList.contains('dark');
+        applyTheme(isDark ? 'light' : 'dark');
+      });
+
+      // Toast & Modal helpers
+      let toastTimer = null;
+      function showToast(msg) {
+        const t = $('toast');
+        t.textContent = msg;
+        t.classList.remove('hidden');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.add('hidden'), 2400);
+      }
+
+      function showModal(title, msg) {
+        $('modalTitle').textContent = title;
+        $('modalMessage').textContent = msg;
+        $('infoModal').classList.remove('hidden');
+      }
+      $('modalCloseBtn').addEventListener('click', () => $('infoModal').classList.add('hidden'));
+      $('infoModal').addEventListener('click', (e) => {
+        if (e.target === $('infoModal')) $('infoModal').classList.add('hidden');
+      });
+
+      // Zen / Focus Mode
+      function setZen(active) {
+        state.zen = active;
+        document.body.classList.toggle('zen-active', active);
+        $('exitZenBtn').classList.toggle('hidden', !active);
+      }
+      $('zenToggleBtn').addEventListener('click', () => setZen(!state.zen));
+      $('exitZenBtn').addEventListener('click', () => setZen(false));
+
+      // Home card progress stats
+      function refreshHomeStats() {
+        ['1', '2', '3', '4'].forEach((id) => {
+          const saved = readStore('mcq_hub_mod_' + id, null);
+          const el = $('stat-' + id);
+          if (!el) return;
+          if (saved && saved.answers && Object.keys(saved.answers).length > 0) {
+            const count = Object.keys(saved.answers).length;
+            el.textContent = count + ' attempted';
+          } else {
+            el.textContent = 'Start Practice';
+          }
+        });
+      }
+
+      function stopTimer() {
+        if (state.timerHandle) {
+          clearInterval(state.timerHandle);
+          state.timerHandle = null;
+        }
+      }
+
+      function startTimer() {
+        stopTimer();
+        state.timerSeconds = 0;
+        updateTimerText();
+        state.timerHandle = setInterval(() => {
+          state.timerSeconds += 1;
+          updateTimerText();
+        }, 1000);
+      }
+
+      function updateTimerText() {
+        const m = String(Math.floor(state.timerSeconds / 60)).padStart(2, '0');
+        const s = String(state.timerSeconds % 60).padStart(2, '0');
+        $('timerBadge').textContent = m + ':' + s;
+      }
+
+      // Navigation
+      function goHome() {
+        stopTimer();
+        setZen(false);
+        state.moduleId = null;
+        $('quizView').classList.add('hidden');
+        $('quizHeaderControls').classList.add('hidden');
+        $('quizHeaderControls').classList.remove('flex');
+        $('zenToggleBtn').classList.add('hidden');
+        $('homeView').classList.remove('hidden');
+        refreshHomeStats();
+      }
+
+      $('brandBtn').addEventListener('click', goHome);
+      $('backHomeBtn').addEventListener('click', goHome);
+
+      // Parse uploaded/fetched JSON flexibly
+      function normalizeDataset(raw, fallbackTitle) {
+        if (Array.isArray(raw)) {
+          return {
+            metadata: { section_title: fallbackTitle, total_questions: raw.length },
+            questions: raw
+          };
+        }
+        const qs = Array.isArray(raw.questions) ? raw.questions : [];
+        return {
+          metadata: raw.section_metadata || { section_title: fallbackTitle, total_questions: qs.length },
+          questions: qs
+        };
+      }
+
+      function loadModuleProgress(modId) {
+        const saved = readStore('mcq_hub_mod_' + modId, null);
+        state.answers = (saved && saved.answers) ? saved.answers : {};
+        state.bookmarks = (saved && saved.bookmarks) ? saved.bookmarks : {};
+      }
+
+      function saveModuleProgress() {
+        if (!state.moduleId) return;
+        writeStore('mcq_hub_mod_' + state.moduleId, {
+          answers: state.answers,
+          bookmarks: state.bookmarks
+        });
+      }
+
+      function initQuizWithData(raw, fallbackTitle) {
+        const parsed = normalizeDataset(raw, fallbackTitle);
+        if (!parsed.questions.length) {
+          showToast('No questions found in this JSON file.');
+          return;
+        }
+        state.metadata = parsed.metadata;
+        state.allQuestions = parsed.questions;
+        state.categoryFilter = 'ALL';
+        state.onlyBookmarked = false;
+        state.mode = 'practice';
+        state.testSubmitted = false;
+        state.currentIndex = 0;
+
+        loadModuleProgress(state.moduleId || 'local');
+
+        // Populate category dropdown
+        const cats = Array.from(new Set(state.allQuestions.map((q) => q.category || 'General'))).sort();
+        const select = $('categoryFilter');
+        select.innerHTML = '<option value="ALL">All Categories (' + state.allQuestions.length + ')</option>';
+        cats.forEach((c) => {
+          const opt = document.createElement('option');
+          opt.value = c;
+          opt.textContent = c;
+          select.appendChild(opt);
+        });
+
+        $('activeSectionTitle').textContent = state.metadata.section_title || fallbackTitle;
+        $('loadingBox').classList.add('hidden');
+        $('fallbackBox').classList.add('hidden');
+        $('testSummaryBox').classList.add('hidden');
+        $('quizWorkspace').classList.remove('hidden');
+        $('zenToggleBtn').classList.remove('hidden');
+
+        applyFiltersAndRender();
+      }
+
+      async function openJsonModule(modId) {
+        const mod = MODULES[modId];
+        if (!mod) return;
+        state.moduleId = modId;
+
+        $('homeView').classList.add('hidden');
+        $('quizView').classList.remove('hidden');
+        $('quizHeaderControls').classList.remove('hidden');
+        $('quizHeaderControls').classList.add('flex');
+        $('quizWorkspace').classList.add('hidden');
+        $('fallbackBox').classList.add('hidden');
+        $('testSummaryBox').classList.add('hidden');
+        $('loadingBox').classList.remove('hidden');
+        $('loadingText').textContent = 'Loading ' + mod.file + '...';
+
+        try {
+          const res = await fetch('./' + mod.file, { cache: 'no-store' });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          initQuizWithData(data, mod.title);
+        } catch (_) {
+          $('loadingBox').classList.add('hidden');
+          $('fallbackTitle').textContent = mod.file + ' not found in this preview';
+          $('fallbackDesc').textContent =
+            'On GitHub Pages, place ' + mod.file + ' in the same repository folder as index.html and this card will load it automatically. To test right now, pick your downloaded file below or load the built-in sample.';
+          $('fallbackBox').classList.remove('hidden');
+        }
+      }
+
+      // Wire 4 JSON module cards
+      document.querySelectorAll('.module-card').forEach((btn) => {
+        btn.addEventListener('click', () => openJsonModule(btn.getAttribute('data-module')));
+      });
+
+      // Wire 5th Card: computer_mcq.html
+      $('computerCardBtn').addEventListener('click', async () => {
+        try {
+          const res = await fetch('./computer_mcq.html', { method: 'HEAD' });
+          if (res.ok) {
+            window.location.href = 'computer_mcq.html';
+            return;
+          }
+        } catch (_) {}
+        showModal(
+          'Computer Knowledge Mock (computer_mcq.html)',
+          'Upload your Computer MCQ HTML file to the same GitHub repository folder with the exact filename "computer_mcq.html". Once hosted on GitHub Pages, clicking this card will open it directly.'
+        );
+      });
+
+      // Local File Loader fallback
+      $('localFileInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const parsed = JSON.parse(String(reader.result));
+            initQuizWithData(parsed, file.name);
+            showToast('Loaded ' + file.name);
+          } catch (_) {
+            showToast('Invalid JSON format in selected file.');
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = '';
+      });
+
+      $('loadSampleBtn').addEventListener('click', () => {
+        initQuizWithData(SAMPLE_DATA, 'Sample Preview');
+        showToast('Loaded sample questions');
+      });
+
+      // Mode switching
+      function setMode(newMode) {
+        state.mode = newMode;
+        state.testSubmitted = false;
+        $('testSummaryBox').classList.add('hidden');
+        $('quizWorkspace').classList.remove('hidden');
+
+        if (newMode === 'test') {
+          startTimer();
+          $('timerBadge').classList.remove('hidden');
+          $('submitTestBtn').classList.remove('hidden');
+        } else {
+          stopTimer();
+          $('timerBadge').classList.add('hidden');
+          $('submitTestBtn').classList.add('hidden');
+        }
+        renderModeButtons();
+        renderQuestion();
+        renderPalette();
+      }
+
+      function renderModeButtons() {
+        const activeCls = 'bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-300 shadow-xs';
+        const idleCls = 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white';
+        $('modePracticeBtn').className = 'px-2.5 py-1 rounded-md transition-colors ' + (state.mode === 'practice' ? activeCls : idleCls);
+        $('modeTestBtn').className = 'px-2.5 py-1 rounded-md transition-colors ' + (state.mode === 'test' ? activeCls : idleCls);
+      }
+
+      $('modePracticeBtn').addEventListener('click', () => setMode('practice'));
+      $('modeTestBtn').addEventListener('click', () => setMode('test'));
+
+      // Filtering
+      function applyFiltersAndRender() {
+        state.filteredQuestions = state.allQuestions.filter((q) => {
+          const catOk = state.categoryFilter === 'ALL' || (q.category || 'General') === state.categoryFilter;
+          const bmOk = !state.onlyBookmarked || !!state.bookmarks[q.id];
+          return catOk && bmOk;
+        });
+        if (state.currentIndex >= state.filteredQuestions.length) {
+          state.currentIndex = Math.max(0, state.filteredQuestions.length - 1);
+        }
+        const totalSaved = Object.keys(state.bookmarks).filter((k) => state.bookmarks[k]).length;
+        $('bookmarkFilterBtn').textContent = state.onlyBookmarked ? 'Showing Saved (' + totalSaved + ')' : 'Saved (' + totalSaved + ')';
+        $('bookmarkFilterBtn').classList.toggle('bg-amber-50', state.onlyBookmarked);
+        $('bookmarkFilterBtn').classList.toggle('dark:bg-amber-950/60', state.onlyBookmarked);
+        $('bookmarkFilterBtn').classList.toggle('border-amber-300', state.onlyBookmarked);
+        $('activeSectionMeta').textContent =
+          state.filteredQuestions.length + ' of ' + state.allQuestions.length + ' Questions' +
+          (state.metadata && state.metadata.coverage_period ? ' • ' + state.metadata.coverage_period : '');
+
+        renderModeButtons();
+        renderQuestion();
+        renderPalette();
+        renderStats();
+      }
+
+      $('categoryFilter').addEventListener('change', (e) => {
+        state.categoryFilter = e.target.value;
+        state.currentIndex = 0;
+        applyFiltersAndRender();
+      });
+
+      $('bookmarkFilterBtn').addEventListener('click', () => {
+        state.onlyBookmarked = !state.onlyBookmarked;
+        state.currentIndex = 0;
+        applyFiltersAndRender();
+      });
+
+      $('resetProgressBtn').addEventListener('click', () => {
+        state.answers = {};
+        state.testSubmitted = false;
+        saveModuleProgress();
+        if (state.mode === 'test') startTimer();
+        renderQuestion();
+        renderPalette();
+        renderStats();
+        showToast('Progress cleared for this module');
+      });
+
+      // Render current question
+      function renderQuestion() {
+        const list = state.filteredQuestions;
+        if (!list.length) {
+          $('qCounterBadge').textContent = '0 / 0';
+          $('qCategoryBadge').textContent = 'No match';
+          $('qDifficultyBadge').textContent = '';
+          $('qTopic').textContent = '';
+          $('qStem').textContent = 'No questions match the current filter. Clear the Saved filter or switch category.';
+          $('optionsList').innerHTML = '';
+          $('explanationCard').classList.add('hidden');
+          $('prevBtn').disabled = true;
+          $('nextBtn').disabled = true;
+          return;
+        }
+
+        const q = list[state.currentIndex];
+        const chosen = state.answers[q.id] || null;
+        const showAnswer = (state.mode === 'practice' && chosen !== null) || state.testSubmitted;
+
+        $('qCounterBadge').textContent = 'Q ' + (state.currentIndex + 1) + ' / ' + list.length;
+        $('qCategoryBadge').textContent = q.category || 'General';
+        $('qDifficultyBadge').textContent = [q.difficulty, q.question_type].filter(Boolean).join(' • ');
+        $('qTopic').textContent = q.topic || '';
+        $('qStem').textContent = q.question || '';
+
+        const isSaved = !!state.bookmarks[q.id];
+        $('bookmarkIcon').innerHTML = isSaved ? '&#9733;' : '&#9734;';
+        $('bookmarkLabel').textContent = isSaved ? 'Saved' : 'Save';
+        $('bookmarkBtn').classList.toggle('text-amber-600', isSaved);
+        $('bookmarkBtn').classList.toggle('dark:text-amber-400', isSaved);
+        $('bookmarkBtn').classList.toggle('border-amber-300', isSaved);
+
+        // Render Options
+        const optContainer = $('optionsList');
+        optContainer.innerHTML = '';
+        ['A', 'B', 'C', 'D'].forEach((key) => {
+          if (!q.options || q.options[key] === undefined) return;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+
+          let cls = 'w-full text-left px-4 py-3 rounded-xl border text-xs sm:text-sm transition-all flex items-start gap-3 ';
+          if (showAnswer) {
+            if (key === q.correct_answer) {
+              cls += 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-400 dark:border-emerald-600 text-emerald-950 dark:text-emerald-100 font-medium';
+            } else if (chosen === key && key !== q.correct_answer) {
+              cls += 'bg-rose-50 dark:bg-rose-950/50 border-rose-400 dark:border-rose-600 text-rose-950 dark:text-rose-100';
+            } else {
+              cls += 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 opacity-80';
+            }
+          } else if (chosen === key) {
+            cls += 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-500 text-indigo-950 dark:text-indigo-100 font-medium';
+          } else {
+            cls += 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-indigo-300 dark:hover:border-indigo-700 hover:bg-slate-50 dark:hover:bg-slate-800/60 text-slate-800 dark:text-slate-200';
+          }
+          btn.className = cls;
+
+          const badge = document.createElement('span');
+          badge.className = 'w-6 h-6 shrink-0 rounded-lg text-xs font-semibold flex items-center justify-center ' +
+            (showAnswer && key === q.correct_answer
+              ? 'bg-emerald-600 text-white'
+              : (showAnswer && chosen === key
+                ? 'bg-rose-600 text-white'
+                : (chosen === key ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300')));
+          badge.textContent = key;
+
+          const label = document.createElement('span');
+          label.className = 'leading-relaxed pt-0.5';
+          label.textContent = q.options[key];
+
+          btn.appendChild(badge);
+          btn.appendChild(label);
+          btn.addEventListener('click', () => selectOption(q.id, key));
+          optContainer.appendChild(btn);
+        });
+
+        // Explanation & Key Facts
+        if (showAnswer) {
+          $('explanationCard').classList.remove('hidden');
+          const isCorrect = chosen === q.correct_answer;
+          const pill = $('answerStatusPill');
+          if (!chosen) {
+            pill.textContent = 'Unattempted';
+            pill.className = 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+          } else if (isCorrect) {
+            pill.textContent = 'Correct (+1)';
+            pill.className = 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300';
+          } else {
+            pill.textContent = 'Incorrect (-0.25)';
+            pill.className = 'px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100 dark:bg-rose-950 text-rose-700 dark:text-rose-300';
+          }
+          $('correctAnsBadge').textContent = 'Correct Answer: Option ' + q.correct_answer;
+          $('qExplanation').textContent = q.explanation || '';
+
+          const factsList = $('keyFactsList');
+          factsList.innerHTML = '';
+          const facts = Array.isArray(q.key_facts) ? q.key_facts : [];
+          $('keyFactsWrap').classList.toggle('hidden', facts.length === 0);
+          facts.forEach((f) => {
+            const li = document.createElement('li');
+            li.textContent = f;
+            factsList.appendChild(li);
+          });
+
+          const srcWrap = $('sourcesWrap');
+          srcWrap.innerHTML = '';
+          const srcs = Array.isArray(q.sources) ? q.sources : [];
+          srcWrap.classList.toggle('hidden', srcs.length === 0);
+          srcs.forEach((s) => {
+            const span = document.createElement('span');
+            span.className = 'px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-[10px] font-medium text-slate-500 dark:text-slate-400';
+            span.textContent = s;
+            srcWrap.appendChild(span);
+          });
+        } else {
+          $('explanationCard').classList.add('hidden');
+        }
+
+        $('prevBtn').disabled = state.currentIndex === 0;
+        $('nextBtn').disabled = state.currentIndex >= list.length - 1;
+      }
+
+      function selectOption(qId, key) {
+        if (state.testSubmitted) return;
+        state.answers[qId] = key;
+        saveModuleProgress();
+        renderQuestion();
+        renderPalette();
+        renderStats();
+      }
+
+      function renderPalette() {
+        const grid = $('paletteGrid');
+        grid.innerHTML = '';
+        state.filteredQuestions.forEach((q, idx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const chosen = state.answers[q.id];
+          const isCur = idx === state.currentIndex;
+          const isBm = !!state.bookmarks[q.id];
+          const showResult = (state.mode === 'practice' && chosen) || state.testSubmitted;
+
+          let cls = 'relative h-8 rounded-lg text-xs font-semibold transition-all border ';
+          if (showResult && chosen) {
+            cls += chosen === q.correct_answer
+              ? 'bg-emerald-500 text-white border-emerald-600 '
+              : 'bg-rose-500 text-white border-rose-600 ';
+          } else if (chosen) {
+            cls += 'bg-indigo-600 text-white border-indigo-700 ';
+          } else {
+            cls += 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-indigo-400 ';
+          }
+          if (isCur) cls += 'ring-2 ring-indigo-500 ring-offset-1 dark:ring-offset-slate-900 ';
+
+          btn.className = cls;
+          btn.textContent = String(idx + 1);
+          if (isBm) {
+            const dot = document.createElement('span');
+            dot.className = 'absolute -top-1 -right-1 w-2 h-2 rounded-full bg-amber-400';
+            btn.appendChild(dot);
+          }
+          btn.addEventListener('click', () => {
+            state.currentIndex = idx;
+            renderQuestion();
+            renderPalette();
+          });
+          grid.appendChild(btn);
+        });
+      }
+
+      function renderStats() {
+        let attempted = 0, correct = 0, wrong = 0;
+        state.allQuestions.forEach((q) => {
+          const ans = state.answers[q.id];
+          if (ans) {
+            attempted += 1;
+            if (ans === q.correct_answer) correct += 1;
+            else wrong += 1;
+          }
+        });
+        $('statAttempted').textContent = String(attempted);
+        if (state.mode === 'test' && !state.testSubmitted) {
+          $('statCorrect').textContent = '—';
+          $('statWrong').textContent = '—';
+        } else {
+          $('statCorrect').textContent = String(correct);
+          $('statWrong').textContent = String(wrong);
+        }
+      }
+
+      // Controls
+      $('prevBtn').addEventListener('click', () => {
+        if (state.currentIndex > 0) {
+          state.currentIndex -= 1;
+          renderQuestion();
+          renderPalette();
+        }
+      });
+
+      $('nextBtn').addEventListener('click', () => {
+        if (state.currentIndex < state.filteredQuestions.length - 1) {
+          state.currentIndex += 1;
+          renderQuestion();
+          renderPalette();
+        }
+      });
+
+      $('clearChoiceBtn').addEventListener('click', () => {
+        const q = state.filteredQuestions[state.currentIndex];
+        if (!q || state.testSubmitted) return;
+        delete state.answers[q.id];
+        saveModuleProgress();
+        renderQuestion();
+        renderPalette();
+        renderStats();
+      });
+
+      $('bookmarkBtn').addEventListener('click', () => {
+        const q = state.filteredQuestions[state.currentIndex];
+        if (!q) return;
+        if (state.bookmarks[q.id]) delete state.bookmarks[q.id];
+        else state.bookmarks[q.id] = true;
+        saveModuleProgress();
+        applyFiltersAndRender();
+      });
+
+      // Test Submit & Summary
+      $('submitTestBtn').addEventListener('click', () => {
+        stopTimer();
+        state.testSubmitted = true;
+        let correct = 0, wrong = 0;
+        state.allQuestions.forEach((q) => {
+          const ans = state.answers[q.id];
+          if (ans) {
+            if (ans === q.correct_answer) correct += 1;
+            else wrong += 1;
+          }
+        });
+        const attempted = correct + wrong;
+        const net = (correct - wrong * 0.25).toFixed(2);
+        const acc = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+
+        $('summaryTitle').textContent = (state.metadata && state.metadata.section_title) || 'Test Scorecard';
+        $('sumScore').textContent = net;
+        $('sumCorrect').textContent = String(correct);
+        $('sumWrong').textContent = String(wrong);
+        $('sumAccuracy').textContent = acc + '%';
+
+        $('quizWorkspace').classList.add('hidden');
+        $('testSummaryBox').classList.remove('hidden');
+        renderStats();
+      });
+
+      $('reviewAnswersBtn').addEventListener('click', () => {
+        $('testSummaryBox').classList.add('hidden');
+        $('quizWorkspace').classList.remove('hidden');
+        $('submitTestBtn').classList.add('hidden');
+        state.currentIndex = 0;
+        renderQuestion();
+        renderPalette();
+      });
+
+      $('retakeTestBtn').addEventListener('click', () => {
+        state.answers = {};
+        saveModuleProgress();
+        setMode('test');
+      });
+
+      // Keyboard Shortcuts
+      document.addEventListener('keydown', (e) => {
+        if ($('quizWorkspace').classList.contains('hidden')) return;
+        if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName)) return;
+
+        const key = e.key.toLowerCase();
+        if (key === 'z') {
+          setZen(!state.zen);
+          return;
+        }
+        if (e.key === 'ArrowRight' || key === 'n') {
+          $('nextBtn').click();
+        } else if (e.key === 'ArrowLeft' || key === 'p') {
+          $('prevBtn').click();
+        } else if (key === 's') {
+          $('bookmarkBtn').click();
+        } else if (['a', 'b', 'c', 'd'].includes(key)) {
+          const q = state.filteredQuestions[state.currentIndex];
+          if (q) selectOption(q.id, key.toUpperCase());
+        } else if (['1', '2', '3', '4'].includes(key)) {
+          const map = { '1': 'A', '2': 'B', '3': 'C', '4': 'D' };
+          const q = state.filteredQuestions[state.currentIndex];
+          if (q) selectOption(q.id, map[key]);
+        }
+      });
+
+      refreshHomeStats();
+    })();
+  </script>
+</body>
+</html>
