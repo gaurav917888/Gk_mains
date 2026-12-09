@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Current Affairs— GK &amp; Computer Knowledge</title>
+  <title>MCQ Preparation Hub — GK &amp; Computer Knowledge</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -44,37 +44,108 @@
     }
     .q-text {
       font-size: var(--q-font-size);
-      line-height: 1.65;
+      line-height: 1.62;
     }
     .opt-text {
       font-size: var(--opt-font-size);
-      line-height: 1.5;
+      line-height: 1.48;
     }
     .exp-text {
       font-size: var(--exp-font-size);
       line-height: 1.6;
     }
+
+    /* ==================== 3D PERSPECTIVE & ANIMATIONS ==================== */
+    .stage-3d-wrap {
+      perspective: 1200px;
+      transform-style: preserve-3d;
+    }
+    .card-3d-hover {
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 240ms ease, border-color 200ms ease;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    @media (hover: hover) {
+      .card-3d-hover:hover {
+        transform: perspective(1000px) translateY(-4px) rotateX(2deg) rotateY(-1deg);
+        box-shadow: 0 14px 30px -10px rgba(79, 70, 229, 0.16), 0 4px 10px -4px rgba(15, 23, 42, 0.08);
+      }
+    }
+    .opt-3d {
+      transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+      transform-style: preserve-3d;
+    }
+    .opt-3d:not(:disabled):active {
+      transform: perspective(700px) scale(0.985) translateZ(-8px);
+    }
+    @media (hover: hover) {
+      .opt-3d:not(:disabled):hover {
+        transform: perspective(800px) translateY(-2px) rotateX(1.5deg);
+        box-shadow: 0 8px 18px -8px rgba(79, 70, 229, 0.18);
+      }
+    }
+
     .fade-in {
-      animation: fadeIn 180ms ease-out;
+      animation: fadeIn3D 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
     }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
+    @keyframes fadeIn3D {
+      from { opacity: 0; transform: perspective(1000px) translateY(8px) rotateX(-3deg); }
+      to { opacity: 1; transform: perspective(1000px) translateY(0) rotateX(0deg); }
     }
-    .swipe-left-anim {
-      animation: swipeLeft 180ms ease-out;
+
+    .turn-next-3d {
+      animation: cardTurnNext3D 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      transform-origin: center right;
     }
-    .swipe-right-anim {
-      animation: swipeRight 180ms ease-out;
+    .turn-prev-3d {
+      animation: cardTurnPrev3D 300ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      transform-origin: center left;
     }
-    @keyframes swipeLeft {
-      from { opacity: 0.4; transform: translateX(18px); }
-      to { opacity: 1; transform: translateX(0); }
+    @keyframes cardTurnNext3D {
+      0% { opacity: 0.25; transform: rotateY(-11deg) translateX(28px) translateZ(-26px) scale(0.98); }
+      100% { opacity: 1; transform: rotateY(0deg) translateX(0) translateZ(0) scale(1); }
     }
-    @keyframes swipeRight {
-      from { opacity: 0.4; transform: translateX(-18px); }
-      to { opacity: 1; transform: translateX(0); }
+    @keyframes cardTurnPrev3D {
+      0% { opacity: 0.25; transform: rotateY(11deg) translateX(-28px) translateZ(-26px) scale(0.98); }
+      100% { opacity: 1; transform: rotateY(0deg) translateX(0) translateZ(0) scale(1); }
     }
+
+    .unfold-3d {
+      animation: unfold3D 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      transform-origin: top center;
+    }
+    @keyframes unfold3D {
+      0% { opacity: 0; transform: perspective(900px) rotateX(-14deg) translateY(-8px); }
+      100% { opacity: 1; transform: perspective(900px) rotateX(0deg) translateY(0); }
+    }
+
+    .pop-lock-3d {
+      animation: popLock3D 280ms cubic-bezier(0.34, 1.56, 0.64, 1) both;
+    }
+    @keyframes popLock3D {
+      0% { transform: perspective(700px) scale(0.97) rotateX(4deg); }
+      60% { transform: perspective(700px) scale(1.012) rotateX(-1deg); }
+      100% { transform: perspective(700px) scale(1) rotateX(0deg); }
+    }
+
+    .drawer-3d-in {
+      animation: drawer3DIn 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      transform-origin: right center;
+    }
+    @keyframes drawer3DIn {
+      from { opacity: 0.5; transform: perspective(1000px) translateX(36px) rotateY(-10deg); }
+      to { opacity: 1; transform: perspective(1000px) translateX(0) rotateY(0deg); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .fade-in, .turn-next-3d, .turn-prev-3d, .unfold-3d, .pop-lock-3d, .drawer-3d-in {
+        animation: none !important;
+      }
+      .card-3d-hover:hover, .opt-3d:hover {
+        transform: none !important;
+      }
+    }
+
     /* Smooth subtle scrollbars */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: transparent; }
@@ -153,9 +224,9 @@
 
   <!-- ==================== HEADER 2: FIXED SECTION HEADER (MCQ PAGE ONLY) ==================== -->
   <header id="quizHeader" class="hidden sticky top-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur border-b border-slate-200 dark:border-slate-800 shadow-xs">
-    <div class="max-w-6xl mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between gap-2">
+    <div class="max-w-5xl mx-auto px-3 sm:px-5 py-2 flex items-center justify-between gap-2">
       <!-- Left: Home Button + Section Title & Details -->
-      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+      <div class="flex items-center gap-2 sm:gap-2.5 min-w-0">
         <button id="quizHomeBtn" type="button" title="Back to Home" class="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold shrink-0 transition-colors">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
@@ -169,20 +240,24 @@
         </div>
       </div>
 
-      <!-- Right: Compact Quiz Utility Bar -->
+      <!-- Right: Compact Quiz Utility Bar (Filters Toggle, A-/A+, Grid, Fullscreen, Theme) -->
       <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
-        <div id="timerBadge" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-mono text-xs font-bold text-slate-700 dark:text-slate-200">
-          00:00
-        </div>
+        <!-- Collapsible Filters & Progress Toggle (Hidden by default so Question sits right at top!) -->
+        <button id="toggleFiltersBtn" type="button" title="Filters, Search & Progress" class="relative p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" aria-label="Toggle Filters and Info">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
+          </svg>
+          <span id="filterActiveDot" class="hidden absolute top-1 right-1 w-2 h-2 rounded-full bg-indigo-500"></span>
+        </button>
 
         <!-- Font Decrease / Increase -->
         <div class="flex items-center bg-slate-100 dark:bg-slate-800 rounded-lg p-0.5" title="Font Size">
-          <button data-font-dec type="button" class="px-2 py-1 text-[11px] sm:text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-md" aria-label="Decrease font size">A-</button>
-          <button data-font-inc type="button" class="px-2 py-1 text-[11px] sm:text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-md" aria-label="Increase font size">A+</button>
+          <button data-font-dec type="button" class="px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-md" aria-label="Decrease font size">A-</button>
+          <button data-font-inc type="button" class="px-1.5 sm:px-2 py-1 text-[11px] sm:text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 rounded-md" aria-label="Increase font size">A+</button>
         </div>
 
-        <!-- Collapsible Question Grid Toggle (Works on Mobile, Tablet & Desktop) -->
-        <button id="toggleGridBtn" type="button" title="Toggle Question Grid (G)" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/60 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 text-xs font-semibold transition-colors">
+        <!-- Collapsible Question Grid Toggle (Mobile, Tablet & Desktop) -->
+        <button id="toggleGridBtn" type="button" title="Toggle Question Grid (G)" class="inline-flex items-center gap-1.5 px-2 sm:px-2.5 py-1.5 rounded-lg bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/60 dark:hover:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300 text-xs font-semibold transition-colors">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
           </svg>
@@ -208,14 +283,14 @@
   </header>
 
   <!-- ==================== MAIN CONTENT ==================== -->
-  <main class="flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-4 sm:py-6">
+  <main id="mainContainer" class="flex-1 w-full max-w-6xl mx-auto px-3 sm:px-6 py-4 sm:py-6">
 
     <!-- ==================== VIEW 1: HOME PAGE ==================== -->
     <section id="view-home" class="space-y-6 fade-in">
       <!-- Top Action Bar -->
       <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 shadow-xs flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
         <div class="space-y-1">
-          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">Practice &amp; Mock Test Sections</h1>
+          <h1 class="text-xl sm:text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white">Practice Sections</h1>
           <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
             Select a section below to start or resume. All progress is saved automatically in your browser.
           </p>
@@ -257,53 +332,53 @@
       <div id="sectionCardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
     </section>
 
-    <!-- ==================== VIEW 2: MCQ PRACTICE / TEST PAGE ==================== -->
-    <section id="view-quiz" class="hidden quiz-bottom-pad space-y-3.5 fade-in">
-      <!-- Compact Controls & Filter Strip -->
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3 flex flex-wrap items-center gap-2">
-        <!-- Mode Toggle -->
-        <div class="flex items-center bg-slate-100 dark:bg-slate-800 p-0.5 rounded-xl shrink-0">
-          <button id="modePracticeBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-all">Practice</button>
-          <button id="modeTestBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition-all">Test</button>
+    <!-- ==================== VIEW 2: MCQ PRACTICE PAGE (STARTS RIGHT AT TOP!) ==================== -->
+    <section id="view-quiz" class="hidden quiz-bottom-pad max-w-4xl mx-auto space-y-3">
+
+      <!-- Collapsible Extra Info, Filters & Progress Drawer (Collapsed by Default!) -->
+      <div id="quizFiltersPanel" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 space-y-3 shadow-xs unfold-3d">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Filters, Search &amp; Progress</span>
+          <div class="flex items-center gap-2">
+            <span id="timerBadge" class="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 font-mono text-[11px] font-bold text-slate-600 dark:text-slate-300">00:00</span>
+            <button id="closeFiltersPanelBtn" type="button" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Hide</button>
+          </div>
         </div>
 
-        <!-- Category / Chapter Filter -->
-        <select id="categoryFilter" aria-label="Filter by Category" class="flex-1 min-w-[140px] max-w-full text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-indigo-500">
-          <option value="ALL">All Categories</option>
-        </select>
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Category / Chapter Filter -->
+          <select id="categoryFilter" aria-label="Filter by Category" class="flex-1 min-w-[150px] max-w-full text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-2.5 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="ALL">All Categories</option>
+          </select>
 
-        <!-- Status Filter -->
-        <select id="statusFilter" aria-label="Filter by Status" class="text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-2.5 py-1.5 focus:outline-none focus:ring-2 focus:ring-indigo-500">
-          <option value="ALL">All Status</option>
-          <option value="UNVISITED">Not Visited</option>
-          <option value="WRONG">Wrong Only</option>
-          <option value="CORRECT">Correct Only</option>
-          <option value="BOOKMARKED">Saved Only</option>
-        </select>
+          <!-- Status Filter -->
+          <select id="statusFilter" aria-label="Filter by Status" class="text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-2.5 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+            <option value="ALL">All Status</option>
+            <option value="UNVISITED">Not Visited</option>
+            <option value="WRONG">Wrong Only</option>
+            <option value="CORRECT">Correct Only</option>
+            <option value="BOOKMARKED">Saved Only</option>
+          </select>
 
-        <!-- Search Toggle / Input -->
-        <input id="searchFilter" type="search" placeholder="Search keyword..." class="w-full sm:w-44 text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-      </div>
-
-      <!-- Mini Stacked Progress Bar inside Quiz View -->
-      <div class="flex items-center gap-3 px-1">
-        <div class="flex-1 h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden flex">
-          <div id="quizProgCorrect" class="bg-emerald-500 h-full transition-all duration-300" style="width:0%"></div>
-          <div id="quizProgWrong" class="bg-rose-500 h-full transition-all duration-300" style="width:0%"></div>
+          <!-- Search Input -->
+          <input id="searchFilter" type="search" placeholder="Search keyword..." class="w-full sm:w-48 text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
         </div>
-        <div id="quizProgText" class="text-[11px] font-mono text-slate-500 dark:text-slate-400 shrink-0">0/0</div>
+
+        <!-- Mini Stacked Progress Bar inside Collapsible Panel -->
+        <div class="flex items-center gap-3 pt-0.5">
+          <div class="flex-1 h-2 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden flex">
+            <div id="quizProgCorrect" class="bg-emerald-500 h-full transition-all duration-300" style="width:0%"></div>
+            <div id="quizProgWrong" class="bg-rose-500 h-full transition-all duration-300" style="width:0%"></div>
+          </div>
+          <div id="quizProgText" class="text-[11px] font-mono text-slate-500 dark:text-slate-400 shrink-0">0/0</div>
+        </div>
       </div>
 
-      <!-- Test Mode Scorecard Banner (Shown after Submitting Test Mode) -->
-      <div id="testResultBanner" class="hidden bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900/70 rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4"></div>
-
-      <!-- Swipeable Question Stage -->
-      <div id="questionSwipeArea" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 md:p-7 shadow-xs space-y-5 touch-pan-y select-none sm:select-auto">
-        <!-- Rendered dynamically -->
-      </div>
-
-      <div class="text-center text-[11px] text-slate-400 dark:text-slate-500 pt-1">
-        Tip: Swipe left/right on mobile &amp; tablet, or use <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">←</kbd> <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">→</kbd> keys &bull; <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">G</kbd> Grid &bull; <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">F</kbd> Fullscreen
+      <!-- 3D Perspective Stage — Question Card Sits Directly at Top Below Header! -->
+      <div class="stage-3d-wrap">
+        <div id="questionSwipeArea" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-6 shadow-xs space-y-4 touch-pan-y select-none sm:select-auto">
+          <!-- Rendered dynamically -->
+        </div>
       </div>
     </section>
 
@@ -323,10 +398,7 @@
 
       <!-- Two Separate Track Dashboards: GK vs Computer -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
-        <!-- GK Track Card -->
         <div id="analysisGkCard" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 space-y-5 shadow-xs"></div>
-
-        <!-- Computer Track Card -->
         <div id="analysisCompCard" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-6 space-y-5 shadow-xs"></div>
       </div>
 
@@ -358,9 +430,6 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z" />
           </svg>
         </button>
-        <button id="submitTestBtn" type="button" class="hidden px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold transition-colors">
-          Submit
-        </button>
       </div>
 
       <button id="nextQBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3.5 sm:px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-semibold min-w-[92px] sm:min-w-[116px] disabled:opacity-40 disabled:cursor-not-allowed transition-colors">
@@ -371,7 +440,7 @@
 
   <!-- ==================== COLLAPSIBLE QUESTION GRID DRAWER (MOBILE, TABLET & DESKTOP) ==================== -->
   <div id="gridDrawerBackdrop" class="hidden fixed inset-0 z-40 bg-slate-950/50 backdrop-blur-xs">
-    <div id="gridDrawerPanel" class="absolute right-0 top-0 bottom-0 w-[88vw] max-w-sm bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col">
+    <div id="gridDrawerPanel" class="absolute right-0 top-0 bottom-0 w-[88vw] max-w-sm bg-white dark:bg-slate-900 shadow-2xl border-l border-slate-200 dark:border-slate-800 flex flex-col drawer-3d-in">
       <div class="px-4 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between gap-2">
         <div>
           <div class="text-sm font-bold text-slate-900 dark:text-white">Question Grid</div>
@@ -392,7 +461,7 @@
 
   <!-- ==================== IN-PAGE CONFIRMATION MODAL ==================== -->
   <div id="confirmModal" class="hidden fixed inset-0 z-50 bg-slate-950/55 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-md w-full p-5 sm:p-6 shadow-2xl space-y-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-md w-full p-5 sm:p-6 shadow-2xl space-y-4 unfold-3d">
       <div class="space-y-1.5">
         <h3 id="confirmModalTitle" class="text-lg font-bold text-slate-900 dark:text-white">Confirm Action</h3>
         <p id="confirmModalMessage" class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"></p>
@@ -413,8 +482,6 @@
 
   <script>
     // ==================== SECTION DEFINITIONS ====================
-    // 6.json (December) and 7.json (January) auto-activate when uploaded to GitHub Pages.
-    // January section stays hidden during December and automatically appears from January onward.
     const SECTIONS = [
       {
         id: '1',
@@ -491,18 +558,31 @@
       }
     ];
 
-    // Built-in lightweight sample demo (only used if user clicks "Demo Preview" when local files aren't hosted)
     const DEMO_DATASET = {
       section_metadata: {
         section_id: 'Demo_Preview',
-        section_title: 'Interactive Demo Preview (Tables, Bullets & 5 Options)',
+        section_title: 'Interactive Demo Preview',
         coverage_period: 'Sample Preview',
         total_questions: 3,
-        categories: ['Banking, Finance & Economy', 'Government Schemes', 'Computer Knowledge']
+        categories: ['Computer Knowledge', 'Banking, Finance & Economy', 'Government Schemes']
       },
       questions: [
         {
           id: 'DEMO-001',
+          category: 'Ch 02: Types of Computer & I/O Devices',
+          topic: 'Input Devices',
+          exam_level: 'Clerk Mains',
+          difficulty: 'Moderate',
+          question_type: 'Direct MCQ',
+          question: 'Which input device is specifically used in banks to read cheque numbers printed with special magnetic ink?',
+          options: { A: 'OCR', B: 'OMR', C: 'MICR', D: 'Barcode Reader', E: 'QR Code Reader' },
+          correct_answer: 'C',
+          explanation: 'MICR (Magnetic Ink Character Reader) reads characters printed in magnetic ink on bank cheques for fast, secure cheque clearing.',
+          key_facts: ['MICR: Magnetic Ink Character Reader used in banking cheque clearance'],
+          sources: ['Computer Complete Ebook']
+        },
+        {
+          id: 'DEMO-002',
           category: 'Banking, Finance & Economy',
           topic: 'Reserve Bank of India',
           difficulty: 'Moderate',
@@ -512,14 +592,14 @@
           correct_answer: 'D',
           explanation: 'All three statements are factually correct milestones of the RBI.',
           key_facts: [
-            'Act: Reserve Bank of India Act, 1934 (Hilton Young Commission recommendation)',
+            'Act: Reserve Bank of India Act, 1934 (Hilton Young Commission)',
             'Commencement: 1 April 1935 in Calcutta; shifted to Mumbai in 1937',
-            'Nationalisation: 1 January 1949 under Transfer of Public Ownership Act, 1948'
+            'Nationalisation: 1 January 1949'
           ],
           sources: ['RBI Official History']
         },
         {
-          id: 'DEMO-002',
+          id: 'DEMO-003',
           category: 'Government Schemes',
           topic: '2026 Central Sector Outlays',
           difficulty: 'Hard',
@@ -529,35 +609,11 @@
           correct_answer: 'D',
           explanation: 'All three approved 2026 outlays are matched accurately.',
           key_facts: [
-            'GOBARdhan Scheme: ₹23,731 crore for CBG scaling (effective 1 Sep 2026)',
+            'GOBARdhan Scheme: ₹23,731 crore for CBG scaling',
             'Coal Gasification: ₹37,500 crore outlay',
             'Bhavya Rasayan: ₹3,030 crore outlay'
           ],
           sources: ['PIB Cabinet Releases 2026']
-        },
-        {
-          id: 'DEMO-003',
-          category: 'Computer Knowledge',
-          topic: 'OSI Model PDUs',
-          difficulty: 'Hard',
-          question_type: 'Direct MCQ',
-          question: 'Which of the following correctly lists the Protocol Data Units (PDUs) for Physical, Data Link, Network, and Transport layers of the OSI model?',
-          options: {
-            A: 'Bits, Frames, Packets, Segments',
-            B: 'Frames, Bits, Packets, Segments',
-            C: 'Packets, Frames, Bits, Segments',
-            D: 'Segments, Packets, Frames, Bits',
-            E: 'Bits, Packets, Frames, Segments'
-          },
-          correct_answer: 'A',
-          explanation: 'OSI Layer 1 = Bits, Layer 2 = Frames, Layer 3 = Packets, Layer 4 = Segments.',
-          key_facts: [
-            'Physical (L1): Bits over cables/signals',
-            'Data Link (L2): Frames with MAC addressing',
-            'Network (L3): Packets with IP routing',
-            'Transport (L4): Segments (TCP) / Datagrams (UDP)'
-          ],
-          sources: ['Computer Complete Ebook']
         }
       ]
     };
@@ -590,11 +646,11 @@
       const p = readStore('prog_' + secId, null);
       if (p && typeof p === 'object') {
         return {
-          answers: p.answers || {},     // { [qId]: 'A' }
-          bookmarks: p.bookmarks || {}, // { [qId]: true }
-          results: p.results || {},     // { [qId]: 'correct' | 'wrong' }
+          answers: p.answers || {},
+          bookmarks: p.bookmarks || {},
+          results: p.results || {},
           totalKnown: p.totalKnown || 0,
-          categoryStats: p.categoryStats || {} // { [cat]: { total, correct, wrong } }
+          categoryStats: p.categoryStats || {}
         };
       }
       return { answers: {}, bookmarks: {}, results: {}, totalKnown: 0, categoryStats: {} };
@@ -609,7 +665,6 @@
         view: state.view,
         moduleId: state.moduleId,
         currentIndex: state.currentIndex,
-        mode: state.mode,
         categoryFilter: state.categoryFilter,
         statusFilter: state.statusFilter,
         searchFilter: state.searchFilter
@@ -635,20 +690,20 @@
       allQuestions: [],
       filteredQuestions: [],
       currentIndex: 0,
-      mode: 'practice', // 'practice' | 'test'
-      testSubmitted: false,
+      filtersOpen: false, // Collapsed by default so Question sits right at top!
       categoryFilter: 'ALL',
       statusFilter: 'ALL',
       searchFilter: '',
       progress: { answers: {}, bookmarks: {}, results: {}, totalKnown: 0, categoryStats: {} },
-      datasets: {},        // { [secId]: normalizedDataset }
-      availability: {},    // { [secId]: 'loading' | 'ready' | 'missing' }
+      datasets: {},
+      availability: {},
       timerSeconds: 0,
       timerId: null,
       theme: prefs.theme || 'light',
       fontSize: Math.min(24, Math.max(13, Number(prefs.fontSize) || 16)),
       pendingConfirm: null,
-      swipeAnim: ''
+      turnAnim: '',
+      justAnsweredId: null
     };
 
     const $ = (id) => document.getElementById(id);
@@ -667,17 +722,14 @@
       el.textContent = msg;
       el.classList.remove('hidden');
       if (toastTimer) clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2200);
     }
 
-    // ==================== DATE VISIBILITY RULE FOR JANUARY ====================
     function isSectionVisible(sec) {
       if (!sec.showFromJanuary) return true;
-      // If 7.json is explicitly loaded in memory, show it; otherwise hide during December (month === 11)
       if (state.availability[sec.id] === 'ready') return true;
       const now = new Date();
-      // Month index: 0 = Jan ... 11 = Dec. Hide January section during December.
-      return now.getMonth() !== 11;
+      return now.getMonth() !== 11; // Hide January section during December
     }
 
     // ==================== THEME, FONT SIZE & FULL SCREEN ====================
@@ -763,7 +815,6 @@
         state.datasets[sec.id] = parsed;
         state.availability[sec.id] = 'ready';
 
-        // Keep totalKnown updated in localStorage for accurate Home & Analysis stats
         const p = getSectionProgress(sec.id);
         if (p.totalKnown !== parsed.questions.length) {
           p.totalKnown = parsed.questions.length;
@@ -782,12 +833,10 @@
     }
 
     // ==================== SMART QUESTION FORMATTER (TABLES & BULLETS) ====================
-    // Fixes clustered text by separating intro stems, bulleted statements, match tables, and trailing prompts!
     function formatQuestionHTML(q) {
       const raw = String(q.question || '').trim();
       if (!raw) return '';
 
-      // Step 1: Detect and peel off trailing question prompt (e.g., "Which of the statements given above...")
       let mainText = raw;
       let trailingPrompt = '';
       const trailMatch = raw.match(/\s+((?:Which|How many|Select|Identify|Choose|Find|What is the correct)[^.!?\n]*\?)\s*$/i);
@@ -796,18 +845,15 @@
         mainText = raw.slice(0, trailMatch.index).trim();
       }
 
-      // Step 2: Check for numbered/roman/lettered statements (both newline-separated AND inline clustered!)
-      // Examples: "1. ... 2. ... 3. ..." or "I. ... II. ..." or "(i) ... (ii) ..." or "P: ... Q: ..."
       let intro = '';
       let items = [];
 
-      // Case A: Inline or newline numbered statements "1. ... 2. ..."
       const numSplitRe = /(?:^|\n|\s)(?=(?:[1-6]\.|[IVX]{1,3}\.|\([i1-6]{1,3}\)|[PQRS]:)\s+)/;
       const parts = mainText.split(numSplitRe).map(s => s.trim()).filter(Boolean);
-
       const itemTokenRe = /^([1-6]\.|[IVX]{1,3}\.|\([i1-6]{1,3}\)|[PQRS]:)\s+(.*)$/s;
       const parsedItems = [];
       let foundFirstItem = false;
+
       for (const p of parts) {
         const m = p.match(itemTokenRe);
         if (m) {
@@ -816,16 +862,12 @@
         } else if (!foundFirstItem) {
           intro = intro ? (intro + ' ' + p) : p;
         } else if (parsedItems.length) {
-          // Continuation of previous item
           parsedItems[parsedItems.length - 1].text += ' ' + p;
         }
       }
 
-      if (parsedItems.length >= 2) {
-        items = parsedItems;
-      }
+      if (parsedItems.length >= 2) items = parsedItems;
 
-      // Step 3: If items look like key-value pairings (e.g., "Scheme A — ₹23,731 crore" or "A : B"), render as a clean TABLE!
       const isPairTable = items.length >= 2 && items.every(it => /\s[—–]\s/.test(it.text));
       if (isPairTable) {
         const rowsHtml = items.map(it => {
@@ -842,8 +884,8 @@
         }).join('');
 
         return `
-          ${intro ? `<p class="q-text font-semibold text-slate-900 dark:text-white mb-3">${esc(intro)}</p>` : ''}
-          <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700/80 my-3">
+          ${intro ? `<p class="q-text font-semibold text-slate-900 dark:text-white mb-2.5">${esc(intro)}</p>` : ''}
+          <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700/80 my-2.5">
             <table class="q-table">
               <thead class="bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs uppercase tracking-wider">
                 <tr>
@@ -855,27 +897,25 @@
               <tbody>${rowsHtml}</tbody>
             </table>
           </div>
-          ${trailingPrompt ? `<p class="q-text font-semibold text-indigo-700 dark:text-indigo-300 mt-3">${esc(trailingPrompt)}</p>` : ''}
+          ${trailingPrompt ? `<p class="q-text font-semibold text-indigo-700 dark:text-indigo-300 mt-2.5">${esc(trailingPrompt)}</p>` : ''}
         `;
       }
 
-      // Step 4: If multiple numbered/roman statements, render as clean structured bullet cards!
       if (items.length >= 2) {
         const listHtml = items.map(it => `
-          <li class="flex items-start gap-2.5 p-2.5 sm:p-3 rounded-xl bg-slate-50/90 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-700/60">
+          <li class="flex items-start gap-2.5 p-2.5 rounded-xl bg-slate-50/90 dark:bg-slate-800/50 border border-slate-200/70 dark:border-slate-700/60">
             <span class="w-6 h-6 shrink-0 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-mono text-xs font-bold flex items-center justify-center mt-0.5">${esc(it.label)}</span>
             <span class="q-text text-slate-800 dark:text-slate-100">${esc(it.text)}</span>
           </li>
         `).join('');
 
         return `
-          ${intro ? `<p class="q-text font-semibold text-slate-900 dark:text-white mb-3">${esc(intro)}</p>` : ''}
-          <ul class="space-y-2 my-3">${listHtml}</ul>
-          ${trailingPrompt ? `<p class="q-text font-semibold text-indigo-700 dark:text-indigo-300 mt-3">${esc(trailingPrompt)}</p>` : ''}
+          ${intro ? `<p class="q-text font-semibold text-slate-900 dark:text-white mb-2.5">${esc(intro)}</p>` : ''}
+          <ul class="space-y-2 my-2.5">${listHtml}</ul>
+          ${trailingPrompt ? `<p class="q-text font-semibold text-indigo-700 dark:text-indigo-300 mt-2.5">${esc(trailingPrompt)}</p>` : ''}
         `;
       }
 
-      // Step 5: Check for inline colon-separated Match lists (e.g., "Match the physical port with its correct pin count: Parallel Port, Serial Port, PS/2 Port, DisplayPort.")
       if (/^Match\s+/i.test(mainText) && mainText.includes(':')) {
         const colonIdx = mainText.indexOf(':');
         const head = mainText.slice(0, colonIdx + 1).trim();
@@ -883,7 +923,7 @@
         const listItems = rest.split(/,\s*/).map(s => s.trim()).filter(Boolean);
         if (listItems.length >= 3 && listItems.length <= 6) {
           return `
-            <p class="q-text font-semibold text-slate-900 dark:text-white mb-2.5">${esc(head)}</p>
+            <p class="q-text font-semibold text-slate-900 dark:text-white mb-2">${esc(head)}</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 my-2">
               ${listItems.map((it, i) => `
                 <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 text-sm font-medium text-slate-800 dark:text-slate-100">
@@ -892,12 +932,11 @@
                 </div>
               `).join('')}
             </div>
-            ${trailingPrompt ? `<p class="q-text font-semibold text-indigo-700 dark:text-indigo-300 mt-3">${esc(trailingPrompt)}</p>` : ''}
+            ${trailingPrompt ? `<p class="q-text font-semibold text-indigo-700 dark:text-indigo-300 mt-2.5">${esc(trailingPrompt)}</p>` : ''}
           `;
         }
       }
 
-      // Default clean multi-line paragraph rendering
       const lines = raw.split(/\n+/).map(l => l.trim()).filter(Boolean);
       if (lines.length > 1) {
         return lines.map((l, i) =>
@@ -939,6 +978,23 @@
       state.pendingConfirm = null;
     }
 
+    // ==================== COLLAPSIBLE FILTERS PANEL ====================
+    function setFiltersOpen(open) {
+      state.filtersOpen = !!open;
+      $('quizFiltersPanel').classList.toggle('hidden', !state.filtersOpen);
+      const btn = $('toggleFiltersBtn');
+      if (state.filtersOpen) {
+        btn.classList.add('bg-indigo-50', 'dark:bg-indigo-950/60', 'text-indigo-700', 'dark:text-indigo-300');
+      } else {
+        btn.classList.remove('bg-indigo-50', 'dark:bg-indigo-950/60', 'text-indigo-700', 'dark:text-indigo-300');
+      }
+    }
+
+    function updateFilterDot() {
+      const hasActive = state.categoryFilter !== 'ALL' || state.statusFilter !== 'ALL' || state.searchFilter.trim() !== '';
+      $('filterActiveDot').classList.toggle('hidden', !hasActive);
+    }
+
     // ==================== VIEW SWITCHING ====================
     function switchView(viewName, skipSave) {
       state.view = viewName;
@@ -947,11 +1003,18 @@
       $('quizHeader').classList.toggle('hidden', !isQuiz);
       $('quizBottomBar').classList.toggle('hidden', !isQuiz);
 
+      // Tight top padding on Quiz view so the Question Card opens RIGHT AT THE TOP (matching screenshot 1!)
+      const mainEl = $('mainContainer');
+      if (isQuiz) {
+        mainEl.className = 'flex-1 w-full max-w-5xl mx-auto px-2.5 sm:px-5 pt-2.5 sm:pt-4 pb-2';
+      } else {
+        mainEl.className = 'flex-1 w-full max-w-6xl mx-auto px-3.5 sm:px-6 py-4 sm:py-6';
+      }
+
       $('view-home').classList.toggle('hidden', viewName !== 'home');
       $('view-quiz').classList.toggle('hidden', viewName !== 'quiz');
       $('view-analysis').classList.toggle('hidden', viewName !== 'analysis');
 
-      // Highlight top nav tabs
       const activeCls = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-xs';
       const idleCls = 'px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white';
       $('navHomeBtn').className = viewName === 'home' ? activeCls : idleCls;
@@ -960,6 +1023,7 @@
       if (viewName !== 'quiz') {
         stopTimer();
         closeGridDrawer();
+        setFiltersOpen(false);
       }
       if (viewName === 'home') renderHome();
       if (viewName === 'analysis') renderAnalysis();
@@ -1017,7 +1081,7 @@
         const trackTag = sec.track === 'computer' ? 'Computer' : 'GK';
 
         return `
-          <div class="bg-white dark:bg-slate-900 rounded-2xl border ${isComingSoon ? 'border-dashed border-slate-300 dark:border-slate-700 opacity-85' : 'border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500'} p-5 flex flex-col justify-between gap-4 shadow-xs transition-all">
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border ${isComingSoon ? 'border-dashed border-slate-300 dark:border-slate-700 opacity-85' : 'border-slate-200 dark:border-slate-800 hover:border-indigo-400 dark:hover:border-indigo-500 card-3d-hover'} p-5 flex flex-col justify-between gap-4 shadow-xs">
             <div class="space-y-3">
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-1.5">
@@ -1036,7 +1100,6 @@
               </div>
 
               ${!isComingSoon ? `
-                <!-- Segmented Progress Bar: Correct / Wrong / Not Visited -->
                 <div class="space-y-1.5 pt-1">
                   <div class="w-full h-2.5 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden flex">
                     <div class="bg-emerald-500 h-full transition-all duration-300" style="width:${pctCorrect.toFixed(1)}%" title="Correct: ${c.correct}"></div>
@@ -1075,7 +1138,6 @@
         `;
       }).join('');
 
-      // Attach listeners
       grid.querySelectorAll('[data-open-sec]').forEach(btn => {
         btn.addEventListener('click', () => openSection(btn.dataset.openSec));
       });
@@ -1101,7 +1163,7 @@
       });
     }
 
-    // ==================== OPEN SECTION & QUIZ ENGINE ====================
+    // ==================== OPEN SECTION & PRACTICE ENGINE ====================
     async function openSection(secId, restoreOpts) {
       const sec = SECTIONS.find(s => s.id === secId);
       if (!sec) return;
@@ -1121,19 +1183,15 @@
       state.progress = getSectionProgress(secId);
       state.progress.totalKnown = ds.questions.length;
 
-      // Apply restore options (on page refresh) or clean defaults
-      state.mode = (restoreOpts && restoreOpts.mode) || 'practice';
       state.categoryFilter = (restoreOpts && restoreOpts.categoryFilter) || 'ALL';
       state.statusFilter = (restoreOpts && restoreOpts.statusFilter) || 'ALL';
       state.searchFilter = (restoreOpts && restoreOpts.searchFilter) || '';
-      state.testSubmitted = false;
+      state.justAnsweredId = null;
 
-      // Populate Section Header (NO generic RRB/RBI banner!)
       $('quizSectionTitle').textContent = sec.title;
       const trackLabel = sec.track === 'computer' ? 'Computer Knowledge' : 'General Awareness (GK)';
       $('quizSectionMeta').textContent = ds.questions.length + ' Questions · ' + trackLabel;
 
-      // Populate Category Dropdown
       const cats = Array.from(new Set(ds.questions.map(q => q.category || 'General')));
       if (sec.track !== 'computer') cats.sort();
       const catSel = $('categoryFilter');
@@ -1145,11 +1203,14 @@
       $('statusFilter').value = state.statusFilter;
       $('searchFilter').value = state.searchFilter;
 
+      // Always open with Filters collapsed so Question sits right at the top!
+      setFiltersOpen(false);
+      updateFilterDot();
+
       applyQuizFilters(false);
       if (restoreOpts && typeof restoreOpts.currentIndex === 'number') {
         state.currentIndex = Math.max(0, Math.min(state.filteredQuestions.length - 1, restoreOpts.currentIndex));
       } else {
-        // Smart resume: jump to first unattempted question if user has partial progress
         const firstUn = state.filteredQuestions.findIndex(q => state.progress.answers[q.id] === undefined);
         state.currentIndex = firstUn >= 0 ? firstUn : 0;
       }
@@ -1167,19 +1228,21 @@
       state.metadata = ds.metadata;
       state.allQuestions = ds.questions;
       state.progress = getSectionProgress('demo');
-      state.mode = 'practice';
       state.categoryFilter = 'ALL';
       state.statusFilter = 'ALL';
       state.searchFilter = '';
-      state.testSubmitted = false;
+      state.justAnsweredId = null;
 
       $('quizSectionTitle').textContent = 'Interactive Demo Preview';
-      $('quizSectionMeta').textContent = '3 Sample Qs · Tables, Bullets & 5 Options';
+      $('quizSectionMeta').textContent = '3 Sample Qs · 3D Practice';
       const cats = Array.from(new Set(ds.questions.map(q => q.category || 'General')));
       $('categoryFilter').innerHTML = '<option value="ALL">All Categories (3)</option>' +
         cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
       $('statusFilter').value = 'ALL';
       $('searchFilter').value = '';
+
+      setFiltersOpen(false);
+      updateFilterDot();
 
       applyQuizFilters(true);
       switchView('quiz', true);
@@ -1213,6 +1276,7 @@
       if (state.currentIndex >= state.filteredQuestions.length) {
         state.currentIndex = Math.max(0, state.filteredQuestions.length - 1);
       }
+      updateFilterDot();
     }
 
     function syncProgressStats() {
@@ -1239,16 +1303,17 @@
       if (state.moduleId) saveSectionProgress(state.moduleId, state.progress);
     }
 
+    function selectAnswer(q, letter) {
+      // LOCKED: Once an answer is chosen for a question, user CANNOT change it!
+      if (state.progress.answers[q.id] !== undefined) return;
+      state.progress.answers[q.id] = letter;
+      state.justAnsweredId = q.id;
+      syncProgressStats();
+      renderQuiz();
+    }
+
     function renderQuiz() {
-      // Mode button styling
-      const activeMode = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-xs';
-      const idleMode = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition-all text-slate-600 dark:text-slate-400';
-      $('modePracticeBtn').className = state.mode === 'practice' ? activeMode : idleMode;
-      $('modeTestBtn').className = state.mode === 'test' ? activeMode : idleMode;
-
-      $('submitTestBtn').classList.toggle('hidden', state.mode !== 'test' || state.testSubmitted);
-
-      // Update mini progress bar
+      // Update mini progress bar inside collapsible filters panel
       const totalAll = state.allQuestions.length;
       let corrAll = 0, wrongAll = 0;
       state.allQuestions.forEach(q => {
@@ -1261,35 +1326,6 @@
       $('quizProgCorrect').style.width = (totalAll ? (corrAll / totalAll) * 100 : 0).toFixed(1) + '%';
       $('quizProgWrong').style.width = (totalAll ? (wrongAll / totalAll) * 100 : 0).toFixed(1) + '%';
       $('quizProgText').textContent = (corrAll + wrongAll) + '/' + totalAll;
-
-      // Test Result Banner
-      const banner = $('testResultBanner');
-      if (state.mode === 'test' && state.testSubmitted) {
-        const sec = SECTIONS.find(s => s.id === state.moduleId);
-        const pos = (sec && sec.track === 'computer') ? 0.5 : 1.0;
-        const neg = (sec && sec.track === 'computer') ? 0.125 : 0.25;
-        const net = (corrAll * pos - wrongAll * neg).toFixed(2);
-        const acc = (corrAll + wrongAll) > 0 ? Math.round((corrAll / (corrAll + wrongAll)) * 100) : 0;
-        banner.classList.remove('hidden');
-        banner.innerHTML = `
-          <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Test Submitted</div>
-            <div class="text-lg font-extrabold text-slate-900 dark:text-white mt-0.5">Net Score: ${net} <span class="text-xs font-semibold text-slate-500">(+${pos} / -${neg})</span></div>
-            <div class="text-xs text-slate-600 dark:text-slate-300 mt-1">Correct: <strong>${corrAll}</strong> &bull; Wrong: <strong>${wrongAll}</strong> &bull; Accuracy: <strong>${acc}%</strong></div>
-          </div>
-          <button id="resumePracticeAfterTestBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold">
-            Switch to Practice Mode
-          </button>
-        `;
-        $('resumePracticeAfterTestBtn').addEventListener('click', () => {
-          state.mode = 'practice';
-          state.testSubmitted = false;
-          renderQuiz();
-          saveSessionState();
-        });
-      } else {
-        banner.classList.add('hidden');
-      }
 
       const stage = $('questionSwipeArea');
       const list = state.filteredQuestions;
@@ -1324,14 +1360,18 @@
       const idx = state.currentIndex;
       const q = list[idx];
       const picked = state.progress.answers[q.id];
+      const isAnswered = picked !== undefined;
       const isSaved = !!state.progress.bookmarks[q.id];
-      const revealSolution = (state.mode === 'practice' && picked !== undefined) || (state.mode === 'test' && state.testSubmitted);
+      const justAnswered = state.justAnsweredId === q.id;
+      state.justAnsweredId = null;
+
       const optKeys = Object.keys(q.options || {}).filter(k => q.options[k] !== undefined && q.options[k] !== '');
 
       // Update Fixed Bottom Bar
       $('prevQBtn').disabled = idx === 0;
       $('nextQBtn').disabled = idx === list.length - 1;
       $('bottomGridBtn').textContent = (idx + 1) + ' / ' + list.length;
+
       const bmBtn = $('bottomBookmarkBtn');
       bmBtn.className = 'p-2.5 rounded-xl border transition-colors ' + (
         isSaved
@@ -1343,66 +1383,68 @@
       const optsHtml = optKeys.map(letter => {
         const isChosen = picked === letter;
         const isCorrect = letter === q.correct_answer;
-        let cardCls = 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-indigo-400 dark:hover:border-indigo-500';
+        let cardCls = 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-indigo-400 dark:hover:border-indigo-500 cursor-pointer';
         let pillCls = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
+        let extraAnim = '';
 
-        if (revealSolution) {
+        if (isAnswered) {
+          cardCls = 'border-slate-200/80 dark:border-slate-800/80 bg-white/70 dark:bg-slate-900/70 opacity-75 cursor-default';
           if (isCorrect) {
-            cardCls = 'border-emerald-500 bg-emerald-50/75 dark:bg-emerald-950/40';
+            cardCls = 'border-emerald-500 bg-emerald-50/80 dark:bg-emerald-950/45 opacity-100 cursor-default';
             pillCls = 'bg-emerald-600 text-white';
+            if (justAnswered && isChosen) extraAnim = 'pop-lock-3d';
           } else if (isChosen && !isCorrect) {
-            cardCls = 'border-rose-500 bg-rose-50/75 dark:bg-rose-950/40';
+            cardCls = 'border-rose-500 bg-rose-50/80 dark:bg-rose-950/45 opacity-100 cursor-default';
             pillCls = 'bg-rose-600 text-white';
+            if (justAnswered) extraAnim = 'pop-lock-3d';
           }
-        } else if (isChosen) {
-          cardCls = 'border-indigo-600 bg-indigo-50/75 dark:bg-indigo-950/40';
-          pillCls = 'bg-indigo-600 text-white';
         }
 
         return `
-          <button type="button" data-opt="${letter}" class="w-full text-left p-3.5 sm:p-4 rounded-xl border-2 transition-all flex items-start gap-3 focus:outline-none ${cardCls}">
+          <button type="button" data-opt="${letter}" ${isAnswered ? 'disabled' : ''} class="opt-3d w-full text-left p-3 sm:p-3.5 rounded-xl border-2 flex items-start gap-3 focus:outline-none ${cardCls} ${extraAnim}">
             <span class="w-7 h-7 shrink-0 rounded-lg font-mono text-xs font-bold flex items-center justify-center mt-0.5 ${pillCls}">${letter}</span>
             <span class="opt-text text-slate-800 dark:text-slate-100">${esc(q.options[letter])}</span>
           </button>
         `;
       }).join('');
 
-      const animCls = state.swipeAnim;
-      state.swipeAnim = '';
-      stage.classList.remove('swipe-left-anim', 'swipe-right-anim');
+      // Trigger smooth 3D page-turn animation on navigation/swipe
+      const animCls = state.turnAnim;
+      state.turnAnim = '';
+      stage.classList.remove('turn-next-3d', 'turn-prev-3d');
       if (animCls) {
         void stage.offsetWidth;
         stage.classList.add(animCls);
       }
 
       stage.innerHTML = `
-        <!-- Question Metadata Strip -->
-        <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100 dark:border-slate-800">
+        <!-- Compact Question Metadata Strip -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 border-b border-slate-100 dark:border-slate-800">
           <div class="flex flex-wrap items-center gap-1.5">
             <span class="px-2.5 py-0.5 rounded-lg bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-mono text-xs font-bold">Q${idx + 1}</span>
             <span class="text-[11px] font-mono text-slate-400">${esc(q.id || '')}</span>
             ${q.category ? `<span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">${esc(q.category)}</span>` : ''}
             ${q.exam_level ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300">${esc(q.exam_level)}</span>` : ''}
           </div>
-          ${picked !== undefined ? `
-            <button id="clearSingleAnsBtn" type="button" class="text-xs font-semibold text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 transition-colors">
-              Clear
-            </button>
+          ${isAnswered ? `
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold ${picked === q.correct_answer ? 'bg-emerald-100 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300' : 'bg-rose-100 dark:bg-rose-950/70 text-rose-700 dark:text-rose-300'}">
+              ${picked === q.correct_answer ? '✓ Correct' : '✕ Locked (' + esc(picked) + ')'}
+            </span>
           ` : ''}
         </div>
 
-        <!-- Topic Badge -->
+        <!-- Topic Label -->
         ${q.topic ? `<div class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 uppercase tracking-wide">${esc(q.topic)}</div>` : ''}
 
         <!-- Formatted Question Body (Tables + Bullets + Prompts) -->
         <div>${formatQuestionHTML(q)}</div>
 
-        <!-- Options -->
-        <div class="space-y-2.5 pt-1">${optsHtml}</div>
+        <!-- Options (Locked once answered) -->
+        <div class="space-y-2 pt-0.5">${optsHtml}</div>
 
-        <!-- Explanation & Key Facts -->
-        ${revealSolution ? `
-          <div class="rounded-2xl p-4 sm:p-5 border ${picked === q.correct_answer ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-900/60' : 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700'} space-y-2.5 fade-in">
+        <!-- Explanation & Key Facts (3D Unfold on Answer) -->
+        ${isAnswered ? `
+          <div class="rounded-2xl p-4 sm:p-5 border ${picked === q.correct_answer ? 'bg-emerald-50/70 dark:bg-emerald-950/30 border-emerald-200 dark:border-emerald-900/60' : 'bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700'} space-y-2.5 ${justAnswered ? 'unfold-3d' : ''}">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="text-xs font-extrabold uppercase tracking-wider ${picked === q.correct_answer ? 'text-emerald-700 dark:text-emerald-400' : 'text-indigo-700 dark:text-indigo-300'}">
                 Correct Answer: Option ${esc(q.correct_answer)}
@@ -1420,22 +1462,10 @@
         ` : ''}
       `;
 
-      // Bind option click handlers
-      stage.querySelectorAll('[data-opt]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          if (state.mode === 'test' && state.testSubmitted) return;
-          state.progress.answers[q.id] = btn.dataset.opt;
-          syncProgressStats();
-          renderQuiz();
-        });
-      });
-
-      const clrBtn = $('clearSingleAnsBtn');
-      if (clrBtn) {
-        clrBtn.addEventListener('click', () => {
-          delete state.progress.answers[q.id];
-          syncProgressStats();
-          renderQuiz();
+      // Bind option clicks only when unanswered (strict lock after answering!)
+      if (!isAnswered) {
+        stage.querySelectorAll('[data-opt]').forEach(btn => {
+          btn.addEventListener('click', () => selectAnswer(q, btn.dataset.opt));
         });
       }
 
@@ -1479,16 +1509,11 @@
         <span class="inline-flex items-center gap-1 font-semibold text-slate-500 dark:text-slate-400"><span class="w-2.5 h-2.5 rounded-full bg-slate-300 dark:bg-slate-600"></span>Left: ${left}</span>
       `;
 
-      const reveal = state.mode === 'practice' || state.testSubmitted;
       $('gridDrawerNumbers').innerHTML = list.map((q, i) => {
         const p = ans[q.id];
         let cls = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
         if (p !== undefined) {
-          if (reveal) {
-            cls = p === q.correct_answer ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
-          } else {
-            cls = 'bg-indigo-600 text-white';
-          }
+          cls = p === q.correct_answer ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
         }
         const ring = i === state.currentIndex ? 'ring-2 ring-indigo-600 dark:ring-indigo-400 ring-offset-2 dark:ring-offset-slate-900' : '';
         const dot = bm[q.id] ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-amber-400 border border-white dark:border-slate-900"></span>' : '';
@@ -1497,10 +1522,14 @@
 
       $('gridDrawerNumbers').querySelectorAll('[data-jump-idx]').forEach(btn => {
         btn.addEventListener('click', () => {
-          state.currentIndex = Number(btn.dataset.jumpIdx);
+          const nextIdx = Number(btn.dataset.jumpIdx);
+          state.turnAnim = nextIdx >= state.currentIndex ? 'turn-next-3d' : 'turn-prev-3d';
+          state.currentIndex = nextIdx;
+          setFiltersOpen(false);
           renderQuiz();
           saveSessionState();
           closeGridDrawer();
+          window.scrollTo({ top: 0, behavior: 'instant' });
         });
       });
     }
@@ -1525,7 +1554,6 @@
       const pctC = total > 0 ? (correct / total) * 100 : 0;
       const pctW = total > 0 ? (wrong / total) * 100 : 0;
 
-      // Weak chapters/categories (top 4 by wrong count)
       const weakList = [];
       secs.forEach(s => {
         const p = getSectionProgress(s.id);
@@ -1547,7 +1575,6 @@
           </div>
         </div>
 
-        <!-- Stacked Bar -->
         <div class="space-y-1.5">
           <div class="w-full h-3 rounded-full bg-slate-200 dark:bg-slate-800 overflow-hidden flex">
             <div class="bg-emerald-500 h-full transition-all" style="width:${pctC.toFixed(1)}%"></div>
@@ -1559,7 +1586,6 @@
           </div>
         </div>
 
-        <!-- 4 KPI Mini Cards -->
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
           <div class="p-3 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/30">
             <div class="text-[11px] text-slate-500 dark:text-slate-400">Correct</div>
@@ -1579,7 +1605,6 @@
           </div>
         </div>
 
-        <!-- Weak Areas to Revise -->
         <div class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-2">
           <div class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">Focus Areas (Most Mistakes)</div>
           ${weakList.length ? `
@@ -1598,7 +1623,6 @@
       containerEl.querySelectorAll('[data-revise-sec]').forEach(btn => {
         btn.addEventListener('click', () => {
           openSection(btn.dataset.reviseSec, {
-            mode: 'practice',
             categoryFilter: btn.dataset.reviseCat,
             statusFilter: 'WRONG',
             currentIndex: 0
@@ -1676,7 +1700,7 @@
           const secId = btn.dataset.anaOpen;
           const sec = SECTIONS.find(s => s.id === secId);
           const c = getSectionCounts(sec);
-          openSection(secId, c.wrong > 0 ? { mode: 'practice', statusFilter: 'WRONG', currentIndex: 0 } : null);
+          openSection(secId, c.wrong > 0 ? { statusFilter: 'WRONG', currentIndex: 0 } : null);
         });
       });
     }
@@ -1705,24 +1729,26 @@
       $('timerBadge').textContent = m + ':' + s;
     }
 
-    // ==================== QUESTION NAVIGATION & TOUCH SWIPE ====================
-    function goPrevQuestion(fromSwipe) {
+    // ==================== QUESTION NAVIGATION & TOUCH SWIPE (ALWAYS OPENS AT TOP!) ====================
+    function goPrevQuestion() {
       if (state.currentIndex > 0) {
         state.currentIndex--;
-        if (fromSwipe) state.swipeAnim = 'swipe-right-anim';
+        state.turnAnim = 'turn-prev-3d';
+        if (state.filtersOpen) setFiltersOpen(false);
         renderQuiz();
         saveSessionState();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: 'instant' });
       }
     }
 
-    function goNextQuestion(fromSwipe) {
+    function goNextQuestion() {
       if (state.currentIndex < state.filteredQuestions.length - 1) {
         state.currentIndex++;
-        if (fromSwipe) state.swipeAnim = 'swipe-left-anim';
+        state.turnAnim = 'turn-next-3d';
+        if (state.filtersOpen) setFiltersOpen(false);
         renderQuiz();
         saveSessionState();
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        window.scrollTo({ top: 0, behavior: 'instant' });
       }
     }
 
@@ -1742,10 +1768,9 @@
         const dx = e.changedTouches[0].clientX - startX;
         const dy = e.changedTouches[0].clientY - startY;
         const dt = Date.now() - startTime;
-        // Require intentional horizontal swipe (dx > 55px, mostly horizontal, under 650ms)
         if (dt < 650 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-          if (dx < 0) goNextQuestion(true);
-          else goPrevQuestion(true);
+          if (dx < 0) goNextQuestion();
+          else goPrevQuestion();
         }
       }, { passive: true });
     }
@@ -1756,7 +1781,6 @@
       applyFontSize();
       initSwipeGestures();
 
-      // Wire Global Header & Utility Buttons
       $('brandHomeBtn').addEventListener('click', () => switchView('home'));
       $('navHomeBtn').addEventListener('click', () => switchView('home'));
       $('navAnalysisBtn').addEventListener('click', () => switchView('analysis'));
@@ -1764,12 +1788,14 @@
       $('analysisBackHomeBtn').addEventListener('click', () => switchView('home'));
       $('quizHomeBtn').addEventListener('click', () => switchView('home'));
 
+      $('toggleFiltersBtn').addEventListener('click', () => setFiltersOpen(!state.filtersOpen));
+      $('closeFiltersPanelBtn').addEventListener('click', () => setFiltersOpen(false));
+
       document.querySelectorAll('[data-theme-btn]').forEach(b => b.addEventListener('click', toggleTheme));
       document.querySelectorAll('[data-fullscreen-btn]').forEach(b => b.addEventListener('click', toggleFullscreen));
       document.querySelectorAll('[data-font-dec]').forEach(b => b.addEventListener('click', () => changeFontSize(-1)));
       document.querySelectorAll('[data-font-inc]').forEach(b => b.addEventListener('click', () => changeFontSize(1)));
 
-      // Reset All Progress (with Confirmation)
       $('resetAllProgressBtn').addEventListener('click', () => {
         openConfirmModal(
           'Reset All Sections Progress?',
@@ -1785,7 +1811,6 @@
         );
       });
 
-      // Modal Controls
       $('confirmCancelBtn').addEventListener('click', closeConfirmModal);
       $('confirmModal').addEventListener('click', (e) => {
         if (e.target.id === 'confirmModal') closeConfirmModal();
@@ -1794,7 +1819,6 @@
         if (typeof state.pendingConfirm === 'function') state.pendingConfirm();
       });
 
-      // Manual JSON Upload & Demo Preview
       $('manualJsonUpload').addEventListener('change', (e) => {
         const file = e.target.files && e.target.files[0];
         if (!file) return;
@@ -1818,7 +1842,6 @@
               state.metadata = ds.metadata;
               state.allQuestions = ds.questions;
               state.progress = getSectionProgress('local');
-              state.mode = 'practice';
               state.categoryFilter = 'ALL';
               state.statusFilter = 'ALL';
               state.searchFilter = '';
@@ -1827,6 +1850,7 @@
               const cats = Array.from(new Set(ds.questions.map(q => q.category || 'General'))).sort();
               $('categoryFilter').innerHTML = '<option value="ALL">All Categories (' + ds.questions.length + ')</option>' +
                 cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+              setFiltersOpen(false);
               applyQuizFilters(true);
               switchView('quiz');
               startTimer();
@@ -1843,19 +1867,7 @@
 
       $('tryDemoBtn').addEventListener('click', openDemoPreview);
 
-      // Quiz Controls
-      $('modePracticeBtn').addEventListener('click', () => {
-        state.mode = 'practice';
-        state.testSubmitted = false;
-        renderQuiz();
-        saveSessionState();
-      });
-      $('modeTestBtn').addEventListener('click', () => {
-        state.mode = 'test';
-        state.testSubmitted = false;
-        renderQuiz();
-        saveSessionState();
-      });
+      // Quiz Filters
       $('categoryFilter').addEventListener('change', (e) => {
         state.categoryFilter = e.target.value;
         applyQuizFilters(true);
@@ -1876,8 +1888,8 @@
       });
 
       // Fixed Bottom Bar Buttons
-      $('prevQBtn').addEventListener('click', () => goPrevQuestion(false));
-      $('nextQBtn').addEventListener('click', () => goNextQuestion(false));
+      $('prevQBtn').addEventListener('click', goPrevQuestion);
+      $('nextQBtn').addEventListener('click', goNextQuestion);
       $('bottomGridBtn').addEventListener('click', toggleGridDrawer);
       $('toggleGridBtn').addEventListener('click', toggleGridDrawer);
       $('closeGridDrawerBtn').addEventListener('click', closeGridDrawer);
@@ -1895,20 +1907,6 @@
         showToast(state.progress.bookmarks[q.id] ? 'Question saved' : 'Removed from saved');
       });
 
-      $('submitTestBtn').addEventListener('click', () => {
-        openConfirmModal(
-          'Submit Test?',
-          'Your answers will be evaluated and detailed explanations will be unlocked immediately.',
-          'Submit Now',
-          () => {
-            state.testSubmitted = true;
-            closeConfirmModal();
-            renderQuiz();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-          }
-        );
-      });
-
       // Keyboard Shortcuts
       document.addEventListener('keydown', (e) => {
         const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
@@ -1917,28 +1915,24 @@
         if (e.key === 'f' || e.key === 'F') { toggleFullscreen(); return; }
         if (state.view !== 'quiz') return;
 
-        if (e.key === 'ArrowRight') goNextQuestion(false);
-        else if (e.key === 'ArrowLeft') goPrevQuestion(false);
+        if (e.key === 'ArrowRight') goNextQuestion();
+        else if (e.key === 'ArrowLeft') goPrevQuestion();
         else if (e.key === 'g' || e.key === 'G') toggleGridDrawer();
         else if (e.key === 'b' || e.key === 'B') $('bottomBookmarkBtn').click();
-        else if (e.key === 'Escape') closeGridDrawer();
+        else if (e.key === 'Escape') { closeGridDrawer(); setFiltersOpen(false); }
         else if (e.key >= '1' && e.key <= '5') {
           const letters = ['A', 'B', 'C', 'D', 'E'];
           const pick = letters[Number(e.key) - 1];
           const q = state.filteredQuestions[state.currentIndex];
-          if (q && q.options && q.options[pick] && !(state.mode === 'test' && state.testSubmitted)) {
-            state.progress.answers[q.id] = pick;
-            syncProgressStats();
-            renderQuiz();
+          if (q && q.options && q.options[pick]) {
+            selectAnswer(q, pick);
           }
         }
       });
 
-      // Render initial Home cards immediately, then probe JSON files & restore last session!
       renderHome();
       await probeAllSections();
 
-      // Restore exact page/section/question after refresh!
       const savedSession = readStore('session', null);
       const hash = window.location.hash || '';
       const hashQuiz = hash.match(/^#\/quiz\/([^/]+)(?:\/(\d+))?/);
