@@ -5,16 +5,6 @@
     "exam_level": "RRB PO Mains / RRB Clerk Mains / RBI Grade A",
     "coverage_period": "1 October 2026 – 31 October 2026",
     "total_questions": 156,
-    "deduplication_policy": "Merged 146 plain-text MCQs + 23 JSON MCQs; eliminated 13 duplicate/overlapping questions while merging 31 unique supplementary key facts into the retained questions; retained 10 unique additional JSON MCQs.",
-    "sources_covered": [
-      "Weekly Short Notes (5th October to 10th October 2026)",
-      "Weekly Short Notes in English (12th October to 17th October 2026)",
-      "Weekly Short CA (19th October to 25th October 2026)",
-      "English Weekly Short Notes (26th October to 31st October 2026)",
-      "October 2026 Monthly Current Affairs Top 150 MCQs (Parcham Classes One Shot)",
-      "Section2_October_2026_CA_MCQ.txt",
-      "Section2 October 2026 Ca Mcqs.txt"
-    ],
     "categories": [
       "Appointments & Resignations",
       "Awards & Honours",
@@ -29,7 +19,8 @@
       "Science & Technology",
       "Sports",
       "State & UT News"
-    ]
+    ],
+    "last_updated": "2026-12-09"
   },
   "questions": [
     {
@@ -51,10 +42,8 @@
         "Total project cost is Rs. 2,300 crore, built in two phases at Kandla.",
         "Phase I in January 2027 costs Rs. 1,200 crore and gives 50 TPD capacity.",
         "Phase II in March 2027 adds Rs. 1,100 crore for another 100 TPD.",
-        "The plant will supply clean green fuel to international ships."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 1"
+        "The plant will supply clean green fuel to international ships.",
+        "Static GK (Gujarat): Capital Gandhinagar; CM Bhupendra Patel; Governor Acharya Devvrat; National Parks: Gir (Asiatic Lions), Blackbuck (Velavadar), Vansda, and Marine (Gulf of Kutch)."
       ]
     },
     {
@@ -75,10 +64,8 @@
       "key_facts": [
         "The facility is an ECB provided without a sovereign guarantee.",
         "It is aligned with Maritime India Vision 2030.",
-        "IFC was established in 1956 and is headquartered in Washington, D.C."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 12"
+        "IFC was established in 1956 and is headquartered in Washington, D.C.",
+        "Static Banking: World Bank Group (est. 1944, Bretton Woods; HQ Washington, D.C.; 189 members; President Ajay Banga) comprises 5 arms: IBRD, IDA, IFC, MIGA, and ICSID."
       ]
     },
     {
@@ -100,10 +87,9 @@
         "Four of the five additions are in Madhya Pradesh.",
         "The Bagh Cave Paintings form a group of 9 rock-cut Buddhist caves.",
         "Ginnorgarh Fort was the fortified capital of the Raj Gond rulers.",
-        "Mahatma Gandhi spent 21 years in South Africa, from 1893 to 1914."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 12"
+        "Mahatma Gandhi spent 21 years in South Africa, from 1893 to 1914.",
+        "Updated Status (Dec 2026): India's UNESCO Tentative List rose further to 81 sites on 20 October 2026 (unchanged through December 2026).",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -120,14 +106,12 @@
         "D": "1, 2 and 3"
       },
       "correct_answer": "C",
-      "explanation": "Statements 1 and 3 are correct; statement 2 is wrong because Bodhana represents England, not Scotland, though her family roots are in Tamil Nadu. She completed her third and final WGM norm at the 46th Chess Olympiad in Samarkand, Uzbekistan. She bettered Russia's Kateryna Lagno, who had earned the title at 12 years and 4 months.",
+      "explanation": "Statements 1 and 3 are correct; statement 2 is wrong because Bodhana represents England, not Scotland, though her family roots are in Tamil Nadu. She completed her third and final WGM norm at the 46th Chess Olympiad in Samarkand, Uzbekistan. She broke the youngest-ever WGM record of China's GM Hou Yifan (12 years, 3 months, 8 days in 2006; Kateryna Lagno earned it at 12 years, 4 months, 2 days in 2002 representing Ukraine).",
       "key_facts": [
         "She achieved the WGM title at the age of 11 years in September 2026.",
         "The 46th Chess Olympiad was hosted by Samarkand, Uzbekistan.",
-        "Kateryna Lagno of Russia earlier held the youngest-WGM record."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 13"
+        "GM Hou Yifan of China (12 years, 3 months, 8 days in 2006) previously held the youngest-ever WGM record.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -149,10 +133,8 @@
         "India improved from 13th place at WorldSkills Lyon 2024.",
         "India sent its largest-ever contingent of 70 competitors across 63 skills.",
         "Smriti Nambiar won silver in Bakery and the Best of Nation recognition.",
-        "India's participation was coordinated by NSDC under the MSDE."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 13"
+        "India's participation was coordinated by NSDC under the MSDE.",
+        "Static GK: Indian Olympic Association (IOA; est. 1927; HQ New Delhi; President Gagan Narang) oversees India's Olympic and Asian Games participation under the Ministry of Youth Affairs and Sports."
       ]
     },
     {
@@ -174,10 +156,8 @@
         "Roxy Mathew Koll works on climate science communications at IITM.",
         "Neelima Satyam of IIT Indore works on earth sciences and geohazards.",
         "Each AGU award carries prize money of USD 25,000.",
-        "The awards will be presented at AGU's annual meeting in December 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 13"
+        "The awards will be presented at AGU's annual meeting in December 2026.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -198,10 +178,8 @@
       "key_facts": [
         "TakeMe2Space is an Indian spacetech company.",
         "RIDE! Space handles launch mission management.",
-        "The constellation of 6 satellites is to be built over the next few years."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 14"
+        "The constellation of 6 satellites is to be built over the next few years.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -220,12 +198,11 @@
       "correct_answer": "A",
       "explanation": "Statements 1 and 2 are correct; statement 3 is wrong because Sidharatha Mishra's tenure at ICICI Life Insurance is five years, not three. Anup Kumar Saha took over at Kotak Mahindra Bank for three years in place of Ashok Vaswani. Anup Bagchi moved from ICICI Prudential Life Insurance to become MD and CEO of HDFC Bank in place of Sashidhar Jagdishan.",
       "key_facts": [
-        "Anup Kumar Saha was earlier Executive Director of Kotak Mahindra Bank.",
+        "Anup Kumar Saha was earlier former Managing Director / Deputy MD of Bajaj Finance (effective 1 January 2027 at Kotak Mahindra Bank).",
         "Kotak Mahindra Bank was established in 2003 with headquarters in Mumbai.",
-        "Kotak Mahindra Bank's tagline is Let's Make Money Simple."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 15"
+        "Kotak Mahindra Bank's tagline is Let's Make Money Simple.",
+        "Updated Status (Dec 2026): Anup Bagchi assumed charge as MD & CEO of HDFC Bank on 27 October 2026; Anup Kumar Saha takes charge at Kotak Mahindra Bank from 1 January 2027.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -246,10 +223,8 @@
       "key_facts": [
         "The Digital Rupee is referred to as eINR in the facility.",
         "Users can schedule transfers of a fixed amount and frequency.",
-        "Bank of India's MD and CEO is Rajneesh Karnatak."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 15"
+        "Bank of India's MD and CEO is Rajneesh Karnatak.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -270,10 +245,8 @@
       "key_facts": [
         "The September figure was Rs. 2,03,521 crore.",
         "Cumulative April-September collection was Rs. 12,46,278 crore.",
-        "The April-September collection rose 11.6 per cent."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 16"
+        "The April-September collection rose 11.6 per cent.",
+        "Static Banking: GST was introduced on 1 July 2017 via the 101st Constitutional Amendment Act, 2016; the GST Council (Article 279A) is chaired by the Union Finance Minister."
       ]
     },
     {
@@ -294,10 +267,8 @@
       "key_facts": [
         "PACT is a digital platform for aggregating freight demand.",
         "The ZET Marketplace is a digital business-engagement platform for electric freight.",
-        "All stakeholders are connected through a single marketplace structure."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 16"
+        "All stakeholders are connected through a single marketplace structure.",
+        "Static GK (Delhi): NCT of Delhi is governed under Article 239AA of the Constitution and hosts Parliament, Supreme Court, NITI Aayog, PFRDA, NHB, and IBBI."
       ]
     },
     {
@@ -319,10 +290,9 @@
         "The match was played at Barsapara Cricket Stadium, Guwahati.",
         "India won the match by 8 wickets.",
         "Gill made 223 not out from 133 balls.",
-        "Rohit Sharma has three ODI double centuries."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 17"
+        "Rohit Sharma has three ODI double centuries.",
+        "Updated Status (Oct–Dec 2026): Shubman Gill's 117-ball record was subsequently broken on 22 October 2026 by England's Harry Brook (202 off 114 balls vs Sri Lanka at Rawalpindi).",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -343,10 +313,8 @@
       "key_facts": [
         "AIME was started in 2023.",
         "The 2026 edition was the second in the series.",
-        "Subic Bay in the Philippines hosted the 2026 edition."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 17"
+        "Subic Bay in the Philippines hosted the 2026 edition.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -367,10 +335,8 @@
       "key_facts": [
         "The governing law is the Geographical Indications of Goods Act, 1999.",
         "The Act came into force in September 2003.",
-        "The GI Registry is headquartered in Chennai, Tamil Nadu."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 18"
+        "The GI Registry is headquartered in Chennai, Tamil Nadu.",
+        "Static GK (Tamil Nadu): Capital Chennai; CM C. Joseph Vijay; Governor Rajendra Vishwanath Arlekar; leads India with 20 Ramsar sites; National Parks include Guindy, Mudumalai, and Gulf of Mannar."
       ]
     },
     {
@@ -391,10 +357,8 @@
       "key_facts": [
         "The bond issue was completed in September 2026 with a 10-year maturity.",
         "AAA indicates very strong credit quality and very low default risk.",
-        "Block deals on the BSE featured in Mastercard's exit from Pine Labs."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 18"
+        "Block deals on the BSE featured in Mastercard's exit from Pine Labs.",
+        "Static Banking: State Bank of India (SBI; est. 1 July 1955; HQ Mumbai; Tagline 'The Banker to Every Indian') is India's largest PSB and Bucket 4 D-SIB, chaired by Challa Sreenivasulu Setty."
       ]
     },
     {
@@ -415,10 +379,8 @@
       "key_facts": [
         "A port needs 150 MMT of bulk cargo or 7.5 million TEUs to qualify.",
         "The cargo test is applied to the preceding financial year.",
-        "Mundra Port is operated by Adani Ports and SEZ."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 19"
+        "Mundra Port is operated by Adani Ports and SEZ.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -439,10 +401,8 @@
       "key_facts": [
         "PRAMAAN stands for Programme for Recognition and Accreditation of Sustainable Management Practices for Agroforestry And Natural Forestry Resources.",
         "The certification scheme is run by MoEFCC.",
-        "IFWCS was launched in December 2023."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 19"
+        "IFWCS was launched in December 2023.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -463,10 +423,8 @@
       "key_facts": [
         "The final was won 5-0 on 2 October 2026.",
         "Lovlina turned 29 on the day of the final.",
-        "Mary Kom won the first such gold in 2014."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 20"
+        "Mary Kom won the first such gold in 2014.",
+        "Static GK: Indian Olympic Association (IOA; est. 1927; HQ New Delhi; President Gagan Narang) oversees India's Olympic and Asian Games participation under the Ministry of Youth Affairs and Sports."
       ]
     },
     {
@@ -487,10 +445,8 @@
       "key_facts": [
         "India's previous women's hockey Asian Games gold came in 1982.",
         "The final was won 1-0 against China.",
-        "The gold carried automatic qualification for Los Angeles 2028."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 20"
+        "The gold carried automatic qualification for Los Angeles 2028.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -511,10 +467,8 @@
       "key_facts": [
         "The Global Cooling Pledge was launched at the 2023 UN Climate Change Conference.",
         "It is described as the world's first collective commitment on cooling emissions.",
-        "The awards recognise sustainable cooling and protection from heatwaves."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 20"
+        "The awards recognise sustainable cooling and protection from heatwaves.",
+        "Static Banking: UNEP (est. 5 June 1972; HQ Nairobi, Kenya) coordinates global environmental action; UNFCCC Secretariat is headquartered in Bonn, Germany."
       ]
     },
     {
@@ -535,10 +489,8 @@
       "key_facts": [
         "Participants in the mission are called Sea Riders.",
         "The ship sailed from Chennai towards Perth, Australia.",
-        "India, Australia, Japan and the United States form the QUAD."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 20"
+        "India, Australia, Japan and the United States form the QUAD.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -559,10 +511,8 @@
       "key_facts": [
         "Morocco's capital is Rabat.",
         "Morocco's currency is the Moroccan Dirham.",
-        "Both appointments were reported on 1 October 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes 28 Sep to 3 Oct, page 11"
+        "Both appointments were reported on 1 October 2026.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -585,11 +535,8 @@
         "Gram MSP was raised by Rs. 83 to Rs. 5,958 per quintal.",
         "Barley MSP rose by Rs. 136 to Rs. 2,286 per quintal.",
         "Estimated payout under the Rabi price policy is Rs. 90,962 crore.",
-        "Rabi MSP 2027–28 (CCEA chaired by PM Modi): Estimated farmer payout ₹90,962 crore."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 1",
-        "Weekly Short Notes (5–10 Oct 2026)"
+        "Rabi MSP 2027–28 (CCEA chaired by PM Modi): Estimated farmer payout ₹90,962 crore.",
+        "Static GK: FIFA (est. 1904; HQ Zurich, Switzerland) is the global football governing body; AIFF (est. 1937; HQ New Delhi) governs football in India."
       ]
     },
     {
@@ -610,12 +557,8 @@
       "key_facts": [
         "PM-DHARA stands for PM-Developing Harmonized and Accelerated Renewable-energy Access.",
         "The intra-state transmission component is Rs. 1,36,378 crore.",
-        "The scheme supports a 900 GW non-fossil capacity target for 2035."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 2",
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Abhijeet Sir Rockstar Bullet Questions"
+        "The scheme supports a 900 GW non-fossil capacity target for 2035.",
+        "Static Banking & Schemes: Flagship central welfare and credit schemes are routed via Direct Benefit Transfer (DBT) through the JAM Trinity (Jan Dhan–Aadhaar–Mobile) and monitored under PFMS."
       ]
     },
     {
@@ -640,12 +583,8 @@
         "Japan earlier hosted in Tokyo in 1958 and Hiroshima in 1994.",
         "Asian Games 2026 Top 5: 1st China (169G-89S-83B = 341), 2nd Japan (83-95-91 = 269), 3rd South Korea (39-43-68 = 150), 4th India (21-27-37 = 85), 5th Uzbekistan (21-25-24 = 70).",
         "India's Top Sports: Archery (5G-2S-2B = 9), Shooting (3G-8S-4B = 15), Boxing (3G-0S-3B = 6), Wrestling (2G-2S-2B = 6, incl. Aman Sehrawat Gold), Cricket (2G — Men's & Women's).",
-        "Asian Para Games 2026 (18–24 Oct, Aichi-Nagoya): 176 Indian athletes (116M, 60F) in 12 sports; Flagbearers: Pramod Bhagat & Bhavina Patel."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 7",
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "Asian Para Games 2026 (18–24 Oct, Aichi-Nagoya): 176 Indian athletes (116M, 60F) in 12 sports; Flagbearers: Pramod Bhagat & Bhavina Patel.",
+        "Static GK: Indian Olympic Association (IOA; est. 1927; HQ New Delhi; President Gagan Narang) oversees India's Olympic and Asian Games participation under the Ministry of Youth Affairs and Sports."
       ]
     },
     {
@@ -671,13 +610,9 @@
         "63rd MPC Policy Rates (Oct 2026): Repo 5.50%, Reverse Repo 3.35%, SDF 5.25%, MSF 5.75%, Bank Rate 5.75%, CRR 3.00%, SLR 18.00%.",
         "Daily CRR Maintenance (eff. 16 Oct 2026): Raised from 90% to 99% (headline CRR unchanged at 3%, fortnightly avg 100%).",
         "Paytm Payments Bank removed from the Second Schedule of the RBI Act, 1934.",
-        "Other Oct 2026 RBI measures: FRB 2028 interest rate set at 6.45%; Special Forex Window announced for state-run Oil Marketing Companies (OMCs); ATM cassette-swap monitoring allowed to be delegated to Committee of Executives; CIC Certificate of Registration granted to Indiabulls Limited."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 14",
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Parcham October 2026 Monthly CA"
+        "Other Oct 2026 RBI measures: FRB 2028 interest rate set at 6.45%; Special Forex Window announced for state-run Oil Marketing Companies (OMCs); ATM cassette-swap monitoring allowed to be delegated to Committee of Executives; CIC Certificate of Registration granted to Indiabulls Limited.",
+        "Updated Status (4 Dec 2026 — 64th MPC): Repo Rate hiked +50 bps to 6.00%, SDF 5.75%, MSF & Bank Rate 6.25%, FY27 GDP 7.5%, FY27 CPI 5.3%; stance retained as Calibrated Tightening.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -698,10 +633,8 @@
       "key_facts": [
         "Baroda BNP Asset Management Company holds the remaining 19.90 per cent.",
         "In July 2026 PFRDA cleared BoB, Motilal Oswal AMC and Bajaj as sponsors.",
-        "Bank of Baroda was established in 1908 with headquarters in Vadodara."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 4"
+        "Bank of Baroda was established in 1908 with headquarters in Vadodara.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -722,10 +655,8 @@
       "key_facts": [
         "The bond matures in September 2031.",
         "AAA is the highest domestic credit rating assigned by these agencies.",
-        "NABARD was established in 1982 with headquarters in Mumbai."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 5"
+        "NABARD was established in 1982 with headquarters in Mumbai.",
+        "Static Banking: NABARD was established on 12 July 1982 (B. Sivaraman Committee; NABARD Act, 1981), is headquartered in Mumbai, and is chaired by Shaji K.V."
       ]
     },
     {
@@ -746,10 +677,8 @@
       "key_facts": [
         "PRAGATI stands for Pro-Active Governance and Timely Implementation.",
         "MoHUA and CSIR-CMERI launched a Swachh Bharat Test Bed at Durgapur.",
-        "SBM-Urban 1.0 was launched on 2 October 2014 for 2014-2019."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 6"
+        "SBM-Urban 1.0 was launched on 2 October 2014 for 2014-2019.",
+        "Static GK (UP): Capital Lucknow; CM Yogi Adityanath; Governor Anandiben Patel; National Park: Dudhwa National Park; 14 Ramsar sites (2nd highest in India)."
       ]
     },
     {
@@ -770,10 +699,8 @@
       "key_facts": [
         "The project includes an additional five years of operation and maintenance.",
         "Traffic will be managed on real-time road conditions rather than fixed timings.",
-        "C-DAC is the Centre for Development of Advanced Computing."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 7"
+        "C-DAC is the Centre for Development of Advanced Computing.",
+        "Static GK (Delhi): NCT of Delhi is governed under Article 239AA of the Constitution and hosts Parliament, Supreme Court, NITI Aayog, PFRDA, NHB, and IBBI."
       ]
     },
     {
@@ -794,10 +721,8 @@
       "key_facts": [
         "The prize money is 12 million Swedish kronor, shared among the winners.",
         "The first Nobel Prizes were awarded in 1901.",
-        "The Physics and Chemistry prizes are decided by the Royal Swedish Academy of Sciences."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 9"
+        "The Physics and Chemistry prizes are decided by the Royal Swedish Academy of Sciences.",
+        "Static GK (Germany): Capital Berlin; Currency Euro (EUR); Hamburg hosts ITLOS and Frankfurt hosts the European Central Bank."
       ]
     },
     {
@@ -818,10 +743,8 @@
       "key_facts": [
         "India added 15 institutions to reach a total of 143 ranked universities.",
         "Turkiye was third with 124 ranked universities.",
-        "MIT, Princeton and Stanford followed Oxford in the global top five."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 10"
+        "MIT, Princeton and Stanford followed Oxford in the global top five.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -842,10 +765,8 @@
       "key_facts": [
         "After the appointments the working strength of the Supreme Court became 37.",
         "The sanctioned strength of the Supreme Court is 38 judges.",
-        "One vacancy remained after the three elevations."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 10"
+        "One vacancy remained after the three elevations.",
+        "Static GK (Gujarat): Capital Gandhinagar; CM Bhupendra Patel; Governor Acharya Devvrat; National Parks: Gir (Asiatic Lions), Blackbuck (Velavadar), Vansda, and Marine (Gulf of Kutch)."
       ]
     },
     {
@@ -866,10 +787,8 @@
       "key_facts": [
         "CGTMSE provides guarantee support for collateral-free credit to MSEs.",
         "M1xchange completed the first CGTMSE-backed TReDS transaction.",
-        "MoMSME, CGTMSE and M1xchange collaborated on the mechanism."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 11"
+        "MoMSME, CGTMSE and M1xchange collaborated on the mechanism.",
+        "Static Banking: SIDBI was established on 2 April 1990 under the SIDBI Act, 1989, is headquartered in Lucknow, Uttar Pradesh, and is headed by CMD Manoj Mittal."
       ]
     },
     {
@@ -891,10 +810,8 @@
         "NCM 2.0 is a Central Sector Scheme.",
         "The earlier National Coastal Mission ran from 2021-22 to 2025-26.",
         "The Rs. 250 crore component covers coastal and marine spatial plans over about 1,000 km.",
-        "The Project Steering Committee is chaired by the Secretary, MoEFCC."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 11"
+        "The Project Steering Committee is chaired by the Secretary, MoEFCC.",
+        "Static Economy: Infrastructure financing in India is supported by NaBFID (est. 2021, HQ Mumbai) and Viability Gap Funding (VGF) under the Department of Economic Affairs."
       ]
     },
     {
@@ -916,10 +833,8 @@
         "Pali was allotted to the Central University of Odisha at Sunabeda.",
         "Prakrit went to the Central University of Gujarat at Kundhela, Vadodara.",
         "India has 11 classical languages, with Tamil recognised first.",
-        "Classical language status was introduced in 2004."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 12"
+        "Classical language status was introduced in 2004.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -941,10 +856,8 @@
         "The scheme's earlier tenure was to end on 30 September 2026.",
         "Extended benefits cover Domestic Tariff Units and Advance Authorisation Holders.",
         "SEZ units and Export Oriented Units are also covered.",
-        "RoDTEP is administered by the Ministry of Finance with Commerce and Industry."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 12"
+        "RoDTEP is administered by the Ministry of Finance with Commerce and Industry.",
+        "Static Banking & Schemes: Flagship central welfare and credit schemes are routed via Direct Benefit Transfer (DBT) through the JAM Trinity (Jan Dhan–Aadhaar–Mobile) and monitored under PFMS."
       ]
     },
     {
@@ -965,10 +878,8 @@
       "key_facts": [
         "The India winner advances to the Startup World Cup Grand Finale in San Francisco.",
         "The Grand Finale carries an investment prize of US$ 1 million.",
-        "IMC 2026 was the tenth edition of the event."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 13"
+        "IMC 2026 was the tenth edition of the event.",
+        "Static Banking: TRAI was established in 1997 under the TRAI Act, 1997 (HQ New Delhi; Chairman Anil Kumar Lahoti) under the Ministry of Communications."
       ]
     },
     {
@@ -989,10 +900,8 @@
       "key_facts": [
         "Uttar Pradesh's capital is Lucknow and its Governor is Anandiben Patel.",
         "The district has undergone multiple name changes.",
-        "Dudhwa is the national park associated with Uttar Pradesh."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 13"
+        "Dudhwa is the national park associated with Uttar Pradesh.",
+        "Static Banking: World Bank Group (est. 1944, Bretton Woods; HQ Washington, D.C.; 189 members; President Ajay Banga) comprises 5 arms: IBRD, IDA, IFC, MIGA, and ICSID."
       ]
     },
     {
@@ -1013,10 +922,8 @@
       "key_facts": [
         "The ceremonial parade was held at Hindon Air Force Station, Ghaziabad.",
         "A ceremonial flypast was part of the 2026 celebrations.",
-        "The IAF Day parade took place on 8 October 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 19"
+        "The IAF Day parade took place on 8 October 2026.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -1037,10 +944,9 @@
       "key_facts": [
         "NSE's market capitalisation was about Rs. 4.5 lakh crore.",
         "Hong Kong Exchanges and Clearing was second at USD 63.6 billion.",
-        "NSE's MD and CEO is Ashishkumar Chauhan."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 19"
+        "NSE's MD and CEO is Ashishkumar Chauhan.",
+        "Updated Status (26 Nov 2026): NSE rose from 6th to become the world's 3rd-largest listed stock exchange operator (~USD 64.1 billion / Rs. 6 lakh crore), behind CME Group and ICE.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -1061,10 +967,8 @@
       "key_facts": [
         "The Ramanujan Prize was first awarded in 2005.",
         "Mahesh Kakde works at the Indian Institute of Science, Bengaluru.",
-        "The SASTRA-Ramanujan Award 2026 went to Sarah Peluse of Stanford University."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 22"
+        "The SASTRA-Ramanujan Award 2026 went to Sarah Peluse of Stanford University.",
+        "Static GK (Karnataka): Capital Bengaluru; Governor Dr. Sudha Yadav; National Parks include Bandipur, Nagarhole, Bannerghatta, Kudremukh, and Anshi."
       ]
     },
     {
@@ -1085,10 +989,8 @@
       "key_facts": [
         "The 2026 theme was Blue Geographies, New Aspirations: Trade, Technology, and Trust at Sea.",
         "The knowledge partners included the OECD and the German Maritime Museum.",
-        "MENA2050 was also a knowledge partner."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 22"
+        "MENA2050 was also a knowledge partner.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -1109,10 +1011,8 @@
       "key_facts": [
         "His career spanned more than four decades.",
         "He worked in Hindi, Marathi and Tamil film industries.",
-        "He began his career in theatre."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 23"
+        "He began his career in theatre.",
+        "Static GK (Awards): Nobel Prizes (est. 1901; Economics added 1968 by Sveriges Riksbank) are awarded on 10 December; Bharat Ratna (est. 1954) is India's highest civilian honour; Dadasaheb Phalke Award (est. 1969) is India's highest cinema honour."
       ]
     },
     {
@@ -1133,10 +1033,8 @@
       "key_facts": [
         "The ship's maximum speed is 20 knots and beam 31.5 metres.",
         "Traditional launch honours were performed by Laila Swaminathan.",
-        "Laila Swaminathan is President of the Navy Wives Wellness Association."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 26"
+        "Laila Swaminathan is President of the Navy Wives Wellness Association.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -1157,10 +1055,8 @@
       "key_facts": [
         "ITLA will act as the apex body for integrated transport and logistics planning.",
         "Its functions include research, project appraisal and data analytics.",
-        "It will also handle monitoring and impact assessment."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 24"
+        "It will also handle monitoring and impact assessment.",
+        "Static GK (Banking Exam Tip): Important Days (exact date + annual theme) and Books & Authors (author + dignitary who released it) are high-frequency 1-mark questions in RRB PO/Clerk Mains GA."
       ]
     },
     {
@@ -1181,10 +1077,9 @@
       "key_facts": [
         "The two flagbearers have 8 Asian Para Games medals between them.",
         "The send-off ceremony was held in New Delhi.",
-        "The contingent was organised by the Paralympic Committee of India."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 25"
+        "The contingent was organised by the Paralympic Committee of India.",
+        "Updated Status: Although Bhavina Patel was named pre-Games alongside Pramod Bhagat, Simran Sharma marched with Pramod Bhagat as Opening Ceremony flag-bearer in Aichi-Nagoya (final competing contingent: 167 athletes across 11 sports).",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -1205,10 +1100,8 @@
       "key_facts": [
         "Five earlier circulars or guidelines were withdrawn and consolidated.",
         "Accuracy verification of machines is mandatory on a quarterly basis.",
-        "Notes of discontinued series are automatically classified as unfit."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 23"
+        "Notes of discontinued series are automatically classified as unfit.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -1229,10 +1122,8 @@
       "key_facts": [
         "The mechanism promotes advanced low-carbon technologies and climate finance.",
         "It also supports high-integrity emission reductions and removals in India.",
-        "The manual launch was held in New Delhi."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 17"
+        "The manual launch was held in New Delhi.",
+        "Static GK (Delhi): NCT of Delhi is governed under Article 239AA of the Constitution and hosts Parliament, Supreme Court, NITI Aayog, PFRDA, NHB, and IBBI."
       ]
     },
     {
@@ -1253,10 +1144,8 @@
       "key_facts": [
         "The Ladakh list also includes 2 mountain passes, 1 valley, 1 river, 1 lake and 1 other water body.",
         "The objective is standardisation of names on official maps.",
-        "The Survey of India is the official mapping agency of the country."
-      ],
-      "sources": [
-        "Weekly Short Notes 5 Oct to 10 Oct, page 18"
+        "The Survey of India is the official mapping agency of the country.",
+        "Static GK (Ladakh): UT formed on 31 October 2019; Hemis National Park is India's largest National Park by area and famous for snow leopards."
       ]
     },
     {
@@ -1277,10 +1166,8 @@
       "key_facts": [
         "The earlier instructions on cassette swaps were issued on 31 March 2022.",
         "A cassette swap replaces a lockable cash cassette during cash replenishment.",
-        "The circular came from the RBI's Department of Currency Management."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 1"
+        "The circular came from the RBI's Department of Currency Management.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -1301,10 +1188,8 @@
       "key_facts": [
         "The formula is FRB interest rate equals average WAY plus 0.64 per cent.",
         "The rate is reset every half year.",
-        "The applicable window runs from 4 October 2026 to 3 April 2027."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 1"
+        "The applicable window runs from 4 October 2026 to 3 April 2027.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -1325,10 +1210,8 @@
       "key_facts": [
         "The earlier restriction on onboarding new customers was imposed on 11 March 2022.",
         "The restriction cited material supervisory concerns.",
-        "The Banking Regulation Act, 1949 and Companies Act, 2013 are relevant to the action."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 1"
+        "The Banking Regulation Act, 1949 and Companies Act, 2013 are relevant to the action.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -1349,10 +1232,9 @@
       "key_facts": [
         "The new norm relates to daily maintenance of the prescribed CRR amount, not the headline rate.",
         "The RBI cited a comprehensive review of prevailing liquidity conditions.",
-        "The headline CRR of 3 per cent was left unchanged."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 2"
+        "The headline CRR of 3 per cent was left unchanged.",
+        "Updated Status (1 Dec 2026): RBI reduced the minimum daily CRR maintenance requirement back from 99% to 90% of prescribed CRR effective from the fortnight beginning 1 December 2026.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -1373,10 +1255,8 @@
       "key_facts": [
         "The scheme involved is the PM Vishwakarma Scheme.",
         "The aim is a wider customer base and increased market reach.",
-        "The partnership targets traditional artisans and craftspeople."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 2"
+        "The partnership targets traditional artisans and craftspeople.",
+        "Static Banking: SIDBI was established on 2 April 1990 under the SIDBI Act, 1989, is headquartered in Lucknow, Uttar Pradesh, and is headed by CMD Manoj Mittal."
       ]
     },
     {
@@ -1397,10 +1277,8 @@
       "key_facts": [
         "The committee addresses occupational stress and heavy judicial workloads.",
         "It also seeks to reduce mental exhaustion faced by judges.",
-        "The 2026 World Mental Health Day theme was Lived experiences heard: real voices, real change."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 2"
+        "The 2026 World Mental Health Day theme was Lived experiences heard: real voices, real change.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -1421,10 +1299,8 @@
       "key_facts": [
         "Mali's Prime Minister is Abdoulaye Maiga.",
         "World Cotton Day is observed on 7 October.",
-        "The 2026 World Cotton Day was the 6th edition."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 3"
+        "The 2026 World Cotton Day was the 6th edition.",
+        "Static GK (Banking Exam Tip): Important Days (exact date + annual theme) and Books & Authors (author + dignitary who released it) are high-frequency 1-mark questions in RRB PO/Clerk Mains GA."
       ]
     },
     {
@@ -1443,12 +1319,10 @@
       "correct_answer": "C",
       "explanation": "Statements 1 and 3 are correct; statement 2 is wrong because the Peace Prize is presented in Oslo, not Stockholm. Pillay is an 85-year-old South African jurist of Indian Tamil descent. The prize amount is 12 million Swedish kronor.",
       "key_facts": [
-        "She is described as a judge of the International Court of Justice.",
+        "She is described as a ad hoc judge of the International Court of Justice (in The Gambia v. Myanmar).",
         "She was honoured for efforts to promote peace and international law.",
-        "Earlier Indian-origin laureates listed are Mother Teresa in 1979 and Kailash Satyarthi in 2014."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 3"
+        "Earlier Indian-origin laureates listed are Mother Teresa in 1979 and Kailash Satyarthi in 2014.",
+        "Static GK (Norway): Capital Oslo; Currency Norwegian Krone (NOK)."
       ]
     },
     {
@@ -1469,10 +1343,8 @@
       "key_facts": [
         "The expedition was led by Lieutenant Colonel Chirag Chatterjee.",
         "It was flagged off on 21 August 2026 from the Manekshaw Centre.",
-        "Mt Kamet in Chamoli district is India's third-highest peak."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 4"
+        "Mt Kamet in Chamoli district is India's third-highest peak.",
+        "Static GK: Indian Army (Army Day: 15 January; HQ New Delhi; Chief of the Army Staff: General Upendra Dwivedi; 3rd Chief of Defence Staff: General N.S. Raja Subramani)."
       ]
     },
     {
@@ -1493,10 +1365,8 @@
       "key_facts": [
         "Ambaji Mohanthal is the traditional Mohanthal prasad of the Ambaji Temple.",
         "Gujarat's capital is Gandhinagar and its Chief Minister is Bhupendra Patel.",
-        "Gujarat's Governor is Acharya Devvrat."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 5"
+        "Gujarat's Governor is Acharya Devvrat.",
+        "Static GK (Gujarat): Capital Gandhinagar; CM Bhupendra Patel; Governor Acharya Devvrat; National Parks: Gir (Asiatic Lions), Blackbuck (Velavadar), Vansda, and Marine (Gulf of Kutch)."
       ]
     },
     {
@@ -1517,10 +1387,8 @@
       "key_facts": [
         "Article 324 vests superintendence of elections in the Election Commission.",
         "The appointment was made in October 2026.",
-        "Prakash Rajpurohit succeeded Sanjay Kumar."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 5"
+        "Prakash Rajpurohit succeeded Sanjay Kumar.",
+        "Static Polity: Key Constitutional Articles — Art. 82 (Delimitation), Art. 124 (Supreme Court), Art. 153-155 (Governors), Art. 239 (UTs), Art. 324 (Election Commission), Art. 368 (Constitutional Amendment)."
       ]
     },
     {
@@ -1529,7 +1397,7 @@
       "topic": "57th GST Council meeting",
       "difficulty": "Moderate",
       "question_type": "2026-10-13",
-      "question": "The 57th GST Council meeting, chaired by Nirmala Sitharaman in New Delhi, left all GST rates unchanged. Consider the following statements: 1. The threshold for arrest and prosecution in tax-evasion cases was raised from Rs. 1 crore to Rs. 5 crore. 2. No new notices will be issued for dues or disputes below Rs. 10,000. 3. The departmental response deadline for refunds was cut from 15 days to 10 days. Which of the statements given above are correct?",
+      "question": "The 57th GST Council meeting, chaired by Nirmala Sitharaman in New Delhi, left most GST rates unchanged. Consider the following statements: 1. The Council recommended withdrawing arrest powers (omitting Section 69 of the CGST Act) and raising the prosecution threshold (Section 132) from Rs. 1 crore to Rs. 5 crore. 2. No new notices will be issued for dues or disputes below Rs. 10,000. 3. The departmental response deadline for refunds was cut from 15 days to 10 days. Which of the statements given above are correct?",
       "options": {
         "A": "1 and 2 only",
         "B": "2 and 3 only",
@@ -1537,18 +1405,14 @@
         "D": "1, 2 and 3"
       },
       "correct_answer": "D",
-      "explanation": "All three statements are correct. The threshold for arrest and prosecution in tax-evasion cases was raised from Rs. 1 crore to Rs. 5 crore. No new notices will be issued for dues or disputes below Rs. 10,000, and existing minor cases below that amount would be closed or withdrawn. The departmental response deadline for refunds was reduced from 15 days to 10 days to release traders' funds faster.",
+      "explanation": "All three statements are correct. The 57th GST Council recommended withdrawing arrest powers altogether (omitting Section 69 of the CGST Act) and raising the prosecution threshold (Section 132) from Rs. 1 crore to Rs. 5 crore. No new notices will be issued for dues or disputes below Rs. 10,000, and existing minor cases below that amount would be closed or withdrawn. The departmental response deadline for refunds was reduced from 15 days to 10 days to release traders' funds faster.",
       "key_facts": [
         "Cases involving evasion below Rs. 5 crore get relief from stringent action such as imprisonment.",
         "Existing minor cases below Rs. 10,000 would be closed or withdrawn.",
         "The refund change aims at faster release of traders' funds.",
-        "57th GST Council (New Delhi, chaired by FM Nirmala Sitharaman): No change in GST rates; Arrest/prosecution threshold for tax evasion raised from ₹1 crore to ₹5 crore.",
-        "New GST Standing Committee: 12 states total (5 large, 4 medium, 3 small) — 5 permanent (Karnataka, Maharashtra, UP, Gujarat, Tamil Nadu) + 7 rotating every 2 years."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 6",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)"
+        "57th GST Council (New Delhi, chaired by FM Nirmala Sitharaman): Recommended omitting Section 69 (withdrawing arrest powers) and raising the Section 132 prosecution threshold from ₹1 crore to ₹5 crore.",
+        "New GST Standing Committee: 12 states total (5 large, 4 medium, 3 small) — 5 permanent (Karnataka, Maharashtra, UP, Gujarat, Tamil Nadu) + 7 rotating every 2 years.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -1569,10 +1433,8 @@
       "key_facts": [
         "The certification covers prasad safety and hygiene.",
         "Ati Vishisht is the highest grade under the BHOG initiative.",
-        "FSSAI is the Food Safety and Standards Authority of India."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 7"
+        "FSSAI is the Food Safety and Standards Authority of India.",
+        "Static GK: Indian Olympic Association (IOA; est. 1927; HQ New Delhi; President Gagan Narang) oversees India's Olympic and Asian Games participation under the Ministry of Youth Affairs and Sports."
       ]
     },
     {
@@ -1593,10 +1455,8 @@
       "key_facts": [
         "The national conference theme was Water as the Elixir of Life.",
         "The NHRC works on prison reforms and policy advocacy.",
-        "The NHRC is headquartered in New Delhi."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 7"
+        "The NHRC is headquartered in New Delhi.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -1617,10 +1477,8 @@
       "key_facts": [
         "The project is still under exploration and planning.",
         "Singapore's Prime Minister is Lawrence Wong.",
-        "India reaffirmed commitment to the ASEAN-India Plan of Action 2026-2030."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 8"
+        "India reaffirmed commitment to the ASEAN-India Plan of Action 2026-2030.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -1641,10 +1499,8 @@
       "key_facts": [
         "The award is France's highest civilian distinction.",
         "Sunil Bharti Mittal is Founder and Chairman of Bharti Enterprises.",
-        "The order was created in 1802 by Napoleon Bonaparte."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 8"
+        "The order was created in 1802 by Napoleon Bonaparte.",
+        "Static GK (France): Capital Paris; Currency Euro (EUR); hosts UNESCO, OECD, and FATF headquarters."
       ]
     },
     {
@@ -1665,10 +1521,8 @@
       "key_facts": [
         "The prize was established by Sveriges Riksbank, Sweden's central bank.",
         "The prize money is 12 million Swedish kronor.",
-        "Both laureates are based in the United States."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 8"
+        "Both laureates are based in the United States.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -1689,10 +1543,8 @@
       "key_facts": [
         "The participants are the Indian Navy and the Russian Federation Navy.",
         "INDRA-2026 was the 15th edition of the exercise.",
-        "Vladivostok hosted the harbour phase in Russia."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 9"
+        "Vladivostok hosted the harbour phase in Russia.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -1713,10 +1565,8 @@
       "key_facts": [
         "The appointment was reported on 14 October 2026.",
         "Anup Bagchi was concurrently MD and CEO of HDFC Bank.",
-        "V. N. Srivatsan was Chief Compliance Officer of HDFC Bank."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 9"
+        "V. N. Srivatsan was Chief Compliance Officer of HDFC Bank.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -1738,10 +1588,8 @@
         "Braj Mohan Ram was appointed Governor of Odisha, replacing Hari Babu Kambhampati.",
         "Om Prakash Mathur was appointed Governor of Kerala, replacing Rajendra Vishwanath Arlekar.",
         "Dr. Sudha Yadav was appointed Governor of Karnataka, replacing Thawar Chand Gehlot.",
-        "Dushyant Gautam was appointed Governor of Sikkim."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 10"
+        "Dushyant Gautam was appointed Governor of Sikkim.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -1762,10 +1610,8 @@
       "key_facts": [
         "Only the three major public-sector oil companies are covered.",
         "Dollars are routed through designated banks rather than sold directly to the OMCs.",
-        "The three companies are IOC, HPCL and BPCL."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 10"
+        "The three companies are IOC, HPCL and BPCL.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -1786,10 +1632,8 @@
       "key_facts": [
         "The cell aims to reward farmers adopting climate-friendly agricultural practices.",
         "It also seeks to promote carbon sequestration.",
-        "The World Bank was established in 1944 and has 189 members."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 10"
+        "The World Bank was established in 1944 and has 189 members.",
+        "Static Banking: World Bank Group (est. 1944, Bretton Woods; HQ Washington, D.C.; 189 members; President Ajay Banga) comprises 5 arms: IBRD, IDA, IFC, MIGA, and ICSID."
       ]
     },
     {
@@ -1810,10 +1654,8 @@
       "key_facts": [
         "The development period is four months.",
         "Operations and maintenance support runs for 12 months.",
-        "DigiLocker lets users store and retrieve official documents digitally."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 11"
+        "DigiLocker lets users store and retrieve official documents digitally.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -1834,10 +1676,8 @@
       "key_facts": [
         "The scheme runs from 2025-26 to 2030-31, a six-year period.",
         "Total outlay is Rs. 1.44 lakh crore over six years.",
-        "The average performance score rose from 18.85 in April 2026 to 46.89 in August 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 11"
+        "The average performance score rose from 18.85 in April 2026 to 46.89 in August 2026.",
+        "Static GK (Bihar): Capital Patna; CM Samrat Choudhary; Governor Lt Gen (Retd.) Syed Ata Hasnain; National Park: Valmiki National Park (Tiger Reserve)."
       ]
     },
     {
@@ -1858,10 +1698,8 @@
       "key_facts": [
         "In June 2024 the winners were Jasprit Bumrah and Smriti Mandhana.",
         "In September 2025 the winners were Abhishek Sharma and Smriti Mandhana.",
-        "Gill's award followed his fastest ODI double century."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 12"
+        "Gill's award followed his fastest ODI double century.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -1882,10 +1720,8 @@
       "key_facts": [
         "The 2024 edition was also held at Simon's Town, South Africa.",
         "IBSAMAR IX was the ninth edition of the exercise.",
-        "The exercise is a naval one."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 12"
+        "The exercise is a naval one.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -1906,10 +1742,8 @@
       "key_facts": [
         "The book highlights the cricket journey of Sanjay Jagdale.",
         "Sunil Gavaskar is a former Indian cricket captain.",
-        "Ankuran Dutta co-authored a book on Bhupen Hazarika."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 12"
+        "Ankuran Dutta co-authored a book on Bhupen Hazarika.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -1930,10 +1764,8 @@
       "key_facts": [
         "West Bengal's capital is Kolkata.",
         "The state's national parks include Sundarbans, Buxa and Neora Valley.",
-        "Gorumara, Jaldapara and Singalila are also national parks in the state."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 13"
+        "Gorumara, Jaldapara and Singalila are also national parks in the state.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -1954,10 +1786,8 @@
       "key_facts": [
         "The projection refers to calendar year 2026, not a financial year.",
         "The IMF separately projected 7 per cent for India in FY27.",
-        "The OECD raised its FY27 forecast for India to 7.1 per cent."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 14"
+        "The OECD raised its FY27 forecast for India to 7.1 per cent.",
+        "Static Banking: MoSPI (NSO) releases CPI (Base 2024=100), GDP (Base 2022-23), and IIP (Base 2022-23); DPIIT (Ministry of Commerce & Industry) releases WPI (Base 2022-23)."
       ]
     },
     {
@@ -1978,10 +1808,8 @@
       "key_facts": [
         "The IMF numbers came in the World Economic Outlook.",
         "India's FY27 forecast was raised by 0.6 percentage points.",
-        "India's FY28 forecast was raised by 0.3 percentage points."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 14"
+        "India's FY28 forecast was raised by 0.3 percentage points.",
+        "Static Banking: IMF (est. 1944, Bretton Woods; HQ Washington, D.C.; 191 members; MD Kristalina Georgieva) publishes the World Economic Outlook and uses Special Drawing Rights (SDR)."
       ]
     },
     {
@@ -2002,10 +1830,8 @@
       "key_facts": [
         "The top six states accounted for 67.1 per cent of total project cost in FY26.",
         "Karnataka, Andhra Pradesh and Tamil Nadu were fourth, fifth and sixth.",
-        "The data appeared in the RBI's September 2026 Bulletin."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 14"
+        "The data appeared in the RBI's September 2026 Bulletin.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -2026,10 +1852,8 @@
       "key_facts": [
         "SAI was established in 1984 with headquarters in New Delhi.",
         "SAI's Director General is Hari Ranjan Rao.",
-        "IOCL's Chairman is Arvindar Singh Sahney."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 14"
+        "IOCL's Chairman is Arvindar Singh Sahney.",
+        "Static GK: Indian Olympic Association (IOA; est. 1927; HQ New Delhi; President Gagan Narang) oversees India's Olympic and Asian Games participation under the Ministry of Youth Affairs and Sports."
       ]
     },
     {
@@ -2050,10 +1874,8 @@
       "key_facts": [
         "India's initial support is Rs. 150 crore over FY2023-24 to FY2027-28.",
         "The alliance lists 29 member states and 5 observer countries.",
-        "Eleven additional range nations have indicated formal consent."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 15"
+        "Eleven additional range nations have indicated formal consent.",
+        "Static Banking: IBBI was established on 1 October 2016 under the Insolvency and Bankruptcy Code (IBC), 2016, is headquartered in New Delhi, and is chaired by Rahul Madan."
       ]
     },
     {
@@ -2074,10 +1896,8 @@
       "key_facts": [
         "Of the 396 projects, 256 were sanctioned and 198 under implementation.",
         "Gati Shakti Vishwavidyalaya is in Vadodara and was established in 2022.",
-        "The Pune-Bengaluru Expressway is 699 km long."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 15"
+        "The Pune-Bengaluru Expressway is 699 km long.",
+        "Static Banking & Schemes: Flagship central welfare and credit schemes are routed via Direct Benefit Transfer (DBT) through the JAM Trinity (Jan Dhan–Aadhaar–Mobile) and monitored under PFMS."
       ]
     },
     {
@@ -2098,10 +1918,8 @@
       "key_facts": [
         "The UAE honoured him with the First Class Order of Zayed II.",
         "That UAE award was conferred by President Sheikh Mohamed bin Zayed Al Nahyan.",
-        "Machchhar works for the airline flydubai."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 15"
+        "Machchhar works for the airline flydubai.",
+        "Static GK (UAE): Capital Abu Dhabi; Currency UAE Dirham (AED); Central Bank of the UAE oversees Aani instant payments."
       ]
     },
     {
@@ -2122,10 +1940,8 @@
       "key_facts": [
         "Shreyas has a design speed of 23 knots and a range of 8,500 nautical miles.",
         "GRSE earlier launched Sanghmitra on 20 May 2026 and Shruti on 11 August 2026.",
-        "The contract falls under the Buy (Indian-IDDM) category."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 16"
+        "The contract falls under the Buy (Indian-IDDM) category.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -2146,10 +1962,8 @@
       "key_facts": [
         "The meeting was the first of its kind under BIMSTEC.",
         "The grouping links South Asian and Southeast Asian countries around the Bay of Bengal.",
-        "The meeting was held in New Delhi."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 16"
+        "The meeting was held in New Delhi.",
+        "Static Banking: BIMSTEC (est. 6 June 1997, Bangkok Declaration; Secretariat in Dhaka, Bangladesh) has 7 members: Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka, and Thailand."
       ]
     },
     {
@@ -2170,10 +1984,8 @@
       "key_facts": [
         "Glasgow in Scotland was second with 94.9.",
         "Bogota in Colombia was third with 94.5.",
-        "Bodrum in Turkiye and Manchester in the UK completed the top five."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 17"
+        "Bodrum in Turkiye and Manchester in the UK completed the top five.",
+        "Static Banking: World Bank Group (est. 1944, Bretton Woods; HQ Washington, D.C.; 189 members; President Ajay Banga) comprises 5 arms: IBRD, IDA, IFC, MIGA, and ICSID."
       ]
     },
     {
@@ -2194,10 +2006,8 @@
       "key_facts": [
         "WPI inflation climbed 1.47 percentage points over August.",
         "CPI inflation climbed 0.71 percentage points over August.",
-        "The WPI base year was shifted to 2022-23."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 17"
+        "The WPI base year was shifted to 2022-23.",
+        "Static Banking: MoSPI (NSO) releases CPI (Base 2024=100), GDP (Base 2022-23), and IIP (Base 2022-23); DPIIT (Ministry of Commerce & Industry) releases WPI (Base 2022-23)."
       ]
     },
     {
@@ -2220,12 +2030,8 @@
         "Fairfax holds about 40 per cent of Kerala-based CSB Bank.",
         "IDBI Bank was established in 1964 with headquarters in Mumbai.",
         "Total Stake Sold: 60.72% (GoI 30.48% + LIC 30.24%) for ₹52,878 crore to Fairfax Financial Holdings (Canada Inc.).",
-        "Residual Stakes: Government of India 15%; LIC 19%."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 17",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Parcham October 2026 Monthly CA"
+        "Residual Stakes: Government of India 15%; LIC 19%.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -2249,11 +2055,8 @@
         "NSAP was launched on 15 August 1995 under the Ministry of Rural Development.",
         "NSAP Continuation (2026–27 to 2030–31): Outlay ₹53,428 crore; Renamed Pradhan Mantri Samajik Sahayata Yojana.",
         "Sub-scheme Renamings: IGNOAPS → PM Vridhavastha Pension Yojana; IGNWPS → PM Vidhawa Pension Yojana; IGNDPS → PM Divyangjan Pension Yojana; NFBS → PM Parivar Labh Yojana.",
-        "Related Oct 2026 Cabinet approvals: Railway Productivity Linked Bonus (PLB) for 78 days; ₹1,789.52 crore Intelligent Traffic System for Delhi; Extension of RELIEF scheme timelines."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 18",
-        "Weekly Short Notes (12–17 Oct 2026)"
+        "Related Oct 2026 Cabinet approvals: Railway Productivity Linked Bonus (PLB) for 78 days; ₹1,789.52 crore Intelligent Traffic System for Delhi; Extension of RELIEF scheme timelines.",
+        "Static Banking & Schemes: Flagship central welfare and credit schemes are routed via Direct Benefit Transfer (DBT) through the JAM Trinity (Jan Dhan–Aadhaar–Mobile) and monitored under PFMS."
       ]
     },
     {
@@ -2274,10 +2077,8 @@
       "key_facts": [
         "The bonus is paid annually before Durga Puja and Dussehra.",
         "Passenger traffic in 2025-26 was 7.41 billion.",
-        "The approval was given by the Union Cabinet chaired by the Prime Minister."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 18"
+        "The approval was given by the Union Cabinet chaired by the Prime Minister.",
+        "Static GK (Banking Exam Tip): Important Days (exact date + annual theme) and Books & Authors (author + dignitary who released it) are high-frequency 1-mark questions in RRB PO/Clerk Mains GA."
       ]
     },
     {
@@ -2298,10 +2099,8 @@
       "key_facts": [
         "A designated Class-I officer leads at block or ward level.",
         "Three ministries are involved: Health, Youth Affairs and Sports, and Defence.",
-        "The campaign targets prevention, early diagnosis, timely treatment and stigma reduction."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 19"
+        "The campaign targets prevention, early diagnosis, timely treatment and stigma reduction.",
+        "Static Banking: The Quad (Quadrilateral Security Dialogue) comprises four democracies: India, USA, Japan, and Australia."
       ]
     },
     {
@@ -2322,10 +2121,8 @@
       "key_facts": [
         "INDRA is the India-Russia naval series, which began in 2003.",
         "IBSAMAR, with Brazil and South Africa, was first held in 2008.",
-        "KONKAN pairs the Indian Navy with the British Royal Navy."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 19"
+        "KONKAN pairs the Indian Navy with the British Royal Navy.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -2346,10 +2143,8 @@
       "key_facts": [
         "The Audacity of Being was written by actor Shefali Shah.",
         "A Century of Service - The RSS in 100 Acts of Seva is by Dr. Tamilisai Soundararajan.",
-        "Dr. Tamilisai Soundararajan is a former Governor of Telangana."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 19"
+        "Dr. Tamilisai Soundararajan is a former Governor of Telangana.",
+        "Static GK (Banking Exam Tip): Important Days (exact date + annual theme) and Books & Authors (author + dignitary who released it) are high-frequency 1-mark questions in RRB PO/Clerk Mains GA."
       ]
     },
     {
@@ -2371,12 +2166,8 @@
         "Mainpuri's other Ramsar site is Saman Bird Sanctuary.",
         "The Ramsar Convention was adopted in 1971 in Ramsar, Iran.",
         "The Convention came into force in 1975 and India joined in 1982.",
-        "Cross-source note: Weekly Short Notes & PIB Marathon cite 103 sites total; Parcham Oct transcript mentions 113."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 21",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Parcham October 2026 Monthly CA"
+        "Verified Status (Dec 2026): India has 103 designated Ramsar sites covering over 13.87 lakh hectares across 28 States and UTs (Tamil Nadu 1st with 20, UP 2nd with 14).",
+        "Static Banking: Ramsar Convention on Wetlands (adopted 2 February 1971 in Ramsar, Iran; India joined 1 February 1982); India has 103 Ramsar sites (1st in Asia, 3rd globally; Tamil Nadu leads with 20, UP 2nd with 14)."
       ]
     },
     {
@@ -2397,10 +2188,8 @@
       "key_facts": [
         "She played for Mumbai in domestic cricket.",
         "Her international career spanned 2009 to 2021.",
-        "The retirement was announced in October 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 22"
+        "The retirement was announced in October 2026.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -2421,10 +2210,8 @@
       "key_facts": [
         "The Adult Grand Prize went to Italian photographer Federico Veronesi.",
         "Veronesi's winning image was titled The Aftermath.",
-        "Oscar Whitfield is 14 years old and British."
-      ],
-      "sources": [
-        "Weekly Short Notes 12 Oct to 17 Oct, page 22"
+        "Oscar Whitfield is 14 years old and British.",
+        "Static GK (UK): Capital London; Currency Pound Sterling (GBP); Central Bank is the Bank of England (est. 1694)."
       ]
     },
     {
@@ -2444,12 +2231,10 @@
       "explanation": "All three statements are correct. India ranked 84th among 199 passports with access to 55 destinations, sharing the rank with Algeria and Mauritania. It improved from 85th in October 2025 even though its destination count fell from 57 to 55. Singapore topped the index with access to 193 destinations.",
       "key_facts": [
         "The index is published by Henley and Partners of London.",
-        "Japan, South Korea and the UAE shared second place with 188 destinations.",
-        "Sweden was third with 183 destinations.",
-        "Afghanistan was last at 106th with 22 destinations."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 1"
+        "Japan and the UAE shared 2nd place (188 destinations), followed by South Korea in 3rd (187).",
+        "Sweden ranked 4th with 185 destinations.",
+        "Afghanistan was last at 106th with 22 destinations.",
+        "Static GK (Singapore): Capital Singapore; Currency Singapore Dollar (SGD); linked with India via UPI-PayNow."
       ]
     },
     {
@@ -2471,16 +2256,12 @@
         "The index uses undernourishment, child wasting, child stunting and under-five mortality.",
         "India's undernourishment was 9.8 per cent of the population.",
         "India's under-five mortality was 2.7 per cent.",
-        "The report is published by Concern Worldwide and Welthungerhilfe.",
+        "The report is published by Welthungerhilfe, Helvetas, IFHV (Ruhr University Bochum), and Concern Worldwide.",
         "Global Hunger Index 2026 (Concern Worldwide, Welthungerhilfe, IFHV): India 100th/122 (score 24.1, Serious); Global score 18.1 (Moderate); India indicators: Undernourishment 9.8%, Child wasting 19%, Child stunting 29.3%, Under-5 mortality 2.7%.",
         "Henley Passport Index (Oct 2026): 1st Singapore (193), 2nd Japan/South Korea/UAE (188); India 84th (55 destinations; improved from 85th in Oct 2025); Last: Afghanistan 106th (22).",
         "THE World University Rankings 2027 (2,297 univs): World #1 Oxford (11th straight yr); India #1 IISc Bengaluru (254th, score 57); India is 2nd most represented country (143 univs) after USA (168).",
-        "World Bank 'India and AI' Report: Ranked India among Top 10 countries in AI Readiness (India private AI investment jumped from $1.2B in 2024 to $4.1B in 2025; GCC employment 2.36M in 2025)."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 1",
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)"
+        "World Bank 'India and AI' Report: Ranked India among Top 10 countries in AI Readiness (India private AI investment jumped from $1.2B in 2024 to $4.1B in 2025; GCC employment 2.36M in 2025).",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -2501,10 +2282,8 @@
       "key_facts": [
         "Nepal's capital is Kathmandu.",
         "Naveen Srivastava served in Kathmandu for three years.",
-        "Nischal Nath Pandey was cleared as Nepal's envoy to India."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 1"
+        "Nischal Nath Pandey was cleared as Nepal's envoy to India.",
+        "Static GK (Nepal): Capital Kathmandu; Currency Nepalese Rupee (NPR); central bank is Nepal Rastra Bank."
       ]
     },
     {
@@ -2525,10 +2304,8 @@
       "key_facts": [
         "The programme aims to strengthen financial literacy nationwide.",
         "HSBC India was established in 1853 and is headquartered in Mumbai.",
-        "HSBC India's CEO is Hitendra Dave."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 1"
+        "HSBC India's CEO is Hitendra Dave.",
+        "Static GK (Maharashtra): Capital Mumbai; National Parks include Tadoba, Sanjay Gandhi, Pench, and Navegaon; Mumbai is India's financial capital hosting RBI, SEBI, SBI, NSE, and BSE."
       ]
     },
     {
@@ -2549,10 +2326,8 @@
       "key_facts": [
         "The ADB was established on 19 December 1966.",
         "The ADB is headquartered in Manila, the Philippines, with 69 members.",
-        "The ADB's President is Masato Kanda."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 2"
+        "The ADB's President is Masato Kanda.",
+        "Static Banking: Asian Development Bank (est. 19 December 1966; HQ Mandaluyong/Manila, Philippines; 69 members; President Masato Kanda) is a key multilateral lender for Asian infrastructure and social sectors."
       ]
     },
     {
@@ -2573,10 +2348,8 @@
       "key_facts": [
         "The committee sits under the GST framework.",
         "Its objectives include strengthening tax administration.",
-        "Expanding the taxpayer base is a stated aim."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 2"
+        "Expanding the taxpayer base is a stated aim.",
+        "Static Banking: GST was introduced on 1 July 2017 via the 101st Constitutional Amendment Act, 2016; the GST Council (Article 279A) is chaired by the Union Finance Minister."
       ]
     },
     {
@@ -2597,10 +2370,8 @@
       "key_facts": [
         "NTPC is an Indian power sector company.",
         "Africa50 is an infrastructure investment organisation.",
-        "The agreement was reported on 19 October 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 2"
+        "The agreement was reported on 19 October 2026.",
+        "Static GK: India's bilateral and multilateral diplomacy is coordinated by the Ministry of External Affairs (HQ New Delhi; EAM S. Jaishankar), with lines of credit routed via EXIM Bank."
       ]
     },
     {
@@ -2621,10 +2392,8 @@
       "key_facts": [
         "SbPCP covers export shipbuilding projects against credit and payment risks.",
         "BCSPS covers domestic shipbuilding projects against payment risks.",
-        "The government subsidises premiums and supports insurers when claims are filed."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 2"
+        "The government subsidises premiums and supports insurers when claims are filed.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -2646,10 +2415,8 @@
         "The Arnala class is built by GRSE while the Mahe class is built by CSL.",
         "INS Mangrol accommodates 57 personnel including 7 officers.",
         "Its maximum speed is 25 knots on a diesel engine and water jet combination.",
-        "An earlier INS Mangrol (M85) served as a minesweeper until April 2004."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 3"
+        "An earlier INS Mangrol (M85) served as a minesweeper until April 2004.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -2670,10 +2437,8 @@
       "key_facts": [
         "Dr. Kalam was President from 2002 to 2007.",
         "World Students' Day is observed on 15 October.",
-        "The 2026 observance marked his 95th birth anniversary."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 3"
+        "The 2026 observance marked his 95th birth anniversary.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -2694,10 +2459,8 @@
       "key_facts": [
         "FSIB recommends top-level appointments in state-owned banks and financial institutions.",
         "It also recommends appointments in public sector insurance companies.",
-        "The FSIB chairperson's tenure is three years."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 4"
+        "The FSIB chairperson's tenure is three years.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -2718,10 +2481,9 @@
       "key_facts": [
         "The primary capital infusion was about Rs. 26,000 crore.",
         "RBL Bank was established in 1943 with headquarters in Mumbai.",
-        "RBL Bank's MD and CEO is R. Subramaniakumar."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 4"
+        "RBL Bank's MD and CEO is R. Subramaniakumar.",
+        "Updated Status (Dec 2026): RBI granted a 4-month extension deferring the effective date of the Emirates NBD–RBL Bank branch amalgamation from 1 December 2026 to 1 April 2027.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -2743,10 +2505,8 @@
         "Phase I is April 2029, Phase II April 2031 and Phase III April 2035.",
         "Light commercial vehicles and pick-up vans follow in April 2030.",
         "Heavy-duty trucks and buses follow in April 2031.",
-        "Electric cars must retain at least 75 per cent battery capacity after 5 years or 100,000 km."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 5"
+        "Electric cars must retain at least 75 per cent battery capacity after 5 years or 100,000 km.",
+        "Static Economy: Infrastructure financing in India is supported by NaBFID (est. 2021, HQ Mumbai) and Viability Gap Funding (VGF) under the Department of Economic Affairs."
       ]
     },
     {
@@ -2767,10 +2527,8 @@
       "key_facts": [
         "The committee oversees squad announcements for Tests, ODIs and T20Is.",
         "Pragyan Ojha is a former India left-arm spinner.",
-        "Ramesh Powar is a former India spinner and head coach."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 5"
+        "Ramesh Powar is a former India spinner and head coach.",
+        "Static Banking: Competition Commission of India (CCI) was established in 2003 under the Competition Act, 2002 (HQ New Delhi; Chairperson Ravneet Kaur)."
       ]
     },
     {
@@ -2791,10 +2549,8 @@
       "key_facts": [
         "Raji Doshi was 13 years old when she won.",
         "The title awarded was America's Top Young Scientist.",
-        "The solution was named ALKACORE."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 5"
+        "The solution was named ALKACORE.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -2815,10 +2571,8 @@
       "key_facts": [
         "The commissioning took place at INS Kadamba Naval Base, Karwar, Karnataka.",
         "L and T built the vessel at Kattupalli Shipyard in Tamil Nadu.",
-        "The vessel is the Indian Navy's first indigenous Multi-Purpose Vessel."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 6"
+        "The vessel is the Indian Navy's first indigenous Multi-Purpose Vessel.",
+        "Static Banking: IRDAI was established in 1999 under the IRDA Act, 1999 (Malhotra Committee), is headquartered in Hyderabad, Telangana, and is chaired by Ajay Seth."
       ]
     },
     {
@@ -2839,10 +2593,8 @@
       "key_facts": [
         "The approval was announced by the High Commission of India in Male.",
         "The swap agreement was signed during President Mohamed Muizzu's state visit to India.",
-        "That state visit took place in October 2024."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 6"
+        "That state visit took place in October 2024.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -2859,7 +2611,7 @@
         "D": "1, 2 and 3"
       },
       "correct_answer": "B",
-      "explanation": "Statements 2 and 3 are correct; statement 1 is wrong because the agreement provides 100 per cent duty-free access, not 90 per cent. Negotiations began on 16 March 2025 and concluded on 22 December 2025. The agreement was formally signed on 27 April 2026.",
+      "explanation": "Statements 2 and 3 are correct; statement 1 is wrong because the agreement provides 100 per cent duty-free access specifically for Indian exports to New Zealand (not 90 per cent), while about 95 per cent of New Zealand's exports to India receive tariff-free or reduced duties. Negotiations began on 16 March 2025 and concluded on 22 December 2025. The agreement was formally signed on 27 April 2026.",
       "key_facts": [
         "The rollout was announced by Piyush Goyal and New Zealand's Todd McClay.",
         "The deal advances the India-New Zealand Strategic Partnership: Roadmap to 2030.",
@@ -2867,12 +2619,8 @@
         "India–New Zealand FTA: Effective 20 October 2026 (negotiations began 16 Mar 2025, concluded 22 Dec 2025, signed 27 Apr 2026); jointly announced by Piyush Goyal & Todd McClay; Roadmap to 2030.",
         "India–Maldives Currency Swap: Rollover of ₹3,000 crore facility to Maldives Monetary Authority (originally extended Oct 2024).",
         "India–Japan Joint Crediting Mechanism (JCM): Promotes clean-tech deployment and shared carbon credits.",
-        "RoDTEP Scheme extended up to 31 December 2026 (FY27 allocation ₹10,000 cr; refund rates 0.3%–3.9%; covers DTA, Advance Auth, SEZ, EOU)."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 7",
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)"
+        "RoDTEP Scheme extended up to 31 December 2026 (FY27 allocation ₹10,000 cr; refund rates 0.3%–3.9%; covers DTA, Advance Auth, SEZ, EOU).",
+        "Static GK (New Zealand): Capital Wellington; Currency New Zealand Dollar (NZD)."
       ]
     },
     {
@@ -2893,10 +2641,8 @@
       "key_facts": [
         "The protections apply to children regardless of age.",
         "Social media companies were asked to offer parental consent options.",
-        "Article 21 covers the right to life and personal liberty."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 7"
+        "Article 21 covers the right to life and personal liberty.",
+        "Static Polity: Key Constitutional Articles — Art. 82 (Delimitation), Art. 124 (Supreme Court), Art. 153-155 (Governors), Art. 239 (UTs), Art. 324 (Election Commission), Art. 368 (Constitutional Amendment)."
       ]
     },
     {
@@ -2920,13 +2666,8 @@
         "SAI hubs will host athletes and coaches from Global South nations.",
         "Revised NSF Assistance Scheme (2026–27 to 2030–31): ₹7,386.74 crore outlay; up to ₹50 cr for hosting international tournaments & ₹50 cr per National Games edition; establishes Olympic Training Centres (OTCs) and Global South athlete scholarships.",
         "Shipbuilding Credit Risk Insurance (at 21st MSDC, Mumbai): SbPCP (Export, by ECGC) & BCSPS (Domestic, by NIACL) under SbDS.",
-        "Milestones: UDAN completed 10 years (21 Oct 2026); PMDDKY completed 1 year (11 Oct 2026); PM GatiShakti completed 5 years; PM-SETU completed 1 year; MoHUA launched PRAGATI-50 under SBM-U 2.0 (with SIIC IIT Kanpur)."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 8",
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)"
+        "Milestones: UDAN completed 10 years (21 Oct 2026); PMDDKY completed 1 year (11 Oct 2026); PM GatiShakti completed 5 years; PM-SETU completed 1 year; MoHUA launched PRAGATI-50 under SBM-U 2.0 (with SIIC IIT Kanpur).",
+        "Static Banking: Centrally Sponsored Schemes share funding between Centre and States (typically 60:40; 90:10 for NE & Himalayan states), whereas Central Sector Schemes are 100% Centre-funded."
       ]
     },
     {
@@ -2947,10 +2688,8 @@
       "key_facts": [
         "Tory Burch is a fashion designer and founder of the Tory Burch Foundation.",
         "Muhammad Yunus is a 2006 Nobel Peace Prize laureate.",
-        "Reema Nanavaty is an Indian social worker."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 8"
+        "Reema Nanavaty is an Indian social worker.",
+        "Static GK: National honours are conferred by the President of India or relevant Union Ministries; always note the awarding body, edition, and prize amount for Mains."
       ]
     },
     {
@@ -2971,10 +2710,8 @@
       "key_facts": [
         "The Foreign Training Node at Thiruvananthapuram, Kerala, appears as a listed location.",
         "The 2026 edition was the fifth in the series.",
-        "New Zealand's role was that of an observer, not a participant."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 9"
+        "New Zealand's role was that of an observer, not a participant.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -2997,14 +2734,8 @@
         "The Sirpur property is listed as a cultural site.",
         "India's Tentative List total became 81 after the 2026 additions.",
         "5 Classical Language CoEs: Assamese (Tezpur Univ), Bengali (Visva-Bharati), Marathi (Deccan College, Pune), Pali (CU Odisha, Sunabeda), Prakrit (CU Gujarat, Vadodara).",
-        "State/UT News: Bhadohi renamed Sant Ravidas Nagar Bhadohi; Ladakh became 1st fully organic UT (666 villages); Ambaji Mohanthal (Gujarat) got GI Tag; Ayodhya Ram Temple received FSSAI BHOG certification; MHA identified 28 geographical features in Ladakh; West Bengal launched Bhagini Nivedita Scheme."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 10",
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "State/UT News: Bhadohi renamed Sant Ravidas Nagar Bhadohi; Ladakh became 1st fully organic UT (666 villages); Ambaji Mohanthal (Gujarat) got GI Tag; Ayodhya Ram Temple received FSSAI BHOG certification; MHA identified 28 geographical features in Ladakh; West Bengal launched Bhagini Nivedita Scheme.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -3025,10 +2756,8 @@
       "key_facts": [
         "The 95 aerodromes comprise 76 regional airports, 17 heliports and 2 water aerodromes.",
         "The scheme has supported 3.68 lakh commercial flights.",
-        "Viability Gap Funding of Rs. 5,091.23 crore has been provided."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 10"
+        "Viability Gap Funding of Rs. 5,091.23 crore has been provided.",
+        "Static GK (Delhi): NCT of Delhi is governed under Article 239AA of the Constitution and hosts Parliament, Supreme Court, NITI Aayog, PFRDA, NHB, and IBBI."
       ]
     },
     {
@@ -3049,10 +2778,8 @@
       "key_facts": [
         "Each soldier carried combat equipment weighing up to 32 kg.",
         "The exercise was held in Wales in the United Kingdom.",
-        "The Indian contingent was a squad of 8 members."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 11"
+        "The Indian contingent was a squad of 8 members.",
+        "Static Banking: The Quad (Quadrilateral Security Dialogue) comprises four democracies: India, USA, Japan, and Australia."
       ]
     },
     {
@@ -3073,10 +2800,8 @@
       "key_facts": [
         "Malaysia was first and Singapore second, with Vietnam fourth and Australia fifth.",
         "68 per cent of Indians perceived healthcare quality positively.",
-        "73 per cent of Indians reported easy access to a doctor's appointment, the highest among 32 countries."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 12"
+        "73 per cent of Indians reported easy access to a doctor's appointment, the highest among 32 countries.",
+        "Static GK (Singapore): Capital Singapore; Currency Singapore Dollar (SGD); linked with India via UPI-PayNow."
       ]
     },
     {
@@ -3097,10 +2822,8 @@
       "key_facts": [
         "The Netherlands was fourth with USD 1.38 billion.",
         "The United States was fifth with USD 1.35 billion.",
-        "The quarter covered April to June 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 12"
+        "The quarter covered April to June 2026.",
+        "Static GK (Japan): Capital Tokyo; Currency Japanese Yen (JPY); JICA is Japan's bilateral ODA agency."
       ]
     },
     {
@@ -3121,10 +2844,8 @@
       "key_facts": [
         "Risk-based logouts are now permitted instead of a fixed six-hour rule.",
         "Sessions may be terminated immediately when fraud is suspected.",
-        "Wi-Fi users without their registered SIM may be affected."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 15"
+        "Wi-Fi users without their registered SIM may be affected.",
+        "Static Banking: TRAI was established in 1997 under the TRAI Act, 1997 (HQ New Delhi; Chairman Anil Kumar Lahoti) under the Ministry of Communications."
       ]
     },
     {
@@ -3145,10 +2866,8 @@
       "key_facts": [
         "Greece's President is Konstantinos Tasoulas.",
         "The Greek law applies to children under 15.",
-        "The restriction takes effect on 1 January 2027."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 16"
+        "The restriction takes effect on 1 January 2027.",
+        "Static GK: FIFA (est. 1904; HQ Zurich, Switzerland) is the global football governing body; AIFF (est. 1937; HQ New Delhi) governs football in India."
       ]
     },
     {
@@ -3169,10 +2888,8 @@
       "key_facts": [
         "Gujarat's capital is Gandhinagar.",
         "Gujarat's Chief Minister is Bhupendra Patel and its Governor is Acharya Devvrat.",
-        "The lions returned to Barda after a gap of 144 years."
-      ],
-      "sources": [
-        "Weekly Short Notes 19 Oct to 25 Oct, page 17"
+        "The lions returned to Barda after a gap of 144 years.",
+        "Static GK (Gujarat): Capital Gandhinagar; CM Bhupendra Patel; Governor Acharya Devvrat; National Parks: Gir (Asiatic Lions), Blackbuck (Velavadar), Vansda, and Marine (Gulf of Kutch)."
       ]
     },
     {
@@ -3196,11 +2913,8 @@
         "Market risk uses the Simplified Standardised Approach.",
         "Branches of global systemic banks need 3.5 per cent plus the applicable buffer.",
         "Effective Date: 1 April 2027; Excluded: SFBs, Payments Banks, and Local Area Banks.",
-        "Leverage Ratio (Tier-1 / Total Exposure): D-SIBs 4.0%; Other commercial banks 3.5%; G-SIB branches in India 3.5% + home G-SIB buffer (breaches restrict profit repatriation)."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 1",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "Leverage Ratio (Tier-1 / Total Exposure): D-SIBs 4.0%; Other commercial banks 3.5%; G-SIB branches in India 3.5% + home G-SIB buffer (breaches restrict profit repatriation).",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -3221,10 +2935,8 @@
       "key_facts": [
         "Another Rs. 110 crore went to Goa Shipyard.",
         "Union Minister Sarbananda Sonowal inaugurated its corporate office in New Delhi.",
-        "The office is at the Institute for Studies in Industrial Development."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 2"
+        "The office is at the Institute for Studies in Industrial Development.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -3245,10 +2957,8 @@
       "key_facts": [
         "The site at Jatni lies near Bhubaneswar.",
         "The facility covers 18.55 acres.",
-        "The primary data centre it backs up is at Kharghar in Navi Mumbai."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 2"
+        "The primary data centre it backs up is at Kharghar in Navi Mumbai.",
+        "Static Banking: Reserve Bank of India (RBI) was established on 1 April 1935 (Hilton Young Commission), nationalised on 1 January 1949, is headquartered in Mumbai, and is led by 26th Governor Sanjay Malhotra (with 4 Deputy Governors: Swaminathan J, Dr. Poonam Gupta, Shirish Chandra Murmu, and Rohit Jain)."
       ]
     },
     {
@@ -3269,10 +2979,8 @@
       "key_facts": [
         "Ashoke Sen is an Indian theoretical physicist.",
         "The medal was presented in Stockholm, Sweden.",
-        "The award is associated with the year 1988."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 2"
+        "The award is associated with the year 1988.",
+        "Static GK (Sweden): Capital Stockholm; Currency Swedish Krona (SEK); hosts Nobel Prizes (except Peace in Oslo)."
       ]
     },
     {
@@ -3293,10 +3001,8 @@
       "key_facts": [
         "Ladakh became a Union Territory on 31 October 2019.",
         "Leh is the administrative headquarters of Ladakh.",
-        "Sankoo is the latest named district of the Union Territory."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 3"
+        "Sankoo is the latest named district of the Union Territory.",
+        "Static GK (Ladakh): UT formed on 31 October 2019; Hemis National Park is India's largest National Park by area and famous for snow leopards."
       ]
     },
     {
@@ -3318,10 +3024,8 @@
         "Average annual turnover must exceed Rs. 25,000 crore over three years.",
         "Average annual profit after tax must exceed Rs. 5,000 crore over three years.",
         "Significant international operations are also a condition.",
-        "Overall investment across projects can go up to 30 per cent of net worth."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 4"
+        "Overall investment across projects can go up to 30 per cent of net worth.",
+        "Static GK (Delhi): NCT of Delhi is governed under Article 239AA of the Constitution and hosts Parliament, Supreme Court, NITI Aayog, PFRDA, NHB, and IBBI."
       ]
     },
     {
@@ -3342,10 +3046,8 @@
       "key_facts": [
         "England made 429 for 4 in the match.",
         "Sri Lanka chased 430, the second-highest successful ODI run chase.",
-        "Ishan Kishan took 126 balls and Glenn Maxwell 128 balls for their double centuries."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 5"
+        "Ishan Kishan took 126 balls and Glenn Maxwell 128 balls for their double centuries.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -3366,10 +3068,8 @@
       "key_facts": [
         "Changthang Wildlife Sanctuary is also in Ladakh.",
         "Pangong Tso is a famous lake of Ladakh.",
-        "The Changthang cold desert is described as the world's highest cold desert."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 7"
+        "The Changthang cold desert is described as the world's highest cold desert.",
+        "Static GK (Ladakh): UT formed on 31 October 2019; Hemis National Park is India's largest National Park by area and famous for snow leopards."
       ]
     },
     {
@@ -3391,10 +3091,8 @@
         "Japan was second with 186 medals and Uzbekistan third with 145.",
         "Pramod Bhagat and Simran Sharma were the opening flag bearers.",
         "Nishad Kumar and Mona Agarwal were the closing flag bearers.",
-        "The next edition is in Doha, Qatar, in 2030."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 9"
+        "The next edition is in Doha, Qatar, in 2030.",
+        "Static GK: Indian Olympic Association (IOA; est. 1927; HQ New Delhi; President Gagan Narang) oversees India's Olympic and Asian Games participation under the Ministry of Youth Affairs and Sports."
       ]
     },
     {
@@ -3416,10 +3114,8 @@
         "Kane is the fifth English player to win the men's award.",
         "Lamine Yamal won the men's Kopa Trophy.",
         "Bukayo Saka won the Socrates Award.",
-        "Paris Saint-Germain was the men's club of the year."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 9"
+        "Paris Saint-Germain was the men's club of the year.",
+        "Static GK: FIFA (est. 1904; HQ Zurich, Switzerland) is the global football governing body; AIFF (est. 1937; HQ New Delhi) governs football in India."
       ]
     },
     {
@@ -3440,10 +3136,9 @@
       "key_facts": [
         "Turkiye is hosting COP31.",
         "Antalya is the venue city.",
-        "The conference centres on the global climate finance gap."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 10"
+        "The conference centres on the global climate finance gap.",
+        "Updated Status (Late Nov 2026): COP31 Antalya concluded as the longest COP in history (~50 hours overtime) without consensus on a final cover decision; the Adaptation Fund raised USD 50 million.",
+        "Static Banking: UNEP (est. 5 June 1972; HQ Nairobi, Kenya) coordinates global environmental action; UNFCCC Secretariat is headquartered in Bonn, Germany."
       ]
     },
     {
@@ -3465,10 +3160,8 @@
         "The Cabinet approved continuation of the scheme through 2030-31 with a Rs. 3.15 lakh crore outlay.",
         "Women farmers have received over Rs. 1.06 lakh crore.",
         "Nearly one in four beneficiaries is a woman farmer.",
-        "Instalments are paid every four months."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 19"
+        "Instalments are paid every four months.",
+        "Static GK (Gujarat): Capital Gandhinagar; CM Bhupendra Patel; Governor Acharya Devvrat; National Parks: Gir (Asiatic Lions), Blackbuck (Velavadar), Vansda, and Marine (Gulf of Kutch)."
       ]
     },
     {
@@ -3489,10 +3182,8 @@
       "key_facts": [
         "The scheme is a Centrally Sponsored Scheme.",
         "Pancham is an AI-enabled multilingual platform available in 17 Indian languages.",
-        "The aim is to reach at least 1 crore citizens per coordinated awareness exercise."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 18"
+        "The aim is to reach at least 1 crore citizens per coordinated awareness exercise.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -3514,10 +3205,8 @@
         "The Bihar Museum opened in phases from 2015.",
         "It was fully dedicated to the public in 2017.",
         "The Museo del Prado in Madrid was second.",
-        "The Louisiana Museum of Modern Art in Denmark was third."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 17"
+        "The Louisiana Museum of Modern Art in Denmark was third.",
+        "Static GK (Maharashtra): Capital Mumbai; National Parks include Tadoba, Sanjay Gandhi, Pench, and Navegaon; Mumbai is India's financial capital hosting RBI, SEBI, SBI, NSE, and BSE."
       ]
     },
     {
@@ -3538,10 +3227,8 @@
       "key_facts": [
         "He won discus throw gold at Hangzhou on 24 October 2023.",
         "He won javelin throw gold at Hangzhou on 28 October 2023.",
-        "He missed the Aichi-Nagoya Asian Para Games because of the suspension."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 20"
+        "He missed the Aichi-Nagoya Asian Para Games because of the suspension.",
+        "Static GK: DRDO (est. 1958; HQ New Delhi; Chairman Dr. Jagannath Nayak; Motto 'Balasya Mulam Vigyanam') operates under the Ministry of Defence."
       ]
     },
     {
@@ -3563,10 +3250,8 @@
         "ISRO's headquarters is in Bengaluru, Karnataka.",
         "ISRO functions under the Department of Space.",
         "ISRO's motto is Space Technology in the Service of Humankind.",
-        "INCOSPAR existed from 1962 to 1969."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 6"
+        "INCOSPAR existed from 1962 to 1969.",
+        "Static GK: ISRO (est. 15 August 1969; HQ Bengaluru, Karnataka; Dept. of Space) operates Satish Dhawan Space Centre (SDSC SHAR) at Sriharikota, Andhra Pradesh."
       ]
     },
     {
@@ -3587,10 +3272,8 @@
       "key_facts": [
         "The book deals with protection and revival of Indian cultural identity.",
         "It was released by ASI and IGNCA.",
-        "Harsaran Bir Kaur Pandey wrote The Evolution of TV News in India."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 16"
+        "Harsaran Bir Kaur Pandey wrote The Evolution of TV News in India.",
+        "Static GK (Banking Exam Tip): Important Days (exact date + annual theme) and Books & Authors (author + dignitary who released it) are high-frequency 1-mark questions in RRB PO/Clerk Mains GA."
       ]
     },
     {
@@ -3607,14 +3290,12 @@
         "D": "1, 2 and 3"
       },
       "correct_answer": "A",
-      "explanation": "Statements 1 and 2 are correct; statement 3 is wrong because the Central Vigilance Commissioner is A. S. Rajeev, not Suresh N. Patel. The 2026 theme was Probity for Prosperity. The Central Vigilance Commission was established in 1964 and is headquartered in New Delhi.",
+      "explanation": "Statements 1 and 2 are correct; statement 3 is wrong because A. S. Rajeev serves as Acting Central Vigilance Commissioner (authorised under Section 10(1) of the CVC Act, 2003 from 3 August 2026), not Suresh N. Patel. The 2026 theme was Probity for Prosperity. The Central Vigilance Commission was established in 1964 and is headquartered in New Delhi.",
       "key_facts": [
         "The week ran from 26 October to 1 November 2026.",
         "The Central Vigilance Commission is headquartered in New Delhi.",
-        "The 2026 theme was Probity for Prosperity."
-      ],
-      "sources": [
-        "Weekly Short Notes 26 Oct to 31 Oct, page 13"
+        "The 2026 theme was Probity for Prosperity.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -3635,11 +3316,8 @@
       "key_facts": [
         "Q3 FY27 Small Savings Rates: Post Office Savings 4.00%; 1-Yr TD 6.90%; 2-Yr TD 7.00%; 3-Yr TD 7.10%; 5-Yr TD 7.50%; 5-Yr RD 6.70%; SCSS 8.20%; MIS 7.40%; NSC 7.70%; PPF 7.10%; KVP 7.50%; SSA 8.20%.",
         "September 2026 Inflation: WPI rose to 11.39% and CPI stood at 5.54%.",
-        "Ministry of Finance initially projected Q2 FY27 GDP growth at 7.3% in October (later revised to 7.35% in Nov; actual MoSPI print came in at 7.9%)."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)"
+        "Ministry of Finance initially projected Q2 FY27 GDP growth at 7.3% in October (later revised to 7.35% in Nov; actual MoSPI print came in at 7.9%).",
+        "Static Banking: MoSPI (NSO) releases CPI (Base 2024=100), GDP (Base 2022-23), and IIP (Base 2022-23); DPIIT (Ministry of Commerce & Industry) releases WPI (Base 2022-23)."
       ]
     },
     {
@@ -3662,13 +3340,8 @@
         "Bank of Baroda: Became the 2nd PSB (after SBI) to receive PFRDA Certificate of Appointment as Sponsor of a Pension Fund.",
         "M1xchange: Implemented CGTMSE credit guarantee mechanism on TReDS MSME receivables.",
         "PhonePe: Launched 'Tatkal NPS' (₹250 initial contribution) and joined DPCGC (IAMAI); SEBI approved PRIM Framework for direct mutual fund plans.",
-        "Other Oct 2026 banking news: RBI Greenfield Data Centre (₹169 cr, 18.55 acres) at Info Valley-II, Jatni, Odisha (backup to Kharghar, Navi Mumbai); SMFCL targets ₹60,205 cr disbursements by FY31; DFS Nationwide Financial Inclusion Drive (21 Oct–31 Dec 2026 across 2.70 lakh GPs/ULBs + 'Aapki Poonji, Aapka Adhikar'); HSBC India ₹200 cr financial literacy drive (2026–30); ADB–Japan $100M loan to AM Green Ammonia Kakinada (1.1 MTPA); IIFL Home Finance $150M JICA loan; AU SFB crossed 1,000 MFIB branches; Federal Bank Verto account; Karnataka Bank Trade Konnect; C-DAC–BoI quantum-safe banking MoU."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "Other Oct 2026 banking news: RBI Greenfield Data Centre (₹169 cr, 18.55 acres) at Info Valley-II, Jatni, Odisha (backup to Kharghar, Navi Mumbai); SMFCL targets ₹60,205 cr disbursements by FY31; DFS Nationwide Financial Inclusion Drive (21 Oct–31 Dec 2026 across 2.70 lakh GPs/ULBs + 'Aapki Poonji, Aapka Adhikar'); HSBC India ₹200 cr financial literacy drive (2026–30); ADB–Japan $100M loan to AM Green Ammonia Kakinada (1.1 MTPA); IIFL Home Finance $150M JICA loan; AU SFB crossed 1,000 MFIB branches; Federal Bank Verto account; Karnataka Bank Trade Konnect; C-DAC–BoI quantum-safe banking MoU.",
+        "Static Banking: PFRDA was established in 2003, became statutory under the PFRDA Act, 2013, is headquartered in New Delhi, and is chaired by Sivasubramanian Ramann."
       ]
     },
     {
@@ -3690,13 +3363,8 @@
         "Proposed BS-VII Norms: Aligned with Euro 7; 6-year rollout (Apr 2029 – Apr 2035); particulate limit tightened to 10 nm; durability standard 5 yrs / 100,000 km.",
         "E100 Fuel: Permitted under Central Motor Vehicles Rules, 1989 for compliant flex-fuel vehicles (E20–E100).",
         "National Coastal Mission 2.0 (NCM 2.0) guidelines launched; MoES launched AATAL lab for NCR air quality.",
-        "Other National/Tech: MeitY selected CoRover.ai for Unified Agentic AI Platform; C-DOT set up its 6th Centre of Excellence at IIT (BHU) Varanasi; ISRO plans 4 launch pads by 2029 (including Kulasekarapattinam, Thoothukudi, TN); IBM–MeitY Startup Hub partnership; MSME–Blinkit MoU for PM Vishwakarma; SC Standing Committee on Judicial Well-Being & SC ruling on children's internet access under Art 19(1)(a); NHRC 33rd Foundation Day; JOSH TB campaign; IBCA office in New Delhi; 10th India Mobile Congress 2026."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "Other National/Tech: MeitY selected CoRover.ai for Unified Agentic AI Platform; C-DOT set up its 6th Centre of Excellence at IIT (BHU) Varanasi; ISRO plans 4 launch pads by 2029 (including Kulasekarapattinam, Thoothukudi, TN); IBM–MeitY Startup Hub partnership; MSME–Blinkit MoU for PM Vishwakarma; SC Standing Committee on Judicial Well-Being & SC ruling on children's internet access under Art 19(1)(a); NHRC 33rd Foundation Day; JOSH TB campaign; IBCA office in New Delhi; 10th India Mobile Congress 2026.",
+        "Static GK (Delhi): NCT of Delhi is governed under Article 239AA of the Constitution and hosts Parliament, Supreme Court, NITI Aayog, PFRDA, NHB, and IBBI."
       ]
     },
     {
@@ -3718,12 +3386,8 @@
         "Nobel Prize in Physiology or Medicine 2026 (117th, Karolinska Institutet): Karl Deisseroth (USA), Peter Hegemann (Germany), Georg Nagel (Germany) — Optogenetics (controlling nerve cells with light).",
         "Nobel Prize in Physics 2026 (120th, Royal Swedish Academy of Sciences): Francis Halzen (Belgium) — IceCube Neutrino Observatory / high-energy astrophysical neutrinos.",
         "Nobel Prize in Chemistry 2026 (Royal Swedish Academy of Sciences): Henri B. Kagan (France — non-linear effects in asymmetric synthesis) & Kenso Soai (Japan — asymmetric autocatalysis / Soai reaction).",
-        "Prize money for all 2026 Nobel Prizes: 12 million Swedish kronor (SEK)."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Parcham October 2026 Monthly CA"
+        "Prize money for all 2026 Nobel Prizes: 12 million Swedish kronor (SEK).",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     },
     {
@@ -3740,15 +3404,12 @@
         "D": "1, 2 and 3"
       },
       "correct_answer": "D",
-      "explanation": "All three statements are 100% verified from the October 2026 weekly notes.",
+      "explanation": "All three statements are accurate 2026 Nobel Prize details.",
       "key_facts": [
-        "Nobel Peace Prize 2026: Navanethem 'Navi' Pillay (South Africa, Indian Tamil descent, ICJ Judge) — Oslo; joins Indian/Indian-origin Peace Laureates list (1979 Mother Teresa, 2007 R.K. Pachauri, 2014 Kailash Satyarthi, 2026 Navi Pillay).",
+        "Nobel Peace Prize 2026: Navanethem 'Navi' Pillay (South Africa, Indian Tamil descent, ICJ ad hoc Judge) — Oslo; joins Indian/Indian-origin Peace Laureates list (1979 Mother Teresa, 2007 R.K. Pachauri, 2014 Kailash Satyarthi, 2026 Navi Pillay).",
         "Nobel Prize in Literature 2026: Anne Carson (Canada, 76 yrs, 19th woman laureate) — Swedish Academy.",
-        "Nobel Prize in Economic Sciences 2026 (Sveriges Riksbank Prize, est. 1968): Robert E. Hall (Stanford) & Michael Woodford (Columbia) — microeconomic foundations of macroeconomic stabilisation."
-      ],
-      "sources": [
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Parcham October 2026 Monthly CA"
+        "Nobel Prize in Economic Sciences 2026 (Sveriges Riksbank Prize, est. 1968): Robert E. Hall (Stanford) & Michael Woodford (Columbia) — microeconomic foundations of macroeconomic stabilisation.",
+        "Static GK: International Cricket Council (ICC; est. 1909; HQ Dubai, UAE; Chairman Jay Shah) governs global cricket; BCCI (est. 1928; HQ Mumbai) governs Indian cricket."
       ]
     },
     {
@@ -3771,12 +3432,8 @@
         "Usha Mangeshkar: First Dr Bhupen Hazarika National Award 2026 (Assam Govt, ₹10 lakh, triennial).",
         "Sunil Bharti Mittal: France's Legion of Honour; Reema Nanavaty (SEWA Director): Hillary Rodham Clinton Award.",
         "SBI: Global Finance World's Best Consumer Bank 2026 & Best Bank in India 2026; CCO's SUVIKALP won SKOCH Gold Award 2026.",
-        "Other Oct 2026 awards: Capt Smit Machchhar (Israel civilian bravery award & UAE Order of Zayed II); 13-yr-old Raji Doshi (2026 3M Young Scientist Challenge); Sarah Peluse (SASTRA Ramanujan Award 2026); Oscar Whitfield (Young Wildlife Photographer of the Year 2026)."
-      ],
-      "sources": [
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "Other Oct 2026 awards: Capt Smit Machchhar (Israel civilian bravery award & UAE Order of Zayed II); 13-yr-old Raji Doshi (2026 3M Young Scientist Challenge); Sarah Peluse (SASTRA Ramanujan Award 2026); Oscar Whitfield (Young Wildlife Photographer of the Year 2026).",
+        "Static Banking: State Bank of India (SBI; est. 1 July 1955; HQ Mumbai; Tagline 'The Banker to Every Indian') is India's largest PSB and Bucket 4 D-SIB, chaired by Challa Sreenivasulu Setty."
       ]
     },
     {
@@ -3797,13 +3454,8 @@
       "key_facts": [
         "70th Ballon d'Or 2026 (London): Men's — Harry Kane (1st Englishman since Michael Owen 2001); Women's — Alexia Putellas; Kopa Trophy — Lamine Yamal; Yashin Trophy — Unai Simón; Men's Club — PSG; Women's Club — Barcelona.",
         "Cricket: Harry Brook 114-ball ODI 200 (ahead of Shubman Gill 117, Ishan Kishan 126, Glenn Maxwell 128); India reached 200 Men's T20I wins; Smriti Mandhana named all-format captain; ICC Players of the Month (Sep 2026): Shubman Gill & Shafali Verma; Pragyan Ojha named BCCI Chief Selector (succeeding Ajit Agarkar) & Parvinder Awana Junior Cricket Committee Chair; Punam Raut retired.",
-        "Other Sports: India to host Senior World Weightlifting Championships; 7-member Hockey India League (HIL) Revival Committee formed; IOA signed MoU with Korean Sport & Olympic Committee (KSOC); Rajeshwari Kumari elected to OCA Athletes Commission."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "Other Sports: India to host Senior World Weightlifting Championships; 7-member Hockey India League (HIL) Revival Committee formed; IOA signed MoU with Korean Sport & Olympic Committee (KSOC); Rajeshwari Kumari elected to OCA Athletes Commission.",
+        "Static Banking: Shanghai Cooperation Organisation (SCO; est. 2001; Secretariat in Beijing, China; RATS in Tashkent, Uzbekistan) has 10 full members including India (joined 2017)."
       ]
     },
     {
@@ -3820,17 +3472,13 @@
         "D": "1, 2 and 3"
       },
       "correct_answer": "D",
-      "explanation": "All three statements are verified from October 2026 defence and foreign affairs records.",
+      "explanation": "All three statements are accurate October 2026 defence and foreign affairs developments.",
       "key_facts": [
         "INS Mangrol (P82): Commissioned at Naval Dockyard Mumbai; 3rd of 8 Mahe-class ASW-SWC built by Cochin Shipyard Ltd (part of ₹13,000 cr 16-vessel CSL+GRSE project).",
         "NGOPV Shreyas launched; INS Samarthak (indigenous MPV) highlighted; 3rd Sagarmanthan Oceans Dialogue held in New Delhi (75 countries).",
         "Oct 2026 Exercises: INDRA-2026 (India–Russia Navy), KONKAN-26 (India–UK), IBSAMAR IX (India–Brazil–South Africa), AUSTRAHIND 2026 (India–Australia), Mountain Guardian 2026, Cambrian Patrol 2026 (Assam Regiment Gold, Wales UK), Indo-Argentine Army Mountaineering Expedition.",
-        "Foreign Policy: Resident diplomatic mission opened in San José (Costa Rica); India–Singapore 2,000 MW cross-border power link; 1st BIMSTEC Home Ministers' Meeting; India & Mali marked World Cotton Day at UNHQ; NTPC–Africa50 power MoU; World Bank Group's First Digital Strategy launched at Global AI & Digital Summit in Seoul."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)"
+        "Foreign Policy: Resident diplomatic mission opened in San José (Costa Rica); India–Singapore 2,000 MW cross-border power link; 1st BIMSTEC Home Ministers' Meeting; India & Mali marked World Cotton Day at UNHQ; NTPC–Africa50 power MoU; World Bank Group's First Digital Strategy launched at Global AI & Digital Summit in Seoul.",
+        "Static GK: Indian Navy (Navy Day: 4 December; HQ New Delhi; Chief of the Naval Staff: Admiral Dinesh K. Tripathi) operates three commands: Western (Mumbai), Eastern (Visakhapatnam), and Southern (Kochi)."
       ]
     },
     {
@@ -3850,12 +3498,8 @@
       "explanation": "Dr. Sudha Yadav was appointed Governor of Karnataka (replacing Thawar Chand Gehlot), while Dushyant Gautam was appointed Governor of Sikkim (replacing Om Prakash Mathur).",
       "key_facts": [
         "Six New Governors (Oct 2026): Dr. Dhal Singh Bisen (Uttarakhand), Braj Mohan Ram (Odisha), Om Prakash Mathur (Kerala), Rajendra Vishwanath Arlekar (Tamil Nadu), Dushyant Gautam (Sikkim), Dr. Sudha Yadav (Karnataka).",
-        "Other Key Oct 2026 Appointments: Air Marshal Ashutosh Dixit (29th Chief of Air Staff); Sudhakar Malli (RBI ED); Prakash Rajpurohit (Deputy Election Commissioner); Lavanya R Mundayur (CMD, New India Assurance); Nagaraju Maddirala (CMD, IL&FS); Sidharatha Mishra (MD & CEO, ICICI Life); Sharad Mathur (MD & CEO, IndusInd General Insurance); SCL Das (Chairman, FSIB); Sudhakar Dalela (India's Ambassador to Nepal); Bimal N. Patel (Judge, ITLOS); Three High Court Chief Justices elevated to Supreme Court."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)"
+        "Other Key Oct 2026 Appointments: Air Marshal Ashutosh Dixit (29th Chief of Air Staff); Sudhakar Malli (RBI ED); Prakash Rajpurohit (Deputy Election Commissioner); Lavanya R Mundayur (CMD, New India Assurance); Nagaraju Maddirala (CMD, IL&FS); Sidharatha Mishra (MD & CEO, ICICI Life); Sharad Mathur (MD & CEO, IndusInd General Insurance); SCL Das (Chairman, FSIB); Sudhakar Dalela (India's Ambassador to Nepal); Bimal N. Patel (Judge, ITLOS); Three High Court Chief Justices elevated to Supreme Court.",
+        "Static GK (Karnataka): Capital Bengaluru; Governor Dr. Sudha Yadav; National Parks include Bandipur, Nagarhole, Bannerghatta, Kudremukh, and Anshi."
       ]
     },
     {
@@ -3872,16 +3516,11 @@
         "D": "1, 2 and 3"
       },
       "correct_answer": "D",
-      "explanation": "All three statements are verified from October 2026 weekly notes.",
+      "explanation": "All three statements are accurate October 2026 books and important days.",
       "key_facts": [
         "October 2026 Days: 1 Oct Intl Day of Older Persons & Intl Coffee Day; 4 Oct World Animal Day; 5 Oct World Habitat Day; 10 Oct World Mental Health Day; 12 Oct World Arthritis Day; 16 Oct World Food Day; 17 Oct Intl Day for Eradication of Poverty & Intl Day of Intangible Cultural Heritage & World Trauma Day; 20 Oct National Solidarity Day (64th) & World Osteoporosis Day; 21 Oct Police Commemoration Day & World Iodine Deficiency Day; 24 Oct UN Day (81st), World Polio Day & ITBP Raising Day.",
-        "Books (Oct 2026): 'Sanjay Jagdale: Rag-Rag Mein Cricket' — Kiran Waikar & Sunil Dudhale; 'Dancing with Joy' — Dr. Ananda Shankar Jayant; 'Timeless India' — Tarun Vijay; 'Belonging' — Sonia Gandhi."
-      ],
-      "sources": [
-        "Weekly Short Notes (5–10 Oct 2026)",
-        "Weekly Short Notes (12–17 Oct 2026)",
-        "Weekly Short CA (19–25 Oct 2026)",
-        "Weekly Short Notes (26–31 Oct 2026)"
+        "Books (Oct 2026): 'Sanjay Jagdale: Rag-Rag Mein Cricket' — Kiran Waikar & Sunil Dudhale; 'Dancing with Joy' — Dr. Ananda Shankar Jayant; 'Timeless India' — Tarun Vijay; 'Belonging' — Sonia Gandhi.",
+        "Static Banking: NSE (est. 1992; HQ Mumbai) and BSE (est. 1875; Asia's oldest stock exchange; HQ Mumbai) are regulated by SEBI under the Securities Contracts (Regulation) Act, 1956."
       ]
     }
   ]
