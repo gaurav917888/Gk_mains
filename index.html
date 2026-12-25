@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>GA Prep Studio — Current Affairs &amp; Recall Drills</title>
+  <title>GA Prep Studio — Current Affairs, GK &amp; Recall Drills</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -175,7 +175,7 @@
 </head>
 <body class="bg-[#FAFAFB] text-zinc-900 dark:bg-[#09090B] dark:text-zinc-100 min-h-screen flex flex-col transition-colors duration-200">
 
-  <!-- ==================== HEADER 1: MAIN NAV (MONTHS / RECALL DRILL / ANALYSIS) ==================== -->
+  <!-- ==================== HEADER 1: MAIN NAV (SECTIONS / RECALL DRILL / ANALYSIS) ==================== -->
   <header id="homeHeader" class="sticky top-0 z-30 bg-white/85 dark:bg-zinc-950/85 backdrop-blur-md border-b border-zinc-200/80 dark:border-zinc-800/80">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
       <button id="brandHomeBtn" type="button" class="flex items-center gap-2.5 text-left focus:outline-none group min-w-0">
@@ -184,12 +184,12 @@
         </div>
         <div class="leading-tight truncate">
           <div class="text-sm font-bold tracking-tight text-zinc-900 dark:text-zinc-100 truncate">GA Prep Studio</div>
-          <div class="text-[11px] text-zinc-500 dark:text-zinc-400 hidden sm:block">Oct – Jan Current Affairs</div>
+          <div class="text-[11px] text-zinc-500 dark:text-zinc-400 hidden sm:block">Oct – Jan CA &amp; General Knowledge</div>
         </div>
       </button>
 
       <nav class="flex items-center gap-0.5 bg-zinc-100 dark:bg-zinc-900 p-1 rounded-xl border border-zinc-200/60 dark:border-zinc-800" aria-label="Primary Navigation">
-        <button id="navHomeBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold transition-all">Months</button>
+        <button id="navHomeBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold transition-all">Sections</button>
         <button id="navDrillBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold transition-all inline-flex items-center gap-1.5">
           <span>Recall Drill</span>
           <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>
@@ -310,11 +310,11 @@
           <div class="space-y-1.5">
             <div class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-              <span>Current Affairs &amp; ESI Workspace</span>
+              <span>Current Affairs, Banking &amp; Static GK Workspace</span>
             </div>
-            <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white">Monthly Question Banks</h1>
+            <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white">Question Banks</h1>
             <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              Four focused monthly banks (<code class="font-mono text-zinc-700 dark:text-zinc-300">1.json</code> – <code class="font-mono text-zinc-700 dark:text-zinc-300">4.json</code>) with point-by-point breakdowns, interactive sub-parts, and local auto-save.
+              Four monthly banks (<code class="font-mono text-zinc-700 dark:text-zinc-300">1.json</code> – <code class="font-mono text-zinc-700 dark:text-zinc-300">4.json</code>) plus General Knowledge (<code class="font-mono text-zinc-700 dark:text-zinc-300">10.json</code>) with point-by-point breakdowns, interactive sub-parts, and local auto-save.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2 pt-1">
@@ -501,12 +501,13 @@
   <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-semibold shadow-lg whitespace-nowrap anim-reveal"></div>
 
   <script>
-    // ==================== 4 MONTHLY SECTIONS ONLY (OCT, NOV, DEC, JAN -> 1.json .. 4.json) ====================
+    // ==================== 4 MONTHLY SECTIONS (1.json .. 4.json) + GENERAL KNOWLEDGE (10.json) ====================
     const SECTIONS = [
       { id: '1', file: '1.json', code: '01', monthKey: 'oct', title: 'October 2026', subtitle: 'Current Affairs, Banking & ESI', period: '1 Oct – 31 Oct 2026' },
       { id: '2', file: '2.json', code: '02', monthKey: 'nov', title: 'November 2026', subtitle: 'Current Affairs, Banking & ESI', period: '1 Nov – 30 Nov 2026' },
       { id: '3', file: '3.json', code: '03', monthKey: 'dec', title: 'December 2026', subtitle: 'Current Affairs, Banking & ESI', period: '1 Dec – 31 Dec 2026' },
-      { id: '4', file: '4.json', code: '04', monthKey: 'jan', title: 'January 2027', subtitle: 'Current Affairs, Banking & ESI', period: '1 Jan – 31 Jan 2027' }
+      { id: '4', file: '4.json', code: '04', monthKey: 'jan', title: 'January 2027', subtitle: 'Current Affairs, Banking & ESI', period: '1 Jan – 31 Jan 2027' },
+      { id: '10', file: '10.json', code: 'GK', monthKey: 'gk', title: 'General Knowledge', subtitle: 'RRB PO Mains GA & Static GK Master Bank', period: 'Sep – 22 Dec 2026 · Complete Compendium', spanFull: true }
     ];
 
     // Sample preview matching the exact merged JSON schema
@@ -949,8 +950,12 @@
         });
 
       const rawParts = safe
-        .split(/(?:\n+|(?<=[.!?])\s+(?=[A-Z0-9₹"(]))/)
-        .map(s => s.replace(/@@P(\d+)@@/g, (_, idx) => placeholders[Number(idx)]).trim())
+        .split(/(?:\n+|(?<=[.!?])\s+(?=[A-Z0-9₹"(•]))/)
+        .map(s => s
+          .replace(/@@P(\d+)@@/g, (_, idx) => placeholders[Number(idx)])
+          .replace(/^\s*(?:[•·▪▸]|[-–—])\s+/, '')
+          .trim()
+        )
         .filter(s => s.length > 2);
 
       const seen = new Set();
@@ -962,33 +967,33 @@
       return unique;
     }
 
-    // Bold numerical figures, dates, statutes, regulators, and key banking/economic terms in explanations
+    // Bold numerical figures, dates, statutes, regulators, and key banking/economic/GK terms in explanations
     const KEY_HIGHLIGHT_RE = new RegExp([
       // 1. Currency values & large monetary figures
-      String.raw`(?:₹|\$|Rs\.?\s*)\d[\d,]*(?:\.\d+)?(?:\s*(?:lakh\s+crore|crore|lakh|billion|million|trillion|thousand))?`,
+      String.raw`(?:₹|\$|Rs\.?\s*)\d[\d,]*(?:\.\d+)?(?:\s*(?:lakh\s+crore|crore|lakh|billion|million|trillion|thousand|L\b|cr\b))?`,
       // 2. Fiscal quarters, FY labels & base year tags
-      String.raw`\b(?:FY|H[12]:|Q[1-4]:)\s*\d{4}(?:[-–]\d{2,4})?\b`,
+      String.raw`\b(?:FY|H[12]|Q[1-4])\s*\d{2,4}(?:[-–]\d{2,4})?\b`,
       String.raw`\bbase(?:\s+year)?\s+\d{4}(?:[-–]\d{2})?(?:\s*=\s*100)?\b`,
-      // 3. Explicit dates (e.g., 7 October 2026, October 12, 2026, October 2026)
+      // 3. Explicit dates
       String.raw`\b\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)(?:\s+\d{4})?\b`,
       String.raw`\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}(?:,\s*\d{4})?\b`,
       String.raw`\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4}\b`,
       // 4. Numbers with units / percentages / bps / counts
-      String.raw`\b(?:minus\s+)?\d[\d,]*(?:\.\d+)?\s*(?:%|per\s+cent|percentage\s+points?|pp\b|basis\s+points?|bps\b|crore(?:\s+rupees)?|lakh(?:\s+crore)?(?:\s+rupees)?|rupees(?:\s+per\s+\w+)?|billion(?:\s+dollars)?|million(?:\s+(?:tonnes|units|transactions))?|metric\s+tonnes?|quintals?|points?|days?|weeks?|months?|years?|cities|villages|banks|members|companies|forecasters|sub-?sectors?|kilometres?)\b`,
+      String.raw`\b(?:minus\s+)?\d[\d,]*(?:\.\d+)?\s*(?:%|per\s+cent|percentage\s+points?|pp\b|basis\s+points?|bps\b|crore(?:\s+rupees)?|lakh(?:\s+crore)?(?:\s+rupees)?|rupees(?:\s+per\s+\w+)?|billion(?:\s+dollars)?|million(?:\s+(?:tonnes|units|transactions))?|metric\s+tonnes?|MTPA\b|MT\b|GWh\b|GW\b|TEUs?\b|MMBtu\b|quintals?|points?|days?|weeks?|months?|years?|cities|villages|banks|members|companies|forecasters|sub-?sectors?|kilometres?|km\b)\b`,
       // 5. Signed offsets, tolerances, FY ranges, vote splits, ordinals, decimals & comma numbers
       String.raw`[±+-]\s*\d+(?:\.\d+)?(?:\s*(?:%|per\s+cent|bps|pp))?`,
       String.raw`\b\d{4}[-–]\d{2}\b`,
       String.raw`\b\d+(?:st|nd|rd|th)\b`,
       String.raw`\b\d{1,3}(?:,\d{2,3})+\b`,
       String.raw`\b\d+\.\d+\b`,
-      String.raw`\b\d+-\d+\b`,
+      String.raw`\b\d+[-–]\d+\b`,
       // 6. Statutory sections, rules, articles & major Acts
       String.raw`\b(?:Section\s+\d+[A-Za-z0-9()]*|Article\s+\d+[A-Za-z0-9()]*|Rule\s+\d+[A-Za-z0-9()]*)\b`,
-      String.raw`\b(?:Reserve Bank of India|RBI|Banking Regulation|Payment and Settlement Systems|Essential Commodities|Foreign Exchange Management|Banking Laws\s*\(Amendment\)|Companies|SEBI|Finance)\s+Act(?:,\s*\d{4})?\b`,
+      String.raw`\b(?:Reserve Bank of India|RBI|Banking Regulation|Payment and Settlement Systems|Essential Commodities|Foreign Exchange Management|Banking Laws\s*\(Amendment\)|Companies|SEBI|Finance|NABARD|SIDBI|DICGC|RRB|IFSCA)\s+Act(?:,\s*\d{4})?\b`,
       // 7. Key regulatory / banking / macro terms
-      String.raw`\b(?:policy\s+repo\s+rate|repo\s+rate|reverse\s+repo(?:\s+rate)?|Bank\s+Rate|Standing\s+Deposit\s+Facility|Marginal\s+Standing\s+Facility|calibrated\s+tightening|neutral\s+stance|accommodative\s+stance|Liquidity\s+Adjustment\s+Facility|Open\s+Market\s+Operations?|Cash\s+Reserve\s+Ratio|Statutory\s+Liquidity\s+Ratio|Consumer\s+Price\s+Index|Consumer\s+Food\s+Price\s+Index|Wholesale\s+Price\s+Index|Index\s+of\s+Industrial\s+Production|Index\s+of\s+Core\s+Industries|Price\s+Stabilisation\s+Fund|Monetary\s+Policy\s+Committee|Monetary\s+Policy\s+Report|Financial\s+Stability\s+Report|Urjit\s+Patel\s+Committee|flexible\s+inflation[- ]targeting|headline\s+inflation|core\s+inflation|food\s+inflation|Current\s+Weekly\s+Status|Usual\s+Status|Kanda\s+Express|Merchant\s+Discount\s+Rate|Merchant\s+Category\s+Code|Treasury\s+Bills?|non-food\s+(?:bank\s+)?credit|unanimous(?:ly)?)\b`,
-      // 8. Core institutional & economic acronyms
-      String.raw`\b(?:RBI|MPC|LAF|SDF|MSF|CRR|SLR|NDTL|OMO|VRR|VRRR|CPI|CFPI|WPI|IIP|ICI|ISP|GDP|GVA|GSVA|GSDP|GFCF|PFCE|PLFS|LFPR|WPR|CWS|PMI|WALR|MCLR|EBLR|MDR|MCC|UPI|NPCI|IMPS|RuPay|AePS|FASTag|DICGC|FSDC|FEMA|SEBI|IRDAI|PFRDA|NABARD|MoSPI|NSO|DPIIT|NPPA|NAFED|SIAM|FADA|FAO|SEEA|ASUSE|OBICUS|SIOS|SPF|BLS|GST|GSTN|NPA|MSME|NBFC|FCI|IMF|WTO|G20|MSP|NIM|LCR|NSFR|Basel\s+III)\b`
+      String.raw`\b(?:policy\s+repo\s+rate|repo\s+rate|reverse\s+repo(?:\s+rate)?|Bank\s+Rate|Standing\s+Deposit\s+Facility|Marginal\s+Standing\s+Facility|calibrated\s+tightening|neutral\s+stance|accommodative\s+stance|Liquidity\s+Adjustment\s+Facility|Open\s+Market\s+Operations?|Cash\s+Reserve\s+Ratio|Statutory\s+Liquidity\s+Ratio|Consumer\s+Price\s+Index|Consumer\s+Food\s+Price\s+Index|Wholesale\s+Price\s+Index|Index\s+of\s+Industrial\s+Production|Index\s+of\s+Core\s+Industries|Price\s+Stabilisation\s+Fund|Monetary\s+Policy\s+Committee|Monetary\s+Policy\s+Report|Financial\s+Stability\s+Report|Urjit\s+Patel\s+Committee|flexible\s+inflation[- ]targeting|headline\s+inflation|core\s+inflation|food\s+inflation|Current\s+Weekly\s+Status|Usual\s+Status|Kanda\s+Express|Merchant\s+Discount\s+Rate|Merchant\s+Category\s+Code|Treasury\s+Bills?|non-food\s+(?:bank\s+)?credit|unanimous(?:ly)?|Priority\s+Sector\s+Lending|Ways\s+and\s+Means\s+Advances|World\s+Heritage\s+Site|Intangible\s+Cultural\s+Heritage|Blue\s+Flag)\b`,
+      // 8. Core institutional, banking & GK acronyms
+      String.raw`\b(?:RBI|MPC|LAF|SDF|MSF|CRR|SLR|NDTL|OMO|OMOs|VRR|VRRR|WMA|G-Secs?|SDLs?|NDS-OM|CCIL|FERR|RB-IOS|D-SIBs?|D-SIIs?|G-SIBs?|CET1|CRAR|PSL|PSLCs?|ANBC|CEOBSE|RIDF|RRBs?|SCBs?|SFBs?|UCBs?|RCBs?|StCBs?|DCCBs?|PACS|LABs?|WLAs?|HFCs?|CPI|CFPI|WPI|IIP|ICI|ISP|GDP|GVA|GSVA|GSDP|GFCF|PFCE|PLFS|LFPR|WPR|CWS|PMI|WALR|MCLR|EBLR|MDR|MCC|UPI|NPCI|NIPL|NBBL|BBPS|IMPS|RuPay|AePS|FASTag|NACH|CBDC|DMT|DICGC|FSDC|FEMA|SEBI|IRDAI|PFRDA|NABARD|SIDBI|NHB|IFSCA|NaBFID|IBBI|CCI|SROs?|FACE|UFF|SAHAMAT|FEDAI|FIMMDA|FIDC|SRPA|PMJDY|PMJJBY|PMSBY|APY|SSY|PMMY|MUDRA|KCC|MISS|SHGs?|DAY-NRLM|WEAF|CGTMSE|CGFMU|PMEGP|KVIC|DRI|NSAP|PM-JAY|PMVVY|PM-VBRY|SVAMITVA|ULPIN|ABHA|EPFO|UAN|UNESCO|BRICS|ADB|AIIB|NDB|SCO|ASEAN|CHOGM|COP31|UNCCD|MoSPI|NSO|DPIIT|NPPA|NAFED|SIAM|FADA|FAO|SEEA|ASUSE|OBICUS|SIOS|SPF|BLS|GST|GSTN|NPA|MSME|MSEs?|NBFCs?|FCI|IMF|WTO|G20|MSP|FRP|NIM|LCR|NSFR|Basel\s+III)\b`
     ].join('|'), 'g');
 
     function highlightKeyDataHTML(rawText) {
@@ -1047,15 +1052,75 @@
         `;
       }
 
-      // 2. Trailing question prompt extraction
+      // 2. Column I / Column II Match-the-Following (e.g. P. ... 1. ...)
+      const rawLines = raw.split('\n').map(l => l.trim()).filter(Boolean);
+      const colRowRe = /^([P-Z]|[A-D]|[IVX]{1,3}|[1-6])\.\s+(.+?)\s{2,}([1-6]|[a-d]|[i-v]+)\.\s+(.+)$/;
+      const matchedColRows = rawLines.filter(l => colRowRe.test(l));
+      if (matchedColRows.length >= 2) {
+        let introLines = [];
+        let col1Title = 'Column I';
+        let col2Title = 'Column II';
+        let rows = [];
+        let trailLines = [];
+        let inRows = false;
+
+        for (const line of rawLines) {
+          const rm = line.match(colRowRe);
+          if (rm) {
+            inRows = true;
+            rows.push({ lKey: rm[1], lVal: rm[2].trim(), rKey: rm[3], rVal: rm[4].trim() });
+            continue;
+          }
+          const hdrM = line.match(/^(Column\s+I(?:\s*\([^)]*\))?|List\s+I(?:\s*\([^)]*\))?)\s{2,}(Column\s+II(?:\s*\([^)]*\))?|List\s+II(?:\s*\([^)]*\))?)$/i);
+          if (hdrM && !inRows) {
+            col1Title = hdrM[1].trim();
+            col2Title = hdrM[2].trim();
+            continue;
+          }
+          if (!inRows) introLines.push(line);
+          else trailLines.push(line);
+        }
+
+        const introTxt = introLines.join(' ');
+        const trailTxt = trailLines.join(' ');
+        return `
+          <div class="space-y-3">
+            ${introTxt ? `<p class="q-text font-semibold text-zinc-900 dark:text-white">${prefixInline}${esc(introTxt)}</p>` : (prefixInline ? `<p class="q-text font-semibold">${prefixInline}</p>` : '')}
+            <div class="overflow-x-auto rounded-xl border border-zinc-200/80 dark:border-zinc-800">
+              <table class="q-table">
+                <thead class="bg-zinc-100/70 dark:bg-zinc-900 text-zinc-500 dark:text-zinc-400 text-[11px] font-mono uppercase tracking-wider">
+                  <tr>
+                    <th class="w-10 text-center">#</th>
+                    <th>${esc(col1Title)}</th>
+                    <th class="w-10 text-center">#</th>
+                    <th>${esc(col2Title)}</th>
+                  </tr>
+                </thead>
+                <tbody class="bg-white dark:bg-zinc-950/40">
+                  ${rows.map(r => `
+                    <tr class="border-t border-zinc-200/80 dark:border-zinc-800">
+                      <td class="font-mono font-bold text-indigo-600 dark:text-indigo-400 text-center">${esc(r.lKey)}.</td>
+                      <td class="font-medium text-zinc-900 dark:text-zinc-100">${esc(r.lVal)}</td>
+                      <td class="font-mono font-bold text-zinc-500 dark:text-zinc-400 text-center">${esc(r.rKey)}.</td>
+                      <td class="text-zinc-700 dark:text-zinc-300">${esc(r.rVal)}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+            ${trailTxt ? `<p class="q-text font-semibold text-indigo-600 dark:text-indigo-400">${esc(trailTxt)}</p>` : ''}
+          </div>
+        `;
+      }
+
+      // 3. Trailing question prompt extraction
       let mainText = raw;
       let trailingPrompt = '';
-      const linesRaw = raw.split('\n').map(l => l.trim()).filter(Boolean);
-      if (linesRaw.length >= 3) {
-        const lastLine = linesRaw[linesRaw.length - 1];
+      if (rawLines.length >= 3) {
+        const lastLine = rawLines[rawLines.length - 1];
         if (/^(?:Which|How many|Select|Identify|Choose|Find|Arrange|What)\b/i.test(lastLine) && !/^[1-6]\./.test(lastLine)) {
           trailingPrompt = lastLine;
-          mainText = linesRaw.slice(0, -1).join('\n');
+          mainText = rawLines.slice(0, -1).join('\n');
         }
       } else {
         const trailMatch = raw.match(/\s+((?:Which|How many|Select|Identify|Choose|Find)\b[^.!?\n]*\?)\s*$/i);
@@ -1065,7 +1130,7 @@
         }
       }
 
-      // 3. Numbered statements or Match-the-Following
+      // 4. Numbered statements or inline Match-the-Following
       const numSplitRe = /(?:^|\n|\s)(?=(?:[1-6]\.|[IVX]{1,3}\.|\([i1-6]{1,3}\))\s+)/;
       const parts = mainText.split(numSplitRe).map(s => s.trim()).filter(Boolean);
       const itemTokenRe = /^([1-6]\.|[IVX]{1,3}\.|\([i1-6]{1,3}\))\s+(.*)$/s;
@@ -1155,7 +1220,7 @@
       'IRDAI', 'DICGC', 'Financial Stability and Development Council', 'Labour Bureau',
       'NAFED', 'National Pharmaceutical Pricing Authority', 'Joint Plant Committee',
       'Monetary Policy Committee', 'Urjit Patel Committee', 'FAO', 'MoSPI', 'DPIIT',
-      'SIAM', 'FADA', 'Competition Commission of India', 'PFRDA'
+      'SIAM', 'FADA', 'Competition Commission of India', 'PFRDA', 'SIDBI', 'NHB', 'IFSCA', 'IBBI', 'ADB', 'UNESCO'
     ];
 
     const FALLBACK_ACTS = [
@@ -1171,7 +1236,10 @@
       'Essential Commodities Act, 1955',
       'Foreign Exchange Management Act, 1999',
       'Rule 138 of the Central Goods and Services Tax Rules, 2017',
-      'Banking Laws (Amendment) Act, 2025'
+      'Banking Laws (Amendment) Act, 2025',
+      'DICGC Act, 1961',
+      'NABARD Act, 1981',
+      'SIDBI Act, 1989'
     ];
 
     const FALLBACK_CONCEPTS = [
@@ -1180,7 +1248,8 @@
       'Consumer Price Index', 'Wholesale Price Index', 'Index of Industrial Production',
       'Gross State Value Added', 'Treasury Bills', 'Weighted Average Lending Rate',
       'Periodic Labour Force Survey', 'Merchant Discount Rate', 'Price Stabilisation Fund',
-      'Non-Food Bank Credit', 'Purchasing Managers Index', 'E-Way Bill'
+      'Non-Food Bank Credit', 'Purchasing Managers Index', 'E-Way Bill',
+      'Ways and Means Advances', 'Priority Sector Lending Certificates'
     ];
 
     function shuffleArr(arr) {
@@ -1340,7 +1409,7 @@
         'Urjit Patel Committee', 'Financial Stability and Development Council', 'National Pharmaceutical Pricing Authority',
         'Joint Plant Committee', 'Department of Consumer Affairs', 'Ministry of Commerce and Industry',
         'Labour Bureau', 'Price Stabilisation Fund', 'Food Corporation of India',
-        'NPCI', 'MoSPI', 'DPIIT', 'DICGC', 'NABARD', 'IRDAI', 'SEBI', 'NAFED', 'SIAM', 'FADA', 'FAO', 'FSDC', 'PFRDA'
+        'NPCI', 'MoSPI', 'DPIIT', 'DICGC', 'NABARD', 'SIDBI', 'NHB', 'IFSCA', 'IBBI', 'IRDAI', 'SEBI', 'NAFED', 'SIAM', 'FADA', 'FAO', 'FSDC', 'PFRDA', 'ADB', 'UNESCO'
       ];
 
       entries.forEach(({ sec, ds }) => {
@@ -1555,7 +1624,7 @@
     function startDrill() {
       const qs = buildDrillQuestions();
       if (!qs.length) {
-        showToast('Load at least one monthly JSON (or Sample Preview) to start a drill.');
+        showToast('Load at least one JSON bank (or Sample Preview) to start a drill.');
         return;
       }
 
@@ -1769,13 +1838,18 @@
         const pctC = c.total > 0 ? (c.correct / c.total) * 100 : 0;
         const pctW = c.total > 0 ? (c.wrong / c.total) * 100 : 0;
         const acc = c.attempted > 0 ? Math.round((c.correct / c.attempted) * 100) : null;
+        const isGk = sec.id === '10';
+        const spanCls = sec.spanFull ? 'sm:col-span-2' : '';
+        const badgeCls = isGk
+          ? 'font-mono text-xs font-bold px-2 py-0.5 rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-700 dark:text-indigo-300'
+          : 'font-mono text-xs font-bold px-2 py-0.5 rounded-md bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300';
 
         return `
-          <div style="--stagger:${idx}" class="anim-stagger card-minimal bg-white dark:bg-zinc-900/75 rounded-2xl border ${isReady ? 'border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600' : 'border-dashed border-zinc-300 dark:border-zinc-800'} p-5 flex flex-col justify-between gap-5">
+          <div style="--stagger:${idx}" class="${spanCls} anim-stagger card-minimal bg-white dark:bg-zinc-900/75 rounded-2xl border ${isReady ? 'border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600' : 'border-dashed border-zinc-300 dark:border-zinc-800'} p-5 flex flex-col justify-between gap-5">
             <div class="space-y-3.5">
               <div class="flex items-center justify-between gap-2">
                 <div class="flex items-center gap-2">
-                  <span class="font-mono text-xs font-bold px-2 py-0.5 rounded-md bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300">${sec.code}</span>
+                  <span class="${badgeCls}">${sec.code}</span>
                   <span class="font-mono text-[11px] text-zinc-400">${sec.file}</span>
                 </div>
                 ${isReady
@@ -1831,7 +1905,7 @@
         `;
       }).join('');
 
-      $('homeTotalSummary').textContent = grandTotal ? (grandAttempted + ' / ' + grandTotal + ' answered across loaded months') : 'No JSON banks loaded yet';
+      $('homeTotalSummary').textContent = grandTotal ? (grandAttempted + ' / ' + grandTotal + ' answered across loaded sections') : 'No JSON banks loaded yet';
 
       grid.querySelectorAll('[data-open-sec]').forEach(btn => btn.addEventListener('click', () => openSection(btn.dataset.openSec)));
       grid.querySelectorAll('[data-upload-slot]').forEach(btn => {
@@ -1844,7 +1918,7 @@
           openConfirmModal(
             'Reset ' + sec.title + '?',
             'All saved answers, sub-part attempts, and bookmarks for ' + sec.title + ' will be cleared.',
-            'Reset Month',
+            'Reset Section',
             () => { removeStore('prog_' + sec.id); closeConfirmModal(); renderHome(); showToast(sec.title + ' reset.'); }
           );
         });
@@ -2409,7 +2483,7 @@
       const staticCt = generateStaticFactPool(cfg.scope).length;
       const subBonusCt = collectSubPartBonusPool(cfg.scope).length;
       const totalAvailable = wrongCt + staticCt + subBonusCt;
-      const readyMonths = SECTIONS.filter(s => !!state.datasets[s.id]);
+      const readySections = SECTIONS.filter(s => !!state.datasets[s.id]);
 
       const pillBtn = (active) => active
         ? 'px-3 py-2 rounded-xl border border-zinc-900 dark:border-white bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-bold transition-all'
@@ -2445,8 +2519,8 @@
               <div class="text-xl font-extrabold font-mono text-indigo-600 dark:text-indigo-400 mt-0.5">${staticCt}</div>
             </div>
             <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-950/70 border border-zinc-200/70 dark:border-zinc-800">
-              <div class="text-[11px] text-zinc-500">Loaded Months</div>
-              <div class="text-xl font-extrabold font-mono text-zinc-900 dark:text-white mt-0.5">${readyMonths.length} / 4</div>
+              <div class="text-[11px] text-zinc-500">Loaded Banks</div>
+              <div class="text-xl font-extrabold font-mono text-zinc-900 dark:text-white mt-0.5">${readySections.length} / ${SECTIONS.length}</div>
             </div>
           </div>
 
@@ -2470,9 +2544,9 @@
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div class="space-y-2">
-              <label class="text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-400">Month Scope</label>
+              <label class="text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-400">Section Scope</label>
               <select id="drillScopeSelect" class="w-full text-xs font-semibold bg-zinc-50 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
-                <option value="ALL" ${cfg.scope === 'ALL' ? 'selected' : ''}>All Loaded Months</option>
+                <option value="ALL" ${cfg.scope === 'ALL' ? 'selected' : ''}>All Loaded Sections</option>
                 ${SECTIONS.map(s => `<option value="${s.id}" ${cfg.scope === s.id ? 'selected' : ''} ${!state.datasets[s.id] ? 'disabled' : ''}>${s.title}${state.datasets[s.id] ? '' : ' (Not loaded)'}</option>`).join('')}
               </select>
             </div>
@@ -2497,7 +2571,7 @@
 
           ${totalAvailable === 0 ? `
             <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-900/60 text-xs text-amber-800 dark:text-amber-300 flex flex-wrap items-center justify-between gap-2">
-              <span>No monthly JSON files are loaded yet. Load <code>1.json</code>–<code>4.json</code> or load the built-in Sample Preview to test drills right now.</span>
+              <span>No JSON banks are loaded yet. Load <code>1.json</code>–<code>4.json</code>, <code>10.json</code>, or the built-in Sample Preview to test drills right now.</span>
               <button id="drillLoadDemoBtn" type="button" class="px-3 py-1.5 rounded-lg bg-amber-600 text-white font-semibold">Load Sample</button>
             </div>
           ` : ''}
@@ -2680,8 +2754,8 @@
 
       $('analysisMonthsCard').innerHTML = `
         <div class="flex items-center justify-between">
-          <h2 class="text-sm font-bold text-zinc-900 dark:text-white">Monthly Breakdown</h2>
-          <span class="text-[11px] font-mono text-zinc-400">Oct 2026 – Jan 2027</span>
+          <h2 class="text-sm font-bold text-zinc-900 dark:text-white">Section Breakdown</h2>
+          <span class="text-[11px] font-mono text-zinc-400">Oct 2026 – Jan 2027 &amp; GK</span>
         </div>
         <div class="space-y-3">
           ${SECTIONS.map(s => {
@@ -2694,7 +2768,7 @@
               <div class="p-3.5 rounded-xl bg-zinc-50/80 dark:bg-zinc-950/60 border border-zinc-200/60 dark:border-zinc-800 space-y-2">
                 <div class="flex items-center justify-between gap-2">
                   <div class="flex items-center gap-2">
-                    <span class="font-mono text-[11px] font-bold text-zinc-400">${s.code}</span>
+                    <span class="font-mono text-[11px] font-bold ${s.id === '10' ? 'text-indigo-500' : 'text-zinc-400'}">${s.code}</span>
                     <span class="text-xs sm:text-sm font-bold text-zinc-900 dark:text-white">${esc(s.title)}</span>
                   </div>
                   ${ready ? `
@@ -2898,8 +2972,9 @@
 
     function detectSlotFromFilename(name) {
       const lower = name.toLowerCase();
-      const numM = lower.match(/^([1-4])\.json$/);
+      const numM = lower.match(/^(10|[1-4])\.json$/);
       if (numM) return numM[1];
+      if (lower.includes('10') || lower.includes('gk') || lower.includes('general') || lower.includes('static')) return '10';
       if (lower.includes('oct')) return '1';
       if (lower.includes('nov')) return '2';
       if (lower.includes('dec')) return '3';
@@ -3013,7 +3088,7 @@
       $('resetAllProgressBtn').addEventListener('click', () => {
         openConfirmModal(
           'Reset All Progress?',
-          'This clears saved answers, sub-parts, bookmarks, and drill history across October, November, December, and January.',
+          'This clears saved answers, sub-parts, bookmarks, and drill history across October, November, December, January, and General Knowledge.',
           'Reset Everything',
           () => {
             SECTIONS.forEach(s => removeStore('prog_' + s.id));
