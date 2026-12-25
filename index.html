@@ -195,6 +195,245 @@
 
     .quiz-bottom-pad { padding-bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px)); }
     .fixed-bottom-bar { padding-bottom: calc(0.65rem + env(safe-area-inset-bottom, 0px)); }
+  
+    /* ==================== EYE-COMFORT COLOUR PALETTES (LIGHT & DARK) ==================== */
+    :root {
+      --ec-page: #F5F1E8;
+      --ec-card: #FBF9F4;
+      --ec-subtle: #EFEADF;
+      --ec-hover: #E7E0D3;
+      --ec-header: rgba(251, 249, 244, 0.92);
+      --ec-border: #E2DACB;
+      --ec-text: #2B2823;
+      --ec-muted: #5F584E;
+      --ec-accent: #B45309;
+      --ec-accent-fg: #FFFDF8;
+      --ec-accent-soft: rgba(180, 83, 9, 0.11);
+      --ec-ring: rgba(180, 83, 9, 0.25);
+    }
+
+    /* Light Palettes (Low-glare, high-comfort reading) */
+    html[data-palette="paper"] {
+      --ec-page: #F5F1E8;
+      --ec-card: #FBF9F4;
+      --ec-subtle: #EFEADF;
+      --ec-hover: #E7E0D3;
+      --ec-header: rgba(251, 249, 244, 0.92);
+      --ec-border: #E2DACB;
+      --ec-text: #2B2823;
+      --ec-muted: #5F584E;
+      --ec-accent: #B45309;
+      --ec-accent-fg: #FFFDF8;
+      --ec-accent-soft: rgba(180, 83, 9, 0.11);
+      --ec-ring: rgba(180, 83, 9, 0.25);
+    }
+    html[data-palette="sage"] {
+      --ec-page: #ECF3EE;
+      --ec-card: #F6FAF7;
+      --ec-subtle: #E1EDE4;
+      --ec-hover: #D5E5D9;
+      --ec-header: rgba(246, 250, 247, 0.92);
+      --ec-border: #CCE0D2;
+      --ec-text: #1E2E25;
+      --ec-muted: #4A6354;
+      --ec-accent: #0F766E;
+      --ec-accent-fg: #F0FDFA;
+      --ec-accent-soft: rgba(15, 118, 110, 0.11);
+      --ec-ring: rgba(15, 118, 110, 0.25);
+    }
+    html[data-palette="sky"] {
+      --ec-page: #EDF3F8;
+      --ec-card: #F7FAFD;
+      --ec-subtle: #E1ECF4;
+      --ec-hover: #D4E3EF;
+      --ec-header: rgba(247, 250, 253, 0.92);
+      --ec-border: #CEDCE8;
+      --ec-text: #1E293B;
+      --ec-muted: #4D6078;
+      --ec-accent: #2563EB;
+      --ec-accent-fg: #F8FAFC;
+      --ec-accent-soft: rgba(37, 99, 235, 0.10);
+      --ec-ring: rgba(37, 99, 235, 0.24);
+    }
+    html[data-palette="blush"] {
+      --ec-page: #F5EFF4;
+      --ec-card: #FBF8FA;
+      --ec-subtle: #ECE2EA;
+      --ec-hover: #E3D5E0;
+      --ec-header: rgba(251, 248, 250, 0.92);
+      --ec-border: #DECEDB;
+      --ec-text: #2D222C;
+      --ec-muted: #625060;
+      --ec-accent: #7C3AED;
+      --ec-accent-fg: #FAF5FF;
+      --ec-accent-soft: rgba(124, 58, 237, 0.10);
+      --ec-ring: rgba(124, 58, 237, 0.24);
+    }
+
+    /* Dark Palettes (Zero OLED pitch-black glare, soft off-white text) */
+    html.dark[data-palette="midnight"] {
+      --ec-page: #131822;
+      --ec-card: #1B2230;
+      --ec-subtle: #232C3D;
+      --ec-hover: #2A3549;
+      --ec-header: rgba(19, 24, 34, 0.93);
+      --ec-border: #2C364A;
+      --ec-text: #D9E2EF;
+      --ec-muted: #93A2B8;
+      --ec-accent: #60A5FA;
+      --ec-accent-fg: #0F172A;
+      --ec-accent-soft: rgba(96, 165, 250, 0.16);
+      --ec-ring: rgba(96, 165, 250, 0.30);
+    }
+    html.dark[data-palette="forest"] {
+      --ec-page: #101916;
+      --ec-card: #172420;
+      --ec-subtle: #1F302B;
+      --ec-hover: #273B35;
+      --ec-header: rgba(16, 25, 22, 0.93);
+      --ec-border: #293E37;
+      --ec-text: #D5E4DC;
+      --ec-muted: #8FA99C;
+      --ec-accent: #34D399;
+      --ec-accent-fg: #0B1914;
+      --ec-accent-soft: rgba(52, 211, 153, 0.16);
+      --ec-ring: rgba(52, 211, 153, 0.28);
+    }
+    html.dark[data-palette="espresso"] {
+      --ec-page: #1A1714;
+      --ec-card: #24201C;
+      --ec-subtle: #2E2924;
+      --ec-hover: #38322C;
+      --ec-header: rgba(26, 23, 20, 0.93);
+      --ec-border: #3D352E;
+      --ec-text: #E5DDD2;
+      --ec-muted: #A99E8F;
+      --ec-accent: #F59E0B;
+      --ec-accent-fg: #1C150C;
+      --ec-accent-soft: rgba(245, 158, 11, 0.17);
+      --ec-ring: rgba(245, 158, 11, 0.30);
+    }
+    html.dark[data-palette="twilight"] {
+      --ec-page: #171522;
+      --ec-card: #211E30;
+      --ec-subtle: #2B273E;
+      --ec-hover: #35304C;
+      --ec-header: rgba(23, 21, 34, 0.93);
+      --ec-border: #37314F;
+      --ec-text: #DFDBEE;
+      --ec-muted: #9D96BA;
+      --ec-accent: #A78BFA;
+      --ec-accent-fg: #161126;
+      --ec-accent-soft: rgba(167, 139, 250, 0.17);
+      --ec-ring: rgba(167, 139, 250, 0.30);
+    }
+
+    /* Apply Eye-Comfort Surfaces Smoothly Across App */
+    body {
+      background-color: var(--ec-page) !important;
+      color: var(--ec-text) !important;
+    }
+    #homeHeader, #quizHeader, #quizBottomBar {
+      background-color: var(--ec-header) !important;
+      border-color: var(--ec-border) !important;
+    }
+    #gridDrawerPanel,
+    #confirmModal > div,
+    #paletteModal > div,
+    .bg-white,
+    .dark\:bg-zinc-900,
+    .dark\:bg-zinc-900\/70,
+    .dark\:bg-zinc-900\/75,
+    .dark\:bg-zinc-900\/80,
+    .dark\:bg-zinc-950 {
+      background-color: var(--ec-card);
+    }
+    .bg-zinc-50,
+    .bg-zinc-100,
+    .dark\:bg-zinc-900\/60,
+    .dark\:bg-zinc-800,
+    .dark\:bg-zinc-800\/60,
+    .dark\:bg-zinc-800\/70 {
+      background-color: var(--ec-subtle);
+    }
+    .border-zinc-200,
+    .border-zinc-200\/60,
+    .border-zinc-200\/80,
+    .dark\:border-zinc-800,
+    .dark\:border-zinc-800\/80,
+    .dark\:border-zinc-700 {
+      border-color: var(--ec-border);
+    }
+    .text-zinc-900,
+    .text-zinc-800,
+    .dark\:text-white,
+    .dark\:text-zinc-100 {
+      color: var(--ec-text);
+    }
+    .text-zinc-500,
+    .text-zinc-600,
+    .dark\:text-zinc-400 {
+      color: var(--ec-muted);
+    }
+
+    /* Colourful Accent Highlights Tied to Active Palette */
+    #topProgressLine {
+      background-color: var(--ec-accent) !important;
+    }
+    .ec-accent-btn,
+    #brandHomeBtn > div:first-child,
+    #nextQBtn,
+    #drillFinishHeaderBtn,
+    #analysisStartDrillBtn {
+      background-color: var(--ec-accent) !important;
+      color: var(--ec-accent-fg) !important;
+      border-color: transparent !important;
+    }
+    .ec-accent-dot {
+      background-color: var(--ec-accent) !important;
+    }
+    .opt-btn:not(:disabled):hover {
+      border-color: var(--ec-accent) !important;
+      background-color: var(--ec-accent-soft) !important;
+    }
+    .card-minimal {
+      border-color: var(--ec-border);
+    }
+    @media (hover: hover) {
+      .card-minimal:hover {
+        border-color: var(--ec-accent) !important;
+      }
+    }
+
+    /* Optional Extra Warm Eye-Comfort Overlay (Low Blue Light) */
+    #warmTintOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      pointer-events: none;
+      background: rgba(255, 176, 84, 0.085);
+      mix-blend-mode: multiply;
+      opacity: 0;
+      transition: opacity 240ms ease;
+    }
+    html.dark #warmTintOverlay {
+      background: rgba(255, 165, 65, 0.06);
+      mix-blend-mode: screen;
+    }
+    html.warm-tint #warmTintOverlay {
+      opacity: 1;
+    }
+
+    /* Palette Swatch Cards */
+    .palette-chip {
+      transition: transform 150ms var(--ease-out-expo), border-color 150ms ease, box-shadow 150ms ease;
+    }
+    .palette-chip:hover { transform: translateY(-1px); }
+    .palette-chip.active {
+      border-color: var(--ec-accent) !important;
+      box-shadow: 0 0 0 2px var(--ec-ring);
+    }
+
   </style>
 </head>
 <body class="bg-[#FAFAFB] text-zinc-900 dark:bg-[#09090B] dark:text-zinc-100 min-h-screen flex flex-col transition-colors duration-200">
@@ -235,6 +474,16 @@
           <svg data-fs-exit class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
           </svg>
+        </button>
+
+        <button data-palette-btn type="button" title="Eye-Comfort Colours &amp; Themes" class="p-2 rounded-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors relative" aria-label="Eye-Comfort Colours">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 000 18h1.5a2.5 2.5 0 000-5H12a1 1 0 01-1-1 1 1 0 011-1h2.5A6.5 6.5 0 0021 7.5 9 9 0 0012 3z" />
+            <circle cx="7.5" cy="10.5" r="1" fill="currentColor" />
+            <circle cx="10.5" cy="7.5" r="1" fill="currentColor" />
+            <circle cx="14.5" cy="7.5" r="1" fill="currentColor" />
+          </svg>
+          <span class="ec-accent-dot absolute bottom-1 right-1 w-1.5 h-1.5 rounded-full"></span>
         </button>
 
         <button data-theme-btn type="button" title="Toggle Theme" class="p-2 rounded-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" aria-label="Toggle Theme">
@@ -306,6 +555,16 @@
           <svg data-fs-exit class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />
           </svg>
+        </button>
+
+        <button data-palette-btn type="button" title="Eye-Comfort Colours &amp; Themes" class="p-2 rounded-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors relative" aria-label="Eye-Comfort Colours">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3a9 9 0 000 18h1.5a2.5 2.5 0 000-5H12a1 1 0 01-1-1 1 1 0 011-1h2.5A6.5 6.5 0 0021 7.5 9 9 0 0012 3z" />
+            <circle cx="7.5" cy="10.5" r="1" fill="currentColor" />
+            <circle cx="10.5" cy="7.5" r="1" fill="currentColor" />
+            <circle cx="14.5" cy="7.5" r="1" fill="currentColor" />
+          </svg>
+          <span class="ec-accent-dot absolute bottom-1 right-1 w-1.5 h-1.5 rounded-full"></span>
         </button>
 
         <button data-theme-btn type="button" title="Toggle Theme" class="p-2 rounded-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors" aria-label="Toggle Theme">
@@ -521,6 +780,44 @@
       </div>
     </div>
   </div>
+
+  <!-- ==================== EYE-COMFORT PALETTE MODAL ==================== -->
+  <div id="paletteModal" class="hidden fixed inset-0 z-50 bg-zinc-950/50 backdrop-blur-[2px] flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-zinc-900 rounded-2xl border border-zinc-200 dark:border-zinc-800 max-w-md w-full p-5 shadow-2xl space-y-4 anim-reveal">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h3 class="text-sm font-bold text-zinc-900 dark:text-white">Eye-Comfort Colour Themes</h3>
+          <p class="text-[11px] text-zinc-500 dark:text-zinc-400">Low-glare palettes designed to reduce eye strain</p>
+        </div>
+        <button id="closePaletteModalBtn" type="button" class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-500" aria-label="Close">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="space-y-2">
+        <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 font-bold">Light Mode (Soft Low-Glare)</div>
+        <div id="lightPaletteGrid" class="grid grid-cols-2 gap-2"></div>
+      </div>
+
+      <div class="space-y-2">
+        <div class="text-[10px] font-mono uppercase tracking-wider text-zinc-500 font-bold">Dark Mode (Zero Harsh Glare)</div>
+        <div id="darkPaletteGrid" class="grid grid-cols-2 gap-2"></div>
+      </div>
+
+      <div class="pt-2 border-t border-zinc-200 dark:border-zinc-800 flex items-center justify-between gap-3">
+        <div>
+          <div class="text-xs font-semibold text-zinc-900 dark:text-white">Extra Warm Reading Filter</div>
+          <div class="text-[11px] text-zinc-500 dark:text-zinc-400">Soft amber tint to cut blue light during long sessions</div>
+        </div>
+        <button id="toggleWarmTintBtn" type="button" class="px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-700 text-xs font-bold transition-colors">
+          Off
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="warmTintOverlay" aria-hidden="true"></div>
 
   <input id="slotJsonUpload" type="file" accept=".json,application/json" class="hidden" />
   <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-semibold shadow-lg whitespace-nowrap anim-reveal"></div>
@@ -754,7 +1051,7 @@
     }
 
     // ==================== APP STATE ====================
-    const prefs = readStore('prefs', { theme: 'light', fontSize: 16, expandAllAns: false });
+    const prefs = readStore('prefs', { theme: 'light', lightPalette: 'paper', darkPalette: 'midnight', warmTint: false, fontSize: 16, expandAllAns: false });
 
     const state = {
       view: 'home',
@@ -776,6 +1073,9 @@
       timerSeconds: 0,
       timerId: null,
       theme: prefs.theme || 'light',
+      lightPalette: prefs.lightPalette || 'paper',
+      darkPalette: prefs.darkPalette || 'midnight',
+      warmTint: !!prefs.warmTint,
       fontSize: Math.min(22, Math.max(13, Number(prefs.fontSize) || 16)),
       pendingConfirm: null,
       uploadTargetSlot: null,
@@ -821,12 +1121,110 @@
       toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
     }
 
+    const EYE_PALETTES = {
+      light: [
+        { id: 'paper', name: 'Warm Paper', desc: 'Kindle cream', bg: '#F5F1E8', card: '#FBF9F4', accent: '#B45309' },
+        { id: 'sage',  name: 'Sage Eye-Rest', desc: 'Calm green', bg: '#ECF3EE', card: '#F6FAF7', accent: '#0F766E' },
+        { id: 'sky',   name: 'Soft Mist', desc: 'Cool slate', bg: '#EDF3F8', card: '#F7FAFD', accent: '#2563EB' },
+        { id: 'blush', name: 'Warm Lavender', desc: 'Soft plum', bg: '#F5EFF4', card: '#FBF8FA', accent: '#7C3AED' }
+      ],
+      dark: [
+        { id: 'midnight', name: 'Midnight Slate', desc: 'Soft blue-grey', bg: '#131822', card: '#1B2230', accent: '#60A5FA' },
+        { id: 'forest',   name: 'Forest Night', desc: 'Deep sage', bg: '#101916', card: '#172420', accent: '#34D399' },
+        { id: 'espresso', name: 'Warm Sepia', desc: 'Ultra low blue', bg: '#1A1714', card: '#24201C', accent: '#F59E0B' },
+        { id: 'twilight', name: 'Twilight Plum', desc: 'Soft violet', bg: '#171522', card: '#211E30', accent: '#A78BFA' }
+      ]
+    };
+
     function savePrefs() {
-      writeStore('prefs', { theme: state.theme, fontSize: state.fontSize, expandAllAns: state.expandAllAns });
+      writeStore('prefs', {
+        theme: state.theme,
+        lightPalette: state.lightPalette,
+        darkPalette: state.darkPalette,
+        warmTint: state.warmTint,
+        fontSize: state.fontSize,
+        expandAllAns: state.expandAllAns
+      });
     }
 
-    function applyTheme() { document.documentElement.classList.toggle('dark', state.theme === 'dark'); }
-    function toggleTheme() { state.theme = state.theme === 'dark' ? 'light' : 'dark'; applyTheme(); savePrefs(); }
+    function applyTheme() {
+      const isDark = state.theme === 'dark';
+      const activePal = isDark ? (state.darkPalette || 'midnight') : (state.lightPalette || 'paper');
+      document.documentElement.classList.toggle('dark', isDark);
+      document.documentElement.setAttribute('data-palette', activePal);
+      document.documentElement.classList.toggle('warm-tint', !!state.warmTint);
+      renderPaletteModal();
+    }
+
+    function toggleTheme() {
+      state.theme = state.theme === 'dark' ? 'light' : 'dark';
+      applyTheme();
+      savePrefs();
+      const list = EYE_PALETTES[state.theme];
+      const activeId = state.theme === 'dark' ? state.darkPalette : state.lightPalette;
+      const found = list.find(p => p.id === activeId);
+      if (found) showToast((state.theme === 'dark' ? 'Dark: ' : 'Light: ') + found.name);
+    }
+
+    function selectPalette(mode, id) {
+      state.theme = mode;
+      if (mode === 'dark') state.darkPalette = id;
+      else state.lightPalette = id;
+      applyTheme();
+      savePrefs();
+      const found = EYE_PALETTES[mode].find(p => p.id === id);
+      if (found) showToast((mode === 'dark' ? 'Dark: ' : 'Light: ') + found.name);
+    }
+
+    function toggleWarmTint() {
+      state.warmTint = !state.warmTint;
+      applyTheme();
+      savePrefs();
+      showToast(state.warmTint ? 'Warm Reading Filter: ON' : 'Warm Reading Filter: OFF');
+    }
+
+    function renderPaletteModal() {
+      const lightBox = $('lightPaletteGrid');
+      const darkBox = $('darkPaletteGrid');
+      if (!lightBox || !darkBox) return;
+      const renderChips = (mode) => EYE_PALETTES[mode].map(p => {
+        const isActive = state.theme === mode && (mode === 'dark' ? state.darkPalette === p.id : state.lightPalette === p.id);
+        return `
+          <button type="button" data-pick-mode="${mode}" data-pick-pal="${p.id}"
+            class="palette-chip ${isActive ? 'active' : ''} flex items-center gap-2.5 p-2.5 rounded-xl border border-zinc-200 dark:border-zinc-700 text-left">
+            <span class="w-8 h-8 rounded-lg shrink-0 border border-black/10 flex items-center justify-center relative overflow-hidden" style="background:${p.bg}">
+              <span class="w-4 h-4 rounded-full shadow-sm" style="background:${p.accent}"></span>
+            </span>
+            <span class="min-w-0 leading-tight">
+              <span class="block text-xs font-bold text-zinc-900 dark:text-white truncate">${p.name}</span>
+              <span class="block text-[10px] text-zinc-500 dark:text-zinc-400 truncate">${p.desc}</span>
+            </span>
+          </button>
+        `;
+      }).join('');
+      lightBox.innerHTML = renderChips('light');
+      darkBox.innerHTML = renderChips('dark');
+      lightBox.querySelectorAll('[data-pick-pal]').forEach(b => {
+        b.addEventListener('click', () => selectPalette(b.dataset.pickMode, b.dataset.pickPal));
+      });
+      darkBox.querySelectorAll('[data-pick-pal]').forEach(b => {
+        b.addEventListener('click', () => selectPalette(b.dataset.pickMode, b.dataset.pickPal));
+      });
+      const tintBtn = $('toggleWarmTintBtn');
+      if (tintBtn) {
+        tintBtn.textContent = state.warmTint ? 'ON' : 'OFF';
+        tintBtn.style.backgroundColor = state.warmTint ? 'var(--ec-accent)' : '';
+        tintBtn.style.color = state.warmTint ? 'var(--ec-accent-fg)' : '';
+      }
+    }
+
+    function openPaletteModal() {
+      renderPaletteModal();
+      $('paletteModal').classList.remove('hidden');
+    }
+    function closePaletteModal() {
+      $('paletteModal').classList.add('hidden');
+    }
 
     function applyFontSize() {
       const fs = state.fontSize;
@@ -3128,19 +3526,37 @@
       });
     }
 
+    function isSmallPhoneScreen() {
+      return window.matchMedia('(max-width: 767px)').matches;
+    }
+
     function initSwipeGestures() {
       const el = $('questionSwipeArea');
-      let startX = 0, startY = 0, startTime = 0;
+      let startX = 0, startY = 0, startTime = 0, swipeBlocked = true;
       el.addEventListener('touchstart', (e) => {
-        if (e.touches.length !== 1) return;
-        startX = e.touches[0].clientX; startY = e.touches[0].clientY; startTime = Date.now();
+        // Lock swipe-to-switch on small screens (phones < 768px) and inside scrollable tables/inputs
+        if (isSmallPhoneScreen() || e.touches.length !== 1) {
+          swipeBlocked = true;
+          return;
+        }
+        if (e.target && e.target.closest('.dt-scroll, input, select, textarea')) {
+          swipeBlocked = true;
+          return;
+        }
+        swipeBlocked = false;
+        startX = e.touches[0].clientX;
+        startY = e.touches[0].clientY;
+        startTime = Date.now();
       }, { passive: true });
       el.addEventListener('touchend', (e) => {
-        if (!e.changedTouches || !e.changedTouches.length) return;
+        if (swipeBlocked || isSmallPhoneScreen() || !e.changedTouches || !e.changedTouches.length) {
+          swipeBlocked = true;
+          return;
+        }
         const dx = e.changedTouches[0].clientX - startX;
         const dy = e.changedTouches[0].clientY - startY;
         const dt = Date.now() - startTime;
-        if (dt < 600 && Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.45) {
+        if (dt < 600 && Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
           if (dx < 0) goNextQuestion();
           else goPrevQuestion();
         }
@@ -3188,6 +3604,10 @@
       $('closeFiltersPanelBtn').addEventListener('click', () => setFiltersOpen(false));
 
       document.querySelectorAll('[data-theme-btn]').forEach(b => b.addEventListener('click', toggleTheme));
+      document.querySelectorAll('[data-palette-btn]').forEach(b => b.addEventListener('click', openPaletteModal));
+      $('closePaletteModalBtn').addEventListener('click', closePaletteModal);
+      $('paletteModal').addEventListener('click', (e) => { if (e.target.id === 'paletteModal') closePaletteModal(); });
+      $('toggleWarmTintBtn').addEventListener('click', toggleWarmTint);
       document.querySelectorAll('[data-fullscreen-btn]').forEach(b => b.addEventListener('click', toggleFullscreen));
       document.addEventListener('fullscreenchange', syncFullscreenIcons);
       document.addEventListener('webkitfullscreenchange', syncFullscreenIcons);
