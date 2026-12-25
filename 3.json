@@ -1,6 +1,6 @@
 {
   "document_title": "December 2026 (1–15 Dec) Current Affairs Question Bank — Moderate & Below Edition (75 Qs)",
-  "document_version": "2.0 (De-duplicated vs 10.json, 1.json & 2.json, Moderate Difficulty, Structured Data Tables)",
+  "document_version": "2.1 (Line-by-Line Audited: Complete Solutions, Verified Answer Keys & Statutes, Clean Cross-Refs & Data Tables)",
   "generated_on": "2026-12-25",
   "coverage_period": "2026-12-01 to 2026-12-15 inclusive",
   "exam_targets": [
@@ -15,7 +15,8 @@
     "removed_repetitive_sub_parts": 51,
     "questions_with_data_tables": 42,
     "difficulty_level": "Easy-to-Moderate and Moderate",
-    "repetition_policy": "Strict <= 2 occurrences cap for topics and static definitions; 10.json, 1.json & 2.json overlaps removed"
+    "repetition_policy": "Strict <= 2 occurrences cap for topics and static definitions; 10.json, 1.json & 2.json overlaps removed",
+    "line_by_line_audit": "All 75 questions audited word-by-word: 46 entries repaired/enriched; Q48 Statement 2 factual bug fixed; Q64 BSA Sec 109->114 & Q68 1993 pension settlement statutory/factual errors corrected; Q14 arithmetic contradiction fixed; Q61 updated to Telecom Act 2023; all truncated connected_knowledge, missing stem facts, broken Q-refs & boilerplate exam_relevance blocks fixed"
   },
   "themes": [
     {
@@ -143,9 +144,9 @@
         "reason": "VRR is a repo operation that supplies liquidity against collateral for a defined tenor, with the auction determining the rate."
       },
       "detailed_explanation": "The sequence of early-December auctions should be read together rather than counted as several unrelated policy shifts. VRR supplies funds to eligible participants against collateral and is distinct from a permanent OMO purchase. The auction amounts are announced caps/notifications; the amount allotted can differ according to bids and the auction result.",
-      "static_gk": "Repo is a collateralised transaction. A reverse repo or variable-rate reverse repo absorbs liquidity.",
+      "static_gk": "Repo is a collateralised short-term liquidity-injection transaction under RBI’s Liquidity Adjustment Facility (LAF) against eligible government securities; conversely, a reverse repo or Variable-Rate Reverse Repo (VRRR) absorbs surplus liquidity from the banking system.",
       "economic_policy_connection": "Active liquidity operations help keep money-market rates aligned with the policy corridor and ensure orderly settlement. Their significance depends on the system liquidity position, government cash balances, currency demand, tax flows and credit demand.",
-      "connected_knowledge": "Related December topics: Q18, Q2.",
+      "connected_knowledge": "Pairs with Q2 (Standing Liquidity Facility for Primary Dealers) across RBI’s early-December liquidity-management operations.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -216,10 +217,10 @@
         "answer_text": "Market-making and underwriting in government securities",
         "reason": "Primary Dealers support the government-securities market through market-making, underwriting and liquidity provision."
       },
-      "detailed_explanation": "A liquidity facility helps them manage short-term funding needs that can arise from inventory, underwriting and settlement obligations. It should not be confused with a direct liquidity window for all retail banks or a long-term infrastructure loan programme.",
+      "detailed_explanation": "The Standing Liquidity Facility (SLF) helps eligible Primary Dealers manage short-term funding needs arising from G-Sec inventory holding, primary-auction underwriting, and settlement obligations. It is specific to Primary Dealers and should not be confused with a retail banking window or a long-term infrastructure loan facility.",
       "static_gk": "Primary Dealers in India are recognised under RBI’s Primary Dealers framework. Government securities are debt instruments issued by the Central and State Governments.",
       "economic_policy_connection": "A liquid government-securities market supports fiscal borrowing, monetary-policy transmission, collateral valuation and benchmark yield formation. Stable PD funding can help market-making continuity, especially in periods of volatility.",
-      "connected_knowledge": "Related December topics: Q1, Q18, Q22.",
+      "connected_knowledge": "Pairs with Q1 (early-December VRR auctions) and Q22 (non-resident access to Indian corporate debt) on debt-market liquidity.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -266,7 +267,7 @@
       "detailed_explanation": "The Output PPI is a producer-price indicator intended to measure price changes received by domestic producers for their output. It is a trial series, so it must not be treated as a fully mature official replacement for WPI or CPI. November 2026 was provisional; September data were revised from provisional to final.",
       "static_gk": "A Producer Price Index measures price changes from the perspective of producers. Output PPI measures prices received for output, while Input PPI measures prices paid for production inputs.",
       "economic_policy_connection": "Output prices influence producers’ revenues and margins, while input prices affect costs. Comparing both can help identify margin pressure, sectoral pricing power and the possible transmission of cost shocks to final consumers.",
-      "connected_knowledge": "",
+      "connected_knowledge": "Compare MoSPI’s trial Output PPI (113.5) and Input PPI (107.6) with easing manufacturing input costs in Q4 (PMI 55.7) and falling Brent crude in Q57.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -345,19 +346,19 @@
       "detailed_explanation": "The combination of rising output and falling price pressure is the notable feature. Stronger demand usually pushes prices up, but in November input costs eased because commodity prices fell, so firms expanded volumes while charging less. That is the best possible combination for the inflation outlook, and it sits oddly with CPI inflation rising, which is explained by food rather than manufactured goods.",
       "static_gk": "The PMI is a diffusion index compiled from a panel of around 400 manufacturers, weighted as new orders 30 per cent, output 25, employment 20, suppliers' delivery times 15 and stocks of purchases 10. Data are collected in the second half of the month.",
       "economic_policy_connection": "PMI is valued for its timeliness, published on the first working day after the reference month, whereas official IIP data arrive six weeks later.",
-      "connected_knowledge": "Understand the difference between a diffusion index and a volume index: the PMI measures the breadth of change, not the size, which is why it cannot be used to compute growth rates directly. Compare services.",
+      "connected_knowledge": "A diffusion index measures the breadth of expansion rather than exact output growth; compare Manufacturing PMI (55.7) with Services PMI (56.0), Composite PMI (56.6), and producer prices in Q3.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "PMI construction, component weights, and the expansion/contraction threshold (50) are testable macro indicators."
         },
         "RRB_PO_Mains": {
           "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Monthly HSBC India Manufacturing PMI headline figures and nine-month highs are frequent GA items."
         },
         "Interview": {
           "importance": "Medium",
-          "reason": "A panel may ask why the PMI is watched when it is a private survey."
+          "reason": "A panel may ask why RBI watches a private diffusion survey alongside official IIP data."
         }
       },
       "merged": false,
@@ -427,15 +428,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Digital payment volumes, NPCI architecture, and retail ticket-size trends are core banking/ESI topics."
         },
         "RRB_PO_Mains": {
           "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Monthly UPI volume (24.72B), value (₹31.13L cr), and daily averages (824M/day) are staple banking GA."
         },
         "Interview": {
           "importance": "Medium",
-          "reason": "A panel may ask whether UPI growth is slowing."
+          "reason": "A panel may ask whether a post-festive dip signals a slowdown or a normal seasonal base effect."
         }
       },
       "merged": false,
@@ -646,7 +647,7 @@
         "answer_text": "Current Situation Index",
         "reason": "The CSI captures current perceptions; FEI captures expectations about the future."
       },
-      "detailed_explanation": "The November survey round was launched on 3 November (November Q6). The survey’s 19-city coverage and 6,069 respondents are important scope details. An index level below 100 can coexist with an optimistic FEI, because the current and future measures ask different questions and use their own comparison benchmarks.",
+      "detailed_explanation": "Fieldwork for this November 2026 UCCS round ran from 5 to 17 November across 19 cities (6,069 respondents) before publication on 4 December. A Current Situation Index below 100 (87.9) can coexist with an optimistic Future Expectations Index (>100) because current assessments and one-year-ahead expectations reflect separate questions and benchmarks.",
       "static_gk": "RBI’s consumer-confidence surveys are qualitative expectation/perception surveys. CSI and FEI are composite indices based on responses about economic situation, employment, prices, income and spending.",
       "economic_policy_connection": "Consumer confidence is a leading/soft indicator for consumption and demand. It complements hard data such as retail sales, CPI and national accounts.",
       "connected_knowledge": "Related December topics: Q6, Q7.",
@@ -875,10 +876,10 @@
         "answer_text": "US$698.588 billion",
         "reason": "RBI reported total reserves of US$698.588 billion as of 4 December 2026."
       },
-      "detailed_explanation": "The observation date is 4 December, while the publication date is 11 December. The forward book is the least understood part of reserve management. When the RBI sells dollars forward to support the rupee without drawing on spot reserves, it creates a future delivery obligation.",
+      "detailed_explanation": "The observation date is 4 December 2026 while publication was on 11 December. Total reserves stood at $698.588 billion (down ~$87B from the 4 September peak of $785.71B), with gold rising while Foreign Currency Assets declined during the week. Separately, RBI’s net short forward book stood at $231.38 billion at end-October (down from $239.18 billion at end-September), reflecting forward dollar sales used to smooth rupee volatility without immediately draining spot reserves.",
       "static_gk": "Foreign-exchange reserves are external assets held or controlled by the monetary authority. RBI manages India’s reserves under the RBI Act, 1934 and its reserve-management framework.",
       "economic_policy_connection": "Adequate reserves support external payment confidence, import cover, orderly foreign-exchange market functioning and resilience to sudden capital-flow or commodity-price shocks.",
-      "connected_knowledge": "Related December topics: Q14, Q32.",
+      "connected_knowledge": "Pairs with Q14 (widening trade deficit), Q17 (rupee recovery below ₹92), and Q34 (FPI equity inflows) across India’s external buffer.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -966,15 +967,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "India–US tariff reductions (50% → 18% → 17%) and export competitiveness are core external-sector ESI topics."
         },
         "RRB_PO_Mains": {
           "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Key interim trade deal terms (17% tariff, $500B 2030 target) are high-probability current affairs."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask whether a 17 per cent tariff is good news."
+          "reason": "A panel may ask whether locking in a 17% US tariff helps Indian exporters by reducing policy uncertainty."
         }
       },
       "merged": false,
@@ -1033,7 +1034,7 @@
         "answer_text": "US$645.07 billion",
         "reason": "The cumulative export estimate was US$645.07 billion; the import estimate was US$774.62 billion."
       },
-      "detailed_explanation": "The source explicitly notes that the latest actual services data released by RBI were for October 2026, so November services data were estimated. The cumulative total is therefore an estimate, not final realised data. Merchandise exports grew 20.47%; total imports grew faster at 19.05%.",
+      "detailed_explanation": "Because the latest actual RBI services trade release covered October 2026, November services figures were estimated, making the cumulative April–November total an estimate rather than final realised data. While merchandise exports grew 20.47% to US$350.85 billion, overall exports (goods + services) rose 15.26% whereas total imports grew faster at 19.05%, widening the combined deficit to US$129.55 billion.",
       "static_gk": "Merchandise trade covers goods; services trade covers cross-border services such as IT, business, travel and transport. The merchandise trade balance and combined goods-plus-services balance are different measures.",
       "economic_policy_connection": "Higher exports support production and foreign-exchange earnings, but faster import growth can widen the trade deficit. Services exports may provide an important offset to merchandise deficits.",
       "connected_knowledge": "Related December topics: Q11, Q15, Q13, Q12.",
@@ -1237,19 +1238,19 @@
       "detailed_explanation": "The distinction between the calendar year and the financial year is the trap here. The rupee lost value through 2026 but gained through the financial year, because the starting points differ. That is why analysts state the reference date whenever they quote a currency move, and why a candidate should do the same.",
       "static_gk": "The rupee is a managed float and the RBI intervenes to limit volatility. Brent crude fell from about 118 dollars a barrel in October to below 90 in mid-December, which reduced dollar demand.",
       "economic_policy_connection": "A stronger rupee lowers the cost of imports, which moderates imported inflation and supports the current account. It also reduces the rupee value of export earnings, which is why exporters complain when appreciation is rapid.",
-      "connected_knowledge": "Understand why a currency can gain in a financial year and lose in a calendar year, and always check the reference date of a currency move. Study exchange rate and commodity pass-through lags, because they.",
+      "connected_knowledge": "Always check the reference date when quoting currency moves—the rupee fell 2.4% in calendar 2026 yet gained 2.8% in FY27—and track exchange-rate and crude pass-through lags alongside Q12 (forex reserves) and Q57 (Brent crude below $90).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Exchange-rate drivers, managed float intervention, and calendar vs fiscal-year comparisons are core external-sector topics."
         },
         "RRB_PO_Mains": {
           "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Rupee recovery below ₹92/$ and oil/FPI triggers are relevant banking GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask whether a stronger rupee is good news."
+          "reason": "A panel may ask how rupee appreciation affects both importers and export-oriented industries."
         }
       },
       "merged": false,
@@ -1316,7 +1317,7 @@
       "detailed_explanation": "The workshop was a policy-coordination exercise rather than a new operative KYC direction. The intent is to reduce repetitive documentation and make onboarding easier for customers using multiple financial services, including NRIs and FPIs. Reuse of a KYC record does not remove risk-based customer due diligence, periodic updating, beneficial-owner checks or AML/CFT obligations.",
       "static_gk": "KYC means Know Your Customer. The PMLA, 2002 and PML Rules form the statutory AML framework; regulators issue sector-specific customer due diligence rules.",
       "economic_policy_connection": "Reusable KYC information can lower onboarding costs and improve access to banking, securities and insurance products. It also raises data-quality, privacy, cybersecurity and stale-record risks.",
-      "connected_knowledge": "Related December topics: Q1, Q21.",
+      "connected_knowledge": "Connects with Q28 (modernised Banking Outlet framework via PRAVAAH) and Q61 (DoT SIM-binding digital identity controls).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1363,7 +1364,7 @@
       "detailed_explanation": "The 2 December release covered two draft instruments: amendments to the NBFC public-deposit directions and the fourth HFC amendment directions. For NBFCs, the draft would require a maturity notice at least 14 days before the due date, while requiring maturity instructions at the point of acceptance or renewal. Depositors would be able to alter those instructions during the deposit period.",
       "static_gk": "NBFC public deposits are regulated under the RBI Act, 1934, particularly Sections 45J, 45JA, 45K, 45L and 45MA. Housing finance companies also fall under RBI regulation, with statutory references in the National Housing Bank Act, 1987.",
       "economic_policy_connection": "Clear maturity notices and verified repayment instructions reduce missed renewals, unauthorised rollovers, payment disputes and depositor-service failures. Harmonised treatment across NBFCs and HFCs improves regulatory consistency.",
-      "connected_knowledge": "Connect to Q12 and Q22 on bank/debt-market regulation, Q27 on FCNR(B) deposit liabilities and Q25 on priority-sector credit. Compare the safety of bank deposits with the narrower regulatory permission and safeguards for NBFC public deposits.",
+      "connected_knowledge": "Compare NBFC/HFC public-deposit safeguards here with Q22 (corporate debt Single Access Route), Q23 (harmonised loan-interest disclosures), and Q27 (FCNR(B) bank deposits).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1433,7 +1434,7 @@
       "detailed_explanation": "The consultations are an input stage in committee work. They are not final recommendations, a statutory amendment or a new RBI regulation. This distinction matters: committee constitution, stakeholder consultations, report submission, Government acceptance and regulatory implementation are separate milestones.",
       "static_gk": "RBI remains the statutory banking regulator and monetary authority. The Ministry of Finance leads Government financial-sector policy and ownership matters for public-sector banks.",
       "economic_policy_connection": "The themes connect credit supply, asset quality, private investment, fintech, governance and inclusion. Sustainable credit growth requires viable borrowers, adequate bank capital, sound underwriting, efficient resolution of stressed assets and secure digital infrastructure.",
-      "connected_knowledge": "Related December topics: Q27, Q28, Q30, Q29.",
+      "connected_knowledge": "Connects with Q21 (SFB-to-Universal Bank transition), Q25 (PSB credit-deposit review), and Q28 (revised branch-authorisation framework).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1480,7 +1481,7 @@
       "detailed_explanation": "The amendment replaced Chapter II of the 2025 licensing guidelines with a new chapter on voluntary transition. Satisfactory performance includes meeting CRAR, net profit in the last two financial years and GNPA/NNPA at or below 3%/1% respectively for the last two years. The application is assessed by RBI; satisfying thresholds does not confer automatic conversion.",
       "static_gk": "Small Finance Banks are differentiated banks licensed under Section 22 of the Banking Regulation Act, 1949. They were designed to promote financial inclusion by providing savings facilities and credit to small business units, small/marginal farmers, micro/small industries and other underserved segments.",
       "economic_policy_connection": "A transparent transition route can reward well-governed SFBs that have scaled sustainably. The capital, asset-quality and profitability conditions guard against expanding the universal-bank franchise before the institution has sufficient resilience and governance maturity.",
-      "connected_knowledge": "Related December topics: Q22, Q31, Q24.",
+      "connected_knowledge": "Pairs with Q20 (Banking for Viksit Bharat consultations) and Q28 (revised branch-authorisation norms across seven bank categories).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1554,7 +1555,7 @@
       "detailed_explanation": "The directions replace the 7 January 2025 Master Direction. The Single Access Route applies to corporate debt securities other than money-market instruments. The VRR no longer permits new investments, but existing commitments remain subject to their extant conditions until expiry of retention periods.",
       "static_gk": "FPI investment is regulated under the FEMA, 1999 and RBI’s debt-instrument directions, with SEBI governing FPI registration and market conduct. Corporate bonds are debt securities issued by companies.",
       "economic_policy_connection": "Easier non-resident access can deepen corporate bond markets, diversify funding beyond banks and potentially lower borrowing costs for issuers. It can also increase sensitivity to global risk appetite and capital-flow reversals, making market liquidity and macroprudential monitoring important.",
-      "connected_knowledge": "Related December topics: Q21, Q31, Q24.",
+      "connected_knowledge": "Pairs with Q2 (Primary Dealers SLF for G-Secs) and Q34 (FPI equity inflows) across foreign participation in Indian financial markets.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1605,7 +1606,7 @@
       "publication_date": "2026-12-08",
       "reporting_period": "Draft directions issued 8 December; proposed commencement 1 April 2027, subject to consultation and final issuance.",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "RBI issued draft amendment directions on 8 December to harmonise disclosures of loan interest rates across regulated entities. The draft set spans commercial banks, small finance banks, local area banks, regional rural banks, urban and rural cooperative banks, NBFCs, all-India financial institutions and HFCs. For fixed-rate loans, the sanction/approval letter and KFS or MITC would explicitly state the applicable rate.",
+      "news_context": "RBI issued draft amendment directions on 8 December (proposed effective date 1 April 2027) to harmonise loan interest-rate disclosures across commercial banks, SFBs, LABs, RRBs, cooperative banks, NBFCs, AIFIs, and HFCs. Sanction letters and KFS/MITC must explicitly state the applicable rate for fixed-rate loans, and the benchmark, reset frequency, and spread for floating-rate loans, alongside standardised public displays on websites, mobile apps, and digital lending apps for individuals and MSMEs.",
       "question": {
         "type": "Single best answer; conceptual and application-oriented",
         "stem": "For a floating-rate loan, which set of details did RBI’s 8 December draft propose should be stated in the sanction letter and Key Facts Statement or MITC?",
@@ -1624,7 +1625,7 @@
       "detailed_explanation": "The draft aims to harmonise borrower-facing interest-rate transparency. The draft also proposes a standard display format on websites, mobile apps and digital lending apps for loans to individuals and MSMEs. Its tables cover categories such as housing, vehicle, education, personal, gold/silver collateral, agricultural, microfinance, business and supply-chain finance loans.",
       "static_gk": "RBI’s Responsible Business Conduct Directions govern borrower/customer-facing conduct. KFS means Key Facts Statement, a standardised summary of key loan terms; MITC refers to Most Important Terms and Conditions.",
       "economic_policy_connection": "Comparable disclosure allows borrowers to understand the price of credit, benchmark sensitivity, and the spread charged by a lender. Publicly available information can improve competition and reduce search costs, especially for individuals and MSMEs.",
-      "connected_knowledge": "Connect to entry Q3 on the repo-rate increase, Q28 on lending-rate movements, on inflation and Q9 on professional forecasters. Policy rates influence funding costs, while benchmark/spread disclosure shows how a specific borrower’s rate is determined.",
+      "connected_knowledge": "Pairs with Q19 (draft NBFC/HFC public-deposit disclosures) and Q28 (final branch-authorisation directions) across RBI’s December customer-protection and transparency agenda.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1694,7 +1695,7 @@
       "detailed_explanation": "Q-SAFE was constituted in May 2026 to examine quantum opportunities and risks for the financial sector and recommend a quantum-readiness roadmap. SETU stands for Secure and Strengthen Trust; Evolve and Adapt; Timely Preparedness and Continuity; and Unified Ecosystem Readiness and Assurance. Pillars include governance, risk classification, cryptographic agility, migration planning, ecosystem readiness, assurance, monitoring and innovation.",
       "static_gk": "Quantum computers may eventually threaten some widely used public-key cryptographic systems, creating “harvest now, decrypt later” risks. Post-quantum cryptography refers to cryptographic methods designed to resist attacks from quantum computers.",
       "economic_policy_connection": "Banks and payment systems rely on encryption, digital signatures, identity management and secure settlement. Early inventories of cryptographic dependencies and staged migration can reduce transition risk.",
-      "connected_knowledge": "Related December topics: Q1, Q22.",
+      "connected_knowledge": "Pairs directly with Q31 (SEBI business continuity and disaster recovery for MIIs) and Q26 (e-DRT 2.0 digital security) on financial-sector cyber resilience.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1764,7 +1765,7 @@
       "detailed_explanation": "The review demonstrates why achievement of an aggregate target does not remove district- or sector-specific credit gaps. MSME lending was reported at nearly twice its target, but the Finance Minister also highlighted the need to improve the credit-deposit ratio and last-mile delivery. The campaign extension to 15 January 2027 is an implementation continuation, not a fresh scheme launch.",
       "static_gk": "Priority Sector Lending directs banks to allocate a prescribed share of lending to identified sectors such as agriculture, MSMEs, education, housing and weaker sections. The credit-deposit ratio compares bank credit deployed in an area with deposits mobilised there.",
       "economic_policy_connection": "A low local CD ratio can indicate that deposits mobilised in an area are not translating into commensurate local credit, although the ratio must be interpreted with branch structure, risk and credit demand.",
-      "connected_knowledge": "Related December topics: Q12, Q32, Q19.",
+      "connected_knowledge": "Pairs with Q28 (expanded Banking Outlet definition including BCs and DBUs) and Q42 (RBI Kohima financial-literacy outreach in the North-East).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1834,7 +1835,7 @@
       "detailed_explanation": "The 14 December launch is a technology and case-management reform. It can reduce manual processing, support electronic filing, provide better record access and help monitor case pendency. The platform is not itself a change to the substantive law of debt recovery or the limitation period for filing a claim.",
       "static_gk": "DRTs were established under the Recovery of Debts and Bankruptcy Act, 1993 (originally the Recovery of Debts Due to Banks and Financial Institutions Act, 1993). DRATs hear appeals from DRT orders.",
       "economic_policy_connection": "Delayed debt recovery raises the cost of credit, affects bank balance sheets and can weaken credit discipline. Digitisation can improve procedural efficiency and transparency, but it does not guarantee recovery where the borrower lacks assets or where the claim is contested.",
-      "connected_knowledge": "Related December topics: Q21, Q24.",
+      "connected_knowledge": "Connects with Q20 (Banking for Viksit Bharat credit-growth consultations) and Q68 (bank balance-sheet impacts of pension liabilities).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -1881,7 +1882,7 @@
       "detailed_explanation": "FCNR(B) deposits are foreign-currency non-resident bank deposits with defined maturity/interest features. The swap facility was designed to help banks manage currency-risk exposure associated with such deposits. The December clarification addresses a specific contingency—death before the one-year lock-in—so that depositor claim settlement and the bank’s swap with RBI are treated as separate contractual/regulatory matters.",
       "static_gk": "FCNR(B) is a foreign-currency deposit account for eligible non-residents. NRE accounts are rupee-denominated and repatriable; NRO accounts are used for income earned in India and have separate repatriation conditions.",
       "economic_policy_connection": "The clarification supports legal certainty for banks and beneficiaries and reduces uncertainty in the administration of non-resident deposits. It illustrates how customer-level deposit events can be separate from treasury hedges and risk-management contracts.",
-      "connected_knowledge": "Use the connected questions to compare distinct regulatory instruments and their separate implementation dates. The new NBFC/HFC deposit and loan-rate proposals are drafts; the RCB documents are final directions with future effective dates.",
+      "connected_knowledge": "Compare RBI’s December regulatory instruments by legal status: Q19 and Q23 are consultation drafts (proposed 1 April 2027), Q28 consists of final directions effective 1 April 2027, while this FCNR(B) swap clarification took effect immediately.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -2096,15 +2097,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Systemic operational resilience of stock exchanges, clearing corporations, and depositories is key market-stability content."
         },
         "RRB_PO_Mains": {
           "importance": "Low",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Market-infrastructure BCP/DR norms are more specialised than routine RRB banking GA."
         },
         "Interview": {
           "importance": "Medium",
-          "reason": "A panel may ask what happens if a stock exchange fails."
+          "reason": "A panel may ask why a single clearing-corporation outage poses systemic market risk."
         }
       },
       "merged": false,
@@ -2137,7 +2138,7 @@
         "reason": "SEBI granted an additional six months, extending the SBU implementation deadline to 30 June 2027."
       },
       "detailed_explanation": "The extension applies to implementation of the SBU framework for activities not regulated by SEBI. It does not abolish the framework. The circular is an implementation-timeline adjustment following industry representations and is issued under Section 11(1) of the SEBI Act, 1992 read with Regulation 45 of the SEBI Merchant Bankers Regulations, 1992.",
-      "static_gk": "They perform activities such as managing public issues, underwriting and advising on securities offerings. A separate business unit helps ring-fence regulated and non-regulated activities to manage conflicts of interest and maintain regulatory clarity.",
+      "static_gk": "Merchant bankers are SEBI-registered intermediaries regulated under the SEBI (Merchant Bankers) Regulations, 1992 who manage public issues, underwrite securities offerings, and advise on corporate restructurings. A Separate Business Unit (SBU) ring-fences non-SEBI-regulated activities to prevent conflicts of interest and preserve regulatory clarity.",
       "economic_policy_connection": "A compliance extension can support orderly implementation, but the continued obligation remains. Ring-fencing activities can protect investors by reducing conflicts and improving accountability.",
       "connected_knowledge": "Related December topics: Q30, Q29, Q36, Q35.",
       "exam_relevance": {
@@ -2189,7 +2190,7 @@
       "publication_date": "2026-12-10",
       "reporting_period": "October and November 2026, AMFI data released 10 December",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "Assets under management of the mutual fund industry rose 6.6 per cent on month to 88.89 lakh crore rupees in November 2026, driven by mark-to-market gains despite net outflows of 4,179 crore rupees, according to AMFI data released on 10 December. Equity scheme assets rose 10.3 per cent to 40.95 lakh crore rupees with net inflows of 6,929 crore rupees, extending the positive streak to 69 months.",
+      "news_context": "AMFI data released on 10 December showed mutual fund industry AUM rose 6.6% MoM to ₹88.89 lakh crore in November 2026 on mark-to-market equity gains despite overall net outflows of ₹4,179 crore. Equity AUM climbed 10.3% to ₹40.95 lakh crore with ₹6,929 crore in net inflows (69th straight positive month), monthly SIP inflows reached ₹31,965 crore, and silver and gold ETFs together attracted ₹18,355 crore (₹9,278 crore and ₹9,077 crore respectively).",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about mutual funds in November 2026:\n1. Assets rose 6.6 per cent to 88.89 lakh crore rupees despite overall net outflows.\n2. Equity inflows fell sharply to 6,929 crore rupees but remained positive for a 69th consecutive month.\n3. Silver and gold exchange traded funds together attracted over 18,000 crore rupees.\nWhich of the statements above are correct?",
@@ -2212,15 +2213,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Stock-versus-flow dynamics in mutual fund AUM, SIP resilience, and ETF demand are high-yield financial-markets ESI."
         },
         "RRB_PO_Mains": {
           "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "AMFI AUM (₹88.89L cr), SIP inflows (₹31,965 cr), and precious-metal ETF flows are testable GA facts."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask why equity inflows collapsed 79 per cent while markets rallied."
+          "reason": "A panel may ask why domestic equity inflows moderated even as markets rallied and FPIs bought heavily."
         }
       },
       "merged": false,
@@ -2287,19 +2288,19 @@
       "detailed_explanation": "The pace matters more than the direction. A record month followed by a much smaller month is normal after index rebalancing flows pass, and the question for the rupee and the market is whether the underlying trend is positive. The divergence between foreign buying and domestic selling on 15 December repeats the November pattern.",
       "static_gk": "Foreign institutional investors and foreign portfolio investors are overlapping categories in exchange data. BofA Global Research and other banks publish flow estimates that should be treated as forecasts rather than data.",
       "economic_policy_connection": "Portfolio flows are the marginal source of financing for the current account deficit, so their pace determines the rupee's direction. A slowing pace alongside a record trade deficit is the combination to watch.",
-      "connected_knowledge": "Understand why a record month is often followed by a slower one, particularly when index rebalancing drives part of the flow. Understand the hierarchy of external financing and why the composition of the capital account.",
+      "connected_knowledge": "Understand why a record FPI inflow month (driven partly by index rebalancing) is often followed by moderation, and why capital-account composition—durable FDI versus reversible portfolio equity—matters for rupee stability. Pairs with Q17 (rupee recovery) and Q33 (domestic mutual fund flows).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Foreign portfolio flows, capital-account financing, and FII–DII divergence are core external-sector and markets topics."
         },
         "RRB_PO_Mains": {
           "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Record November FPI inflows (~$16.7B) and mid-December moderation are concise financial GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask whether foreign flows are reliable."
+          "reason": "A panel may ask how India cushions external-account volatility when portfolio flows reverse."
         }
       },
       "merged": false,
@@ -2455,15 +2456,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Equity benchmark structure (free-float market cap) and market pricing of trade-deal news are useful capital-markets awareness."
         },
         "RRB_PO_Mains": {
-          "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "importance": "Low",
+          "reason": "Single-day stock-index closes are rarely tested directly unless marking a major milestone."
         },
         "Interview": {
           "importance": "Medium",
-          "reason": "A panel may ask why the market fell on a trade deal."
+          "reason": "A panel may ask why equity benchmarks can dip even on positive trade-agreement announcements (\"buy the rumour, sell the fact\")."
         }
       },
       "merged": false,
@@ -2506,7 +2507,7 @@
       "publication_date": "2026-12-16",
       "reporting_period": "Committee constituted 23 November 2026; report due 31 December 2026",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "IRDAI received about 2.18 lakh responses to 32 questions from more than 13,000 respondents on its proposed distribution reforms by the extended deadline of 31 October 2026, and constituted a six-member expert committee chaired by former Ayushman Bharat Mission chief executive Indu Bhushan on 23 November to examine the feedback.",
+      "news_context": "IRDAI received ~2.18 lakh responses to 32 questions from over 13,000 respondents on its proposed insurance distribution reforms by 31 October 2026 and constituted a six-member expert committee chaired by former Ayushman Bharat Mission CEO Indu Bhushan on 23 November (report due 31 December 2026). Under Section 26 of the IRDAI Act as amended by the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 (effective 5 February 2026), IRDAI must hold a repeat consultation if final regulations differ substantially from the draft.",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about the insurance distribution consultation:\n1. IRDAI received about 2.18 lakh responses from more than 13,000 respondents.\n2. Section 26 of the IRDAI Act, as amended in 2025, requires a repeat consultation if the final regulations differ substantially from the draft.\n3. The expert committee is chaired by the IRDAI chairman.\nWhich of the statements above are correct?",
@@ -2529,15 +2530,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Insurance-sector regulatory reform, delegated legislation safeguards, and the 2025 Insurance Laws Amendment are testable."
         },
         "RRB_PO_Mains": {
           "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Indu Bhushan Committee on insurance distribution and IRDAI Act amendments are relevant financial GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask why 2.18 lakh responses matter."
+          "reason": "A panel may ask how statutory re-consultation balances regulatory accountability with timely reform."
         }
       },
       "merged": false,
@@ -2576,7 +2577,7 @@
       "publication_date": "2026-08-28; amendment published 2026-11-02",
       "reporting_period": "Original PFRDA circular of 28 August 2026, amended 2 November; all intermediaries to implement by 1 December 2026.",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "The PFRDA standardised framework for classification and presentation of National Pension System schemes became due for implementation by all intermediaries on 1 December 2026. The original circular was issued on 28 August and an amendment was published on 2 November. The framework standardises scheme naming and makes pension-fund and risk/category information clearer.",
+      "news_context": "PFRDA’s standardised framework for classification and presentation of National Pension System (NPS) schemes (circular of 28 August 2026, amended 2 November) became due for implementation across all intermediaries on 1 December 2026. Under the amended display rules, once a subscriber selects a scheme category, an ordinary Point of Presence (PoP) platform must display all pension funds’ schemes within that category (even if one fund is listed first or pre-selected), alongside clear scheme naming and risk labels.",
       "question": {
         "type": "Single best answer",
         "stem": "Under the amended NPS display framework, what must an ordinary PoP platform show after a subscriber chooses a scheme category?",
@@ -2623,7 +2624,7 @@
       "publication_date": "2026-12-01",
       "reporting_period": "Collections for November 2026, released 1 December",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "Gross GST collections for November 2026 rose 27.2 per cent year on year to over 2.16 lakh crore rupees from 1.70 lakh crore in November 2025, according to data released on 1 December. Domestic revenue rose 22.2 per cent to about 1.52 lakh crore rupees and revenue from imports rose 40.7 per cent to 64,697 crore rupees.",
+      "news_context": "Gross GST collections for November 2026 jumped 27.2% YoY to over ₹2.16 lakh crore (from ₹1.70 lakh crore in November 2025), the fastest monthly growth of FY27 so far, with domestic revenue up 22.2% (~₹1.52 lakh crore) and import-linked GST up 40.7% (₹64,697 crore). Because refunds more than doubled to ₹38,865 crore, net GST revenue grew at a slower pace of 16.8% to ~₹1.77 lakh crore.",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about GST collections for November 2026:\n1. Gross collections rose 27.2 per cent to over 2.16 lakh crore rupees, the strongest growth of the financial year so far.\n2. Import-linked collections grew faster than domestic collections, and refunds more than doubled.\n3. Net collections grew faster than gross collections.\nWhich of the statements above are correct?",
@@ -2642,19 +2643,19 @@
       "detailed_explanation": "The refund line is the analytical key. When refunds grow much faster than gross collections, net revenue decelerates even as the headline accelerates. Refunds are largely for exports and for inverted duty structures, so the doubling is consistent with the record export month and with businesses claiming accumulated credit.",
       "static_gk": "GST has four components: central GST, state GST, integrated GST and cess. Integrated GST applies to inter-state supplies and imports.",
       "economic_policy_connection": "Net GST is what the Centre and states actually receive, so it is the number that matters for the fiscal deficit. Reading only the gross figure overstates the revenue position when refunds are rising, which is exactly what happened in November.",
-      "connected_knowledge": "Understand the difference between gross, net and domestic GST, and why a headline growth rate can overstate the revenue available to governments. Understand how festival timing distorts monthly data and why year-on-year comparisons are more.",
+      "connected_knowledge": "Distinguish gross, domestic, and net GST revenue—and recognise why festive calendar shifts make year-on-year comparisons more reliable than month-on-month changes. Pairs with Q5 (UPI festive-base moderation) and Q41 (pre-Budget fiscal consultations).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Gross vs net GST dynamics, refund surges, and fiscal-revenue buoyancy are core public-finance ESI topics."
         },
         "RRB_PO_Mains": {
           "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Monthly GST revenue (>₹2.16 lakh crore) and YoY growth figures are high-frequency Mains GA."
         },
         "Interview": {
           "importance": "Medium",
-          "reason": "A panel may ask how collections can grow 27 per cent when the economy grows 7.9 per cent in real terms."
+          "reason": "A panel may ask why gross GST grew 27.2% while net GST grew 16.8%."
         }
       },
       "merged": false,
@@ -2923,7 +2924,7 @@
       "detailed_explanation": "PMAY-G is the rural housing programme for eligible households. The 50,000 figure is a State-specific additional allocation/announcement. The separate rural-road package covered 491 roads and 2,777 km with a stated cost of ₹4,135 crore and connectivity for 1,016 villages.",
       "static_gk": "PMAY-G was restructured from Indira Awaas Yojana and aims to provide pucca houses with basic amenities to eligible rural households. The programme is implemented by the Ministry of Rural Development with States/UTs.",
       "economic_policy_connection": "Housing and road connectivity can improve health, education, market access and resilience, but outcomes depend on beneficiary selection, construction quality, land status, road maintenance and access to water, sanitation and power.",
-      "connected_knowledge": "",
+      "connected_knowledge": "Pairs with Q41 (SASCI interest-free state capital-investment loans) and Q73 (ADB Karnataka rural-roads loan) across rural housing and connectivity.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
@@ -3105,7 +3106,7 @@
       "news_context": "The Union Cabinet on 9 December 2026 approved three decisions: Sagarmala 2.0 with an outlay of 8,872.85 crore rupees over ten years, the continuation and amalgamation of the north-east central sector schemes as PM-DevINE 2.0 with an initial outlay of 20,000 crore rupees, and the National Policy for Heritage Public-Private Partnerships aiming to mobilise about 10,000 crore rupees of private investment.",
       "question": {
         "type": "Multiple statements",
-        "stem": "Consider the following statements about the Cabinet decisions of 9 December 2026:\n1. Three decisions were approved covering port-led development, north-east schemes and heritage partnerships.\n2. Sagarmala 2.0 has the largest outlay of the three at 8,872.85 crore rupees over ten years.\n3. The heritage policy commits public expenditure of 10,000 crore rupees.\nWhich of the statements above are correct?",
+        "stem": "Consider the following statements about the Cabinet decisions of 9 December 2026:\n1. Three decisions were approved covering port-led development, north-east schemes and heritage partnerships.\n2. PM-DevINE 2.0 carries the largest budgetary outlay of the three at 20,000 crore rupees, while Sagarmala 2.0 has a ten-year outlay of 8,872.85 crore rupees.\n3. The heritage policy commits public expenditure of 10,000 crore rupees.\nWhich of the statements above are correct?",
         "options": {
           "A": "1 and 2 only",
           "B": "2 and 3 only",
@@ -3116,7 +3117,7 @@
       "correct_answer": {
         "option": "A",
         "answer_text": "1 and 2 only",
-        "reason": "Statements 1 and 2 are correct. Statement 3 is wrong: the 10,000 crore rupees in the heritage policy is private investment to be mobilised, not public expenditure."
+        "reason": "Statements 1 and 2 are correct: the 9 December package approved Sagarmala 2.0 (₹8,872.85 crore over 10 years), PM-DevINE 2.0 (₹20,000 crore initial budgetary outlay—the largest of the three), and the National Policy for Heritage PPPs. Statement 3 is wrong: the ₹10,000 crore figure in the heritage policy is target private investment to be mobilised via concessions, not direct public expenditure."
       },
       "detailed_explanation": "The distinction between public outlay and private investment mobilised is the examinable point. Sagarmala 2.0 and PM-DevINE 2.0 are budgetary commitments, while the heritage policy uses concessions to attract private capital with viability gap funding only where required. Comparing the three by headline number without that distinction would misread the fiscal impact.",
       "static_gk": "A concession grants rights for a defined period without transferring ownership. Viability gap funding is a capital subsidy to make a project commercially viable.",
@@ -3125,15 +3126,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Public budgetary outlay vs private PPP capital mobilisation and VGF mechanics are important fiscal/infrastructure ESI."
         },
         "RRB_PO_Mains": {
           "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Sagarmala 2.0 (₹8,872.85 cr), PM-DevINE 2.0 (₹20,000 cr), and Heritage PPP Policy are high-yield Cabinet GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask how a policy that costs little can mobilise 10,000 crore rupees."
+          "reason": "A panel may ask how concession-based heritage PPPs mobilise private capital with limited fiscal burden."
         }
       },
       "merged": false,
@@ -3172,7 +3173,7 @@
       "publication_date": "2026-12-14",
       "reporting_period": "National RAMP Conclave-cum-6th National MSME Council meeting held on 14 December 2026; RAMP launched in June 2022.",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "The Ministry of MSME held the National RAMP Conclave-cum-6th meeting of the National MSME Council in New Delhi on 14 December. RAMP is a World Bank-supported Central Sector Scheme launched in June 2022 to strengthen MSME resilience, competitiveness and sustainability. The ministry reported participation by all 36 States and UTs and more than 400 interventions approved under state/UT Strategic Investment Plans.",
+      "news_context": "The Ministry of MSME held the National RAMP Conclave-cum-6th National MSME Council meeting in New Delhi on 14 December 2026, launching an Online Dispute Resolution (ODR) delayed-payments campaign and an MSME-TEAM e-commerce film. Launched in June 2022 as a World Bank-supported Central Sector Scheme across six pillars—Access to Finance, formalisation, digitalisation & technology, innovation & sustainability, market access, and jobs & skills—RAMP now covers all 36 States/UTs with over 400 approved Strategic Investment Plan interventions.",
       "question": {
         "type": "Single best answer; conceptual and application-oriented",
         "stem": "Which of the following is one of the six pillars of the Raising and Accelerating MSME Performance (RAMP) programme?",
@@ -3191,7 +3192,7 @@
       "detailed_explanation": "The 14 December event combined the sixth meeting of the National MSME Council with a national showcase of state-led interventions under RAMP. The ODR campaign was intended to promote speedy and affordable digital resolution of delayed-payment disputes, while the MSME-TEAM film encouraged e-commerce adoption and market access. These are awareness and programme-coordination steps; they should not be mistaken for a new credit line or automatic grant to every MSME.",
       "static_gk": "RAMP stands for Raising and Accelerating MSME Performance. It is a World Bank-supported Central Sector Scheme implemented by the Ministry of MSME.",
       "economic_policy_connection": "MSMEs are major sources of employment, local manufacturing, services and exports, but often face gaps in formalisation, finance, technology, skills and timely payments. RAMP tries to strengthen the enabling ecosystem rather than only extend one loan product.",
-      "connected_knowledge": "These cover market access, skills and working capital—the main constraints of many smaller firms.",
+      "connected_knowledge": "Connects with Q25 (MSME Priority Sector Lending) and Q46 (PM-SETU ITI skilling), addressing working capital, skills, and market-access bottlenecks for small enterprises.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
@@ -3495,7 +3496,7 @@
       "detailed_explanation": "Asset monetisation seeks to unlock economic value from surplus or under-utilised public assets through suitable leasing, sale or other structures. The 1 December decision approved proposals; it does not prove that the properties had already been transferred or that proceeds had already been realised. The distinction between approval, transaction closure, receipt of proceeds and reinvestment is important.",
       "static_gk": "Asset monetisation differs from privatisation: monetising an asset does not necessarily transfer control of the operating enterprise.",
       "economic_policy_connection": "Efficient use of idle public assets can release capital and reduce holding/maintenance costs. The public-interest test includes transparent valuation, competitive processes, clear title, environmental and urban-planning compliance, and disclosure of the use of proceeds.",
-      "connected_knowledge": "Related December topics: Q55, Q19.",
+      "connected_knowledge": "Pairs with Q41 (Union–State capital financing) and Q48 (National Heritage PPP Policy) on unlocking value from public assets.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
@@ -3542,7 +3543,7 @@
       "detailed_explanation": "The project includes a new Ganga bridge and adds third and fourth railway lines to improve capacity on the corridor. The 2029–30 date is the target completion timeline, not a completed outcome. The release also cites employment and logistics benefits; those should be treated as expected project effects rather than jobs already generated.",
       "static_gk": "Indian Railways is under the Ministry of Railways. A railway bridge over a major river is a strategic infrastructure asset and requires engineering, environmental and land-related clearances.",
       "economic_policy_connection": "Higher rail capacity can lower freight logistics costs, improve coal, food and industrial-goods movement, support regional market integration and reduce road congestion. Project returns depend on traffic demand, timely construction, bridge resilience, safety systems and last-mile connections.",
-      "connected_knowledge": "Related December topics: Q62, Q69, Q54.",
+      "connected_knowledge": "Pairs with Q48 (9 December Cabinet infrastructure package) and Q54 (MTNL asset monetisation) across public-sector infrastructure execution.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
@@ -3589,7 +3590,7 @@
       "publication_date": "2026-12-14",
       "reporting_period": "Annual observance on 14 December; awards organised by Bureau of Energy Efficiency.",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "The National Energy Conservation Awards 2026 were presented on 14 December, National Energy Conservation Day. The Bureau of Energy Efficiency (BEE), under the Ministry of Power, organises the awards.",
+      "news_context": "The National Energy Conservation Awards 2026 were presented on 14 December (National Energy Conservation Day) by the Bureau of Energy Efficiency (BEE) under the Ministry of Power, alongside the National Painting Competition on Energy Conservation to promote efficiency across industries, utilities, and students.",
       "question": {
         "type": "Direct factual / matching concept",
         "stem": "Which organisation is responsible for organising the National Energy Conservation Awards?",
@@ -3608,7 +3609,7 @@
       "detailed_explanation": "The 14 December event links institutional awards with mass awareness on energy efficiency. The student painting competition is a participation indicator; it does not measure actual energy savings. BEE uses standards, labelling, industrial performance and awareness programmes to improve energy efficiency.",
       "static_gk": "Energy intensity is energy consumed per unit of economic output. The Perform, Achieve and Trade (PAT) scheme is a market-based mechanism for improving energy efficiency in designated energy-intensive industries.",
       "economic_policy_connection": "Energy efficiency can reduce household electricity bills, industrial input costs, fuel imports and emissions. Its economic value is often lower-cost than meeting the same demand through new generation capacity, though rebound effects and implementation costs should also be considered.",
-      "connected_knowledge": "Related December topics: Q44, Q62, Q55, Q47.",
+      "connected_knowledge": "Pairs with Q74 (ADB Tripura clean-energy and grid modernisation loan) and Q57 (crude-oil import dependence) across demand- and supply-side energy policy.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
@@ -3659,15 +3660,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "High",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Crude-oil import sensitivity (every $10/bbl ≈ $13–15B annual import bill) is core macroeconomics and BoP ESI."
         },
         "RRB_PO_Mains": {
           "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Brent crude benchmark movements (~$118 to <$90) and India’s >85% import dependence are staple GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask how much a ten dollar fall in crude is worth to India."
+          "reason": "A panel may ask how a $10 drop in crude prices affects inflation, CAD, and fiscal subsidies."
         }
       },
       "merged": false,
@@ -3724,7 +3725,7 @@
       "detailed_explanation": "Conventional seismic monitoring commonly records three translational components—two horizontal and one vertical. Rotational measurements add information about angular motion, which can improve understanding of complex ground behaviour and structural response. The reported earthquakes occurred in Venezuela and Japan; the important news is the measurement capability and research milestone, not a claim that the events occurred in India.",
       "static_gk": "IIT Roorkee is an Institute of National Importance. Seismology studies earthquakes and wave propagation; translational motion records linear movement, while rotational motion records angular movement.",
       "economic_policy_connection": "Better ground-motion measurement can improve seismic hazard analysis and the design of bridges, dams, buildings and other critical infrastructure. This is relevant to financial stability indirectly because disasters create fiscal liabilities, insurance claims and credit risk for households and businesses.",
-      "connected_knowledge": "Related December topics: Q62, Q69, Q55.",
+      "connected_knowledge": "Connects with Q55 (major Ganga rail bridge infrastructure resilience) and Q62 (IIT Kanpur defence technology hub) across IIT-led applied engineering.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Low",
@@ -3863,7 +3864,7 @@
         "reason": "The directions were issued on 12 December but are scheduled to take effect on 1 January 2027; implementation preparation was required by 31 December."
       },
       "detailed_explanation": "The release date and legal commencement date are different. The measure seeks to strengthen the link between an account and its registered SIM, particularly to address misuse of communication applications by accounts operating without the expected SIM association. Existing-user verification and remedial steps are subject to the directions.",
-      "static_gk": "The Department of Telecommunications administers the Indian Telegraph Act and related telecom authorisations and rules. SIM binding is a device/account security control; it is not the same as KYC for a bank account, Aadhaar authentication or an end-to-end encryption requirement.",
+      "static_gk": "The Department of Telecommunications administers the Telecommunications Act, 2023 (which replaced the Indian Telegraph Act, 1885 and Indian Wireless Telegraphy Act, 1933) and related telecom authorisations and rules. SIM binding is a device/account security control distinct from bank KYC, Aadhaar authentication, or encryption mandates.",
       "economic_policy_connection": "The policy may reduce certain account-abuse and impersonation risks, but it can also affect users who change devices, travel, use multiple SIMs or rely on accessibility tools. Clear re-verification processes, privacy protection and grievance channels are essential.",
       "connected_knowledge": "Related December topics: Q43, Q60, Q59.",
       "exam_relevance": {
@@ -3940,7 +3941,7 @@
       "publication_date": "2026-12-07",
       "reporting_period": "Judgment of 7 December 2026 in Barasha Borah Bordoloi v Diganta Borah",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "A bench of Justices B.V. Nagarathna and R. Mahadevan held on 7 December 2026 that public servants can claim protection against criminal prosecution under Section 197 of the Code of Criminal Procedure, 1973 only if the alleged acts bear the requisite nexus with the discharge of official duty.",
+      "news_context": "A Supreme Court bench of Justices B.V. Nagarathna and R. Mahadevan held on 7 December 2026 (Barasha Borah Bordoloi v Diganta Borah) that public servants can claim prosecution-sanction protection under Section 197 CrPC, 1973 only if the alleged act has a direct nexus with official duty—not merely by holding public office—and reaffirmed that the Explanation to Section 197 excludes specified offences (such as offences against women under IPC Sections 354 and 509) from sanction protection.",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about the December 2026 judgment on Section 197:\n1. Protection requires a nexus between the alleged act and the discharge of official duty.\n2. The protection is available automatically to anyone holding public office.\n3. The Explanation to Section 197 excludes certain offences from the protection.\nWhich of the statements above are correct?",
@@ -3957,21 +3958,21 @@
         "reason": "Statements 1 and 3 are correct. Statement 2 is wrong: the Court held the protection is not omnibus and cannot be claimed merely by virtue of official status."
       },
       "detailed_explanation": "The nexus test is the operative principle. Section 197 exists to prevent harassment of public servants for acts done in the course of duty, not to shield them for personal misconduct. The exclusion of offences against women under Sections 354 and 509 reflects a legislative judgment that such conduct cannot be characterised as official duty, which the Court applied.",
-      "static_gk": "Its successor provision is Section 218 of the Bharatiya Nagarik Suraksha Sanhita, 2023. The Supreme Court's earlier judgments established that the act must be so connected with official duty that it can be described as done in the course of it.",
+      "static_gk": "Section 197 of the Code of Criminal Procedure, 1973 has been replaced by Section 218 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), 2023 (in force from 1 July 2024), which also introduces a 120-day statutory deadline after which prosecution sanction is deemed accorded.",
       "economic_policy_connection": "Clear rules on sanction reduce both the harassment of honest officials and the impunity of dishonest ones, which is a governance issue with economic consequences for the willingness of officials to take decisions.",
       "connected_knowledge": "Understand the purpose of sanction provisions in criminal procedure and why they balance protection against accountability.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Low",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Criminal-procedure rulings are peripheral to RBI Grade A unless linked to administrative accountability."
         },
         "RRB_PO_Mains": {
           "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Landmark Supreme Court rulings and CrPC-to-BNSS transitions appear occasionally in polity/GA."
         },
         "Interview": {
           "importance": "Medium",
-          "reason": "A panel may ask why officials need protection from prosecution."
+          "reason": "A panel may ask how prosecution-sanction rules balance protecting honest officers with accountability."
         }
       },
       "merged": false,
@@ -3987,7 +3988,7 @@
       "publication_date": "2026-12-07",
       "reporting_period": "Judgment of 7 December 2026 in Major Singh v Ajmer Singh",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "The Supreme Court held on 7 December 2026 that where a fiduciary relationship exists and one party is in a position to assert undue influence over the other and takes some benefit, the burden of proving the good faith of the transaction lies on the party in a position of active confidence.",
+      "news_context": "In Major Singh v Ajmer Singh (7 December 2026), the Supreme Court held that where a fiduciary relationship exists and the party in active confidence gains an advantage, the burden of proving good faith shifts onto that party; on the facts, the Court held the nephews had discharged that burden, and further reaffirmed that a court decree based on admission recognising a pre-existing family arrangement does not require compulsory registration.",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about the December 2026 judgment on fiduciary relationships:\n1. Where a fiduciary relationship exists, the burden of proving good faith of the transaction shifts to the party in a position of active confidence.\n2. The Court found the nephews had discharged that burden.\n3. The Court held that a family arrangement recognised by a court decree requires registration.\nWhich of the statements above are correct?",
@@ -4004,21 +4005,21 @@
         "reason": "Statements 1 and 2 are correct. Statement 3 is wrong: the Court held that a decree based on an admission recognising a pre-existing family arrangement did not require registration."
       },
       "detailed_explanation": "The burden-shifting rule is the examinable principle. Normally a person alleging fraud must prove it, but where the relationship is one of trust and confidence the law presumes influence and requires the stronger party to show the transaction was fair. It is a doctrine of equity rather than of evidence alone, and it protects the vulnerable party in transactions involving property and family arrangements.",
-      "static_gk": "Section 111 of the Indian Evidence Act, 1872, now Section 109 of the Bharatiya Sakshya Adhiniyam, 2023, deals with proof of good faith in transactions where one party is in a position of active confidence. A family arrangement is an agreement among family members to settle property rights, recognised by courts as binding even without registration where it is pre-existing.",
+      "static_gk": "Section 111 of the Indian Evidence Act, 1872—now replaced by Section 114 of the Bharatiya Sakshya Adhiniyam (BSA), 2023 (effective 1 July 2024)—places the burden of proving good faith on the party in a position of active confidence. A pre-existing family arrangement recognised by a consent/admission decree does not require registration under the Registration Act, 1908.",
       "economic_policy_connection": "The doctrine matters in banking because lenders and advisors are in fiduciary positions, and transactions with customers in positions of trust can be challenged. Compliance systems for mis-selling are built on this principle.",
       "connected_knowledge": "Understand the concept of fiduciary duty and how it appears in banking, insurance distribution and investment advice, which is where mis-selling risk arises.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Low",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Fiduciary good-faith principles matter mainly in legal/mis-selling compliance rather than core macroeconomics."
         },
         "RRB_PO_Mains": {
-          "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "importance": "Low",
+          "reason": "Property and evidence-law rulings are rarely tested directly in RRB PO Mains."
         },
         "Interview": {
           "importance": "Medium",
-          "reason": "A panel may ask how a bank becomes a fiduciary."
+          "reason": "A panel may connect fiduciary duty to bank advisory ethics and prevention of mis-selling."
         }
       },
       "merged": false,
@@ -4057,15 +4058,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Low",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Criminal-evidence judgments have minimal direct relevance to RBI Grade A."
         },
         "RRB_PO_Mains": {
-          "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "importance": "Low",
+          "reason": "Specialist criminal-procedure rulings are uncommon in banking Mains GA."
         },
         "Interview": {
-          "importance": "Medium",
-          "reason": "A panel is unlikely to probe this, but if the conversation turns to forensic capacity, the point is that evidence is only as good as the system that collects and preserves it."
+          "importance": "Low",
+          "reason": "Relevant only if discussion turns to forensic standards and evidentiary chain of custody."
         }
       },
       "merged": false,
@@ -4081,7 +4082,7 @@
       "publication_date": "2026-12-09",
       "reporting_period": "Judgment of 9 December 2026 in Mukesh Malhotra v Ramniwas Rawat",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "A bench of Justices J.B. Pardiwala and K.V. Chandran held on 9 December 2026 that election candidates must disclose every conviction in Form 26 irrespective of the sentence imposed and must specify whether charges have been framed in each pending case. Concealing a conviction or falsely denying that charges have been framed amounts to undue influence, a corrupt practice under Section 123(2) of the Representation of the People Act, 1951.",
+      "news_context": "On 9 December 2026 (Mukesh Malhotra v Ramniwas Rawat), a Supreme Court bench of Justices J.B. Pardiwala and K.V. Chandran held that election candidates must disclose every conviction in Form 26 regardless of sentence length and state whether charges have been framed in pending cases, failing which non-disclosure constitutes undue influence (a corrupt practice under Section 123(2) of the Representation of the People Act, 1951). Rather than ordering a fresh poll, the Court invoked Section 101(b) to declare the runner-up elected once tainted votes were excluded.",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about the December 2026 judgment on election disclosures:\n1. Candidates must disclose every conviction irrespective of the sentence imposed.\n2. Concealment of a conviction amounts to a corrupt practice under Section 123(2) of the Representation of the People Act, 1951.\n3. The Court ordered a fresh election.\nWhich of the statements above are correct?",
@@ -4104,15 +4105,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Electoral governance and institutional integrity appear occasionally in general awareness."
         },
         "RRB_PO_Mains": {
           "importance": "High",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Form 26, RPA 1951 Section 123(2), and landmark Supreme Court election rulings are high-value polity GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask why disclosure matters."
+          "reason": "A panel may ask how mandatory candidate disclosures strengthen electoral accountability."
         }
       },
       "merged": false,
@@ -4128,7 +4129,7 @@
       "publication_date": "2026-12-10",
       "reporting_period": "Judgment of 10 December 2026 in Popatbhai Kanabhai Makwana v State of Gujarat",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "A bench of Justices P.K. Mishra and Shree Chandrashekhar held on 10 December 2026 that the temporary nature of employment cannot by itself justify denial of regularisation, and that the mandate of fair entry into public employment cannot justify indefinite exploitation under the label of temporary or daily-wage employment.",
+      "news_context": "In Popatbhai Kanabhai Makwana v State of Gujarat (10 December 2026), a Supreme Court bench of Justices P.K. Mishra and Shree Chandrashekhar held that temporary or daily-wage labels cannot alone defeat regularisation where workers were selected through a fair process and performed perennial duties for decades, granting regularisation from completion of ten years of qualifying service without creating an automatic blanket right for all irregular appointments.",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about the December 2026 judgment on regularisation:\n1. The Court held that temporary status alone cannot justify denial of regularisation where the work is perennial and long-serving.\n2. The Court granted regularisation from the date of completion of ten years of qualifying service.\n3. The Court held that all irregular appointments must be regularised automatically.\nWhich of the statements above are correct?",
@@ -4151,15 +4152,15 @@
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Low",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Public-employment litigation is secondary unless linked to state-government contingent wage liabilities."
         },
         "RRB_PO_Mains": {
           "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "reason": "Constitutional provisions (Articles 14, 16) and landmark Umadevi exceptions appear occasionally in polity GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask whether courts should create fiscal liabilities through regularisation orders."
+          "reason": "A panel may ask how governments balance fair contractual staffing with fiscal liabilities."
         }
       },
       "merged": false,
@@ -4175,7 +4176,7 @@
       "publication_date": "2026-12-11",
       "reporting_period": "Judgment of 11 December 2026 in M.C. Singla v Union of India",
       "development_status": "Moderate & Below — Audited Dec 2026 Bank",
-      "news_context": "A bench of Justices Vikram Nath and Sandeep Mehta held on 11 December 2026 that a bipartite settlement to update pension on the lines of the Reserve Bank of India pension scheme cannot be unilaterally defeated by subsequent pension regulations or unamended schedules.",
+      "news_context": "In M.C. Singla v Union of India (11 December 2026), a Supreme Court bench of Justices Vikram Nath and Sandeep Mehta held that the 29 October 1993 bipartite pension settlement (Clause 12, read with amended Regulation 35(1)) is binding on the Indian Banks’ Association (IBA) and all participating member banks and cannot be unilaterally defeated by subsequent regulations. The Court directed banks to update pensions on RBI lines—extending relief to eligible retirees of all covered IBA member banks—with revised pensions and arrears payable from 1 March 2019 within three months.",
       "question": {
         "type": "Multiple statements",
         "stem": "Consider the following statements about the December 2026 judgment on bank pensions:\n1. The Court held that the 1993 bipartite settlement on pension updation is binding on the Indian Banks' Association and member banks.\n2. The benefit extends to eligible retirees of all member banks covered by the settlement, not only the appellants' bank.\n3. The Court held that pension regulations framed later automatically override a bipartite settlement.\nWhich of the statements above are correct?",
@@ -4192,21 +4193,21 @@
         "reason": "Statements 1 and 2 are correct. Statement 3 is wrong: the Court held that later regulations cannot unilaterally defeat the settlement."
       },
       "detailed_explanation": "The financial significance is substantial: pension updation for retirees of all member banks would increase pension liabilities across public sector banks, which are already absorbing higher wage costs after the recent bipartite settlement. The legal principle is that a settlement between employers and unions creates enforceable obligations that cannot be extinguished by unilateral rule-making, which is a basic labour law principle applied to the banking sector.",
-      "static_gk": "Bipartite settlements are agreements between the Indian Banks' Association and bank employee unions, usually covering wages and service conditions for a defined period. The 1993 settlement is the eleventh in the series.",
+      "static_gk": "Bipartite settlements are negotiated agreements under the Industrial Disputes Act, 1947 between the Indian Banks’ Association (IBA) and bank employee unions covering wages and service conditions. The 29 October 1993 Memorandum of Settlement introduced the bank pension scheme broadly on RBI/Central Government lines (distinct from the later 11th Bipartite Settlement of 2020 and 12th Bipartite Settlement of March 2024).",
       "economic_policy_connection": "Higher pension liabilities affect bank profitability and capital, which matters for the credit growth documented through the year. For the RBI as regulator, a sector-wide increase in pension obligations is a supervisory concern because it reduces the capital available to absorb credit losses.",
       "connected_knowledge": "Understand how a bilateral settlement becomes enforceable and why later delegated legislation cannot override it, which is a principle that recurs in labour and pension law.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
-          "reason": "Core monetary policy and macroeconomic content tested directly."
+          "reason": "Sector-wide PSB pension liabilities affect bank profitability, provisioning, and capital adequacy."
         },
         "RRB_PO_Mains": {
-          "importance": "Medium",
-          "reason": "Policy rates and figures are standard general awareness questions."
+          "importance": "High",
+          "reason": "Landmark Supreme Court banking-sector ruling (M.C. Singla, 1993 IBA pension settlement) is direct banking GA."
         },
         "Interview": {
           "importance": "High",
-          "reason": "A panel may ask who pays for a court-ordered pension increase."
+          "reason": "A panel may ask how higher bank retiree pension liabilities impact public-sector bank balance sheets."
         }
       },
       "merged": false,
@@ -4241,7 +4242,7 @@
       "detailed_explanation": "The three Bills were introduced on 30 November, the Lok Sabha passed them on 1 December, the Rajya Sabha on 3 December, and 14 States completed ratification on 10 December. The legislative process was completed, but the Acts require commencement notifications in the Official Gazette. After commencement of the Delimitation Act, the Centre is to constitute a Delimitation Commission.",
       "static_gk": "Article 368 governs constitutional amendment. Certain amendments affecting federal provisions require ratification by at least half of State Legislatures.",
       "economic_policy_connection": "The package has implications for representation, parliamentary capacity, federal balance, constituency size and electoral administration. A 50% increase in seats is a structural legislative change, but the actual seat map and reservation rotation require the notified delimitation process.",
-      "connected_knowledge": "Related December topics: Q62, Q55, Q47.",
+      "connected_knowledge": "Pairs with Q66 (Supreme Court Form 26 electoral-disclosure ruling) across constitutional and parliamentary governance.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
@@ -4381,7 +4382,7 @@
         "answer_text": "6.9%",
         "reason": "OECD projected India’s real GDP growth at 6.9% in FY2027–28, after 7.5% in FY2026–27."
       },
-      "detailed_explanation": "It identifies elevated food and energy prices as a drag on household purchasing power and business investment. These are projections published on 4 December, not final realised data. Compare with the ADB December outlook (7.1% FY2026–27 and 7.1% FY2027–28) and RBI MPC forecast (7.5% FY2026–27) while respecting each institution’s assumptions and forecast horizon.",
+      "detailed_explanation": "The OECD Economic Outlook (4 December 2026) identifies elevated food and energy prices as a drag on household purchasing power and business investment. These projections—7.5% for FY27, moderating to 6.9% in FY28 and 7.0% in FY29—can be compared with ADB’s December outlook (7.1% for both FY27 and FY28, Q72) and RBI’s 103rd SPF median (7.3% for FY27, Q9) while noting each institution’s underlying assumptions.",
       "static_gk": "OECD is an intergovernmental organisation headquartered in Paris, founded in 1961. Its Economic Outlook reviews macroeconomic developments and provides projections for member and selected non-member economies.",
       "economic_policy_connection": "The OECD view points to a moderation after strong growth, with inflation, energy costs, monetary conditions and withdrawal of temporary fiscal support shaping the outlook.",
       "connected_knowledge": "Related December topics: Q9, Q11, Q72.",
@@ -4641,7 +4642,7 @@
       "detailed_explanation": "The award count is distinct from the number of States/UTs represented. Handicrafts are often produced by micro-enterprises, household units, artisan clusters and cooperatives; they require market access, design development, finance, quality assurance and protection against imitation.",
       "static_gk": "The Development Commissioner (Handicrafts) functions under the Ministry of Textiles and supports artisan development through training, design, marketing and cluster initiatives. A Geographical Indication (GI) identifies goods as originating in a territory where a quality, reputation or characteristic is attributable to that origin; it can be relevant to traditional crafts.",
       "economic_policy_connection": "Artisan enterprises contribute to non-farm rural employment, women’s livelihoods, cultural tourism and exports. Recognition alone cannot secure sustainable income; artisans also need working capital, e-commerce access, branding, fair value-chain margins and intellectual-property protection.",
-      "connected_knowledge": "Related December topics: Q56, Q47.",
+      "connected_knowledge": "Pairs with Q49 (RAMP MSME e-commerce and market-access support) and Q53 (branding and export readiness for rural producer enterprises).",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Low",

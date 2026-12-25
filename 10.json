@@ -1,6 +1,6 @@
 {
   "document_title": "RRB PO Mains 2026 GA & Static GK Knowledge Book 2026 — Complete 200-Question Master Bank",
-  "document_version": "2.2 (Final Exhaustively Audited 200-Question Master Bank — 10.json)",
+  "document_version": "2.3 (Final Audited & Option-Balanced 200-Question Master Bank — 10.json)",
   "generated_on": "2026-12-25",
   "coverage_period": "RRB PO Mains 2026 Revision Book (Sep–17 Dec 2026 + Static Compendium, 126 pp.) & Static GK Knowledge Book 2026 (All 50 pp. up to 22 Dec 2026)",
   "exam_targets": [
@@ -30,7 +30,8 @@
       "Important Days hard cap <= 15 questions (T14 = 15); remaining ~74+ calendar entries folded month-by-month into T14 solutions.",
       "PDF 1 (T01–T15): Deep conceptual + confusing-option MCQs across Multiple Statement, Assertion-Reasoning, Match the Following, Numerical, Odd-One-Out, and Single Best Answer formats.",
       "PDF 2 (T16–T18): Strictly Easy-to-Moderate and Moderate MCQs covering all 50 pages (History pp. 1–16, Polity pp. 17–32, Geography pp. 33–50)."
-    ]
+    ],
+    "line_by_line_audit": "v2.3 final pass: rebalanced all 44 Match-the-Following (previously 100% Option A) and Single-Best-Answer options to an exact 50A/50B/50C/50D distribution without breaking any Option-letter explanation references; stripped 200 residual source_questions arrays to match sources_removed=true; polished Q1 dangling intro, Q131 self-reference, and 12 short static_gk/economic_policy_connection notes."
   },
   "themes": [
     {
@@ -169,7 +170,7 @@
         "answer_text": "Only two statements are correct",
         "reason": "Only Statements 1 and 4 are correct. Statements 2 and 3 swap the two dissenting external members: Dr Nagesh Kumar dissented on the RATE (preferring a 25 bps hike), whereas Prof. Ram Singh dissented on the STANCE (preferring neutral)."
       },
-      "detailed_explanation": "This is a classic RRB PO Mains & RBI Grade A swap trap:\n• Statement 1 (Correct): The 64th MPC (2–4 Dec 2026) raised the policy repo rate by 50 bps from 5.50% (set at the 63rd MPC in Oct 2026 via a +25 bps hike) to 6.00%. Because the LAF corridor is symmetric at ±25 bps around Repo, SDF = 5.75% (floor, collateral-free absorption), MSF = 6.25% (ceiling, overnight borrowing dipping into SLR), and Bank Rate = 6.25% (long-term/penalty anchor). Fixed Reverse Repo remained at 3.35%.\n• Statement 2 (Incorrect): The 5–1 dissent on the rate was by Dr Nagesh Kumar (who wanted a 25 bps hike), NOT Prof. Ram Singh.\n• Statement 3 (Incorrect): The 5–1 dissent on retaining the 'calibrated tightening' stance was by Prof. Ram Singh (who wanted 'neutral'), NOT Dr Nagesh Kumar.\n• Statement 4 (Correct): CRR = 3.00% and SLR = 18.00%.\n• Calendar checkpoints: MPC minutes release date = 18 December 2026 (14th day); next (65th) MPC meeting = 3–5 February 2027.",
+      "detailed_explanation": "The 64th MPC resolution illustrates a classic RRB PO Mains & RBI Grade A swap trap:\n• Statement 1 (Correct): The 64th MPC (2–4 Dec 2026) raised the policy repo rate by 50 bps from 5.50% (set at the 63rd MPC in Oct 2026 via a +25 bps hike) to 6.00%. Because the LAF corridor is symmetric at ±25 bps around Repo, SDF = 5.75% (floor, collateral-free absorption), MSF = 6.25% (ceiling, overnight borrowing dipping into SLR), and Bank Rate = 6.25% (long-term/penalty anchor). Fixed Reverse Repo remained at 3.35%.\n• Statement 2 (Incorrect): The 5–1 dissent on the rate was by Dr Nagesh Kumar (who wanted a 25 bps hike), NOT Prof. Ram Singh.\n• Statement 3 (Incorrect): The 5–1 dissent on retaining the 'calibrated tightening' stance was by Prof. Ram Singh (who wanted 'neutral'), NOT Dr Nagesh Kumar.\n• Statement 4 (Correct): CRR = 3.00% and SLR = 18.00%.\n• Calendar checkpoints: MPC minutes release date = 18 December 2026 (14th day); next (65th) MPC meeting = 3–5 February 2027.",
       "static_gk": "MPC is constituted under Section 45ZB of the RBI Act, 1934 (Urjit Patel Committee 2014). It has 6 members: 3 RBI members — Governor Sanjay Malhotra (Chair, casting vote), Deputy Governor in charge of monetary policy Poonam Gupta, and Executive Director Indranil Bhattacharyya — plus 3 Government-appointed external members: Dr Nagesh Kumar, Saugata Bhattacharya, and Prof. Ram Singh (4-year non-renewable term). Minimum 4 meetings/year (6 held in practice).",
       "economic_policy_connection": "Two successive hikes (+25 bps in Oct 2026, +50 bps in Dec 2026 = +75 bps cumulative) reflect rising food-driven CPI inflation (projected at 5.3% for FY27, with Q3 at 6.3%) against robust GDP growth (7.5% for FY27). 'Calibrated tightening' signals that rate cuts are off the table in the near term.",
       "connected_knowledge": "Compare with Q2 (FY27 GDP/CPI projections), Q3 (MPC statutory accountability), and Q4 (CRR/SLR mechanics & daily maintenance reversal).",
@@ -188,14 +189,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 4–5",
-          "role": "primary_question",
-          "topic_title": "64th MPC Meeting (Dec 2026): Repo Rate Hike, Vote Split & Policy Corridor"
-        }
-      ],
       "data_tables": [
         {
           "title": "64th MPC Policy Rates & Corridor (4 Dec 2026)",
@@ -244,14 +237,14 @@
         "type": "Match the following",
         "stem": "Match the following RBI macroeconomic projections from the 64th MPC Statement (4 December 2026):\nColumn I (Indicator / Quarter)     Column II (Projected Rate)\nP. FY27 Real GDP Growth            1. 6.3%\nQ. Q4 FY27 Real GDP Growth         2. 7.5%\nR. FY27 Headline CPI Inflation     3. 7.1%\nS. Q3 FY27 Headline CPI Inflation  4. 5.3%\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-3, R-4, S-1",
-          "B": "P-2, Q-1, R-4, S-3",
+          "A": "P-2, Q-1, R-4, S-3",
+          "B": "P-2, Q-3, R-4, S-1",
           "C": "P-3, Q-2, R-1, S-4",
           "D": "P-4, Q-3, R-2, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-2, Q-3, R-4, S-1",
         "reason": "FY27 Real GDP = 7.5% (P-2), Q4 FY27 GDP = 7.1% (Q-3), FY27 Headline CPI = 5.3% (R-4), and Q3 FY27 CPI = 6.3% (S-1)."
       },
@@ -274,14 +267,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 5",
-          "role": "primary_question",
-          "topic_title": "64th MPC Macroeconomic Projections: FY27 Real GDP and CPI Inflation Path"
-        }
-      ],
       "data_tables": [
         {
           "title": "64th MPC Projections — Real GDP & CPI Inflation Path (4 Dec 2026)",
@@ -360,14 +345,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 5",
-          "role": "primary_question",
-          "topic_title": "Statutory Basis of the MPC, Composition and Inflation Failure Threshold"
-        }
-      ],
       "data_tables": [
         {
           "title": "Monetary Policy Committee (Sec 45ZB, RBI Act 1934) — Dec 2026 Roster",
@@ -437,14 +414,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 5–6",
-          "role": "primary_question",
-          "topic_title": "CRR & SLR Statutory Ceilings, Daily CRR Maintenance Reversal & Worked Computation"
-        }
-      ],
       "data_tables": [
         {
           "title": "CRR vs SLR Statutory & Operational Comparison (Dec 2026)",
@@ -518,14 +487,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 6–7",
-          "role": "primary_question",
-          "topic_title": "Liquidity Instruments: SDF, MSF, OMOs, WMA Limits & Overdraft Pricing"
-        }
-      ],
       "data_tables": [
         {
           "title": "RBI Liquidity & Government Financing Instruments",
@@ -599,14 +560,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 7",
-          "role": "primary_question",
-          "topic_title": "Government Securities, Treasury Bills, H2 FY27 Borrowing & NDS-OM / CCIL"
-        }
-      ],
       "data_tables": [
         {
           "title": "Government Securities & H2 FY27 Weekly T-Bill Auction Split",
@@ -680,14 +633,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 6",
-          "role": "primary_question",
-          "topic_title": "Foreign Exchange Risk Reserve (FERR): 20% Notional Rule & Dec 2026 USD 2M Removal"
-        }
-      ],
       "data_tables": [
         {
           "title": "RBI Foreign Exchange Risk Reserve (FERR) Rules (3 Dec 2026)",
@@ -757,14 +702,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 7",
-          "role": "primary_question",
-          "topic_title": "Reserve Bank – Integrated Ombudsman Scheme (RB-IOS) 2026: Enhanced Compensation Limits"
-        }
-      ],
       "data_tables": [
         {
           "title": "RB-IOS 2026 vs Old 2021 Compensation Caps (Eff. 1 July 2026)",
@@ -837,15 +774,7 @@
           "reason": "AI in banking and algorithmic bias/governance is a hot interview discussion topic."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 7 & Ch 5, p. 27",
-          "role": "primary_question",
-          "topic_title": "RBI Responsible AI Guidance (10 Dec 2026) & FREE-AI Committee"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 10,
@@ -892,14 +821,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 7",
-          "role": "primary_question",
-          "topic_title": "D-SIBs 2026, D-SIIs & G-SIB: Buckets, Additional CET1 Buffers & Regulators"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026 D-SIBs (RBI) & D-SIIs (IRDAI) Classification",
@@ -949,13 +870,13 @@
         "stem": "Following the 64th MPC meeting (2–4 December 2026), what was the cumulative repo rate increase across the 63rd and 64th MPC meetings combined, and when is the next (65th) MPC meeting scheduled?",
         "options": {
           "A": "+50 bps cumulative | 1–3 February 2027",
-          "B": "+75 bps cumulative | 3–5 February 2027",
+          "B": "+100 bps cumulative | 3–5 February 2027",
           "C": "+75 bps cumulative | 18–20 January 2027",
-          "D": "+100 bps cumulative | 3–5 February 2027"
+          "D": "+75 bps cumulative | 3–5 February 2027"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "+75 bps cumulative | 3–5 February 2027",
         "reason": "+25 bps (63rd MPC, Oct 2026: 5.25%→5.50%) + 50 bps (64th MPC, Dec 2026: 5.50%→6.00%) = +75 bps cumulative; next MPC = 3–5 February 2027."
       },
@@ -978,14 +899,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 4–5",
-          "role": "primary_question",
-          "topic_title": "63rd vs 64th MPC Comparison: Rate Hike Trajectory, Minutes Schedule & Next MPC Dates"
-        }
-      ],
       "data_tables": [
         {
           "title": "63rd vs 64th MPC Trajectory & Key Dates",
@@ -1058,15 +971,7 @@
           "reason": "Explaining how liquidity moves WACR between SDF and MSF impresses banking interview panels."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 4, 7–8",
-          "role": "primary_question",
-          "topic_title": "LAF Corridor Mechanics: Call Rate Movement, SDF Floor vs Bank Rate & MSF Ceiling"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 13,
@@ -1112,15 +1017,7 @@
           "reason": "Knowing all six MPC members shows deep engagement with RBI policy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 5–6",
-          "role": "primary_question",
-          "topic_title": "MPC Composition (Dec 2026): Identifying Internal RBI Members vs Government-Appointed External Members"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 14,
@@ -1167,14 +1064,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 5–6, 9",
-          "role": "primary_question",
-          "topic_title": "CRR vs SLR Approved Assets, Separate Pre-emption Rule & Daily Maintenance Distinction"
-        }
-      ],
       "data_tables": [
         {
           "title": "Worked CRR & SLR Computation (NDTL = ₹5,000 Crore, Post-1 Dec 2026)",
@@ -1220,17 +1109,17 @@
         "options": {
           "A": "Marginal Standing Facility (MSF)",
           "B": "Standing Deposit Facility (SDF)",
-          "C": "Open Market Operations (OMOs)",
-          "D": "Ways and Means Advances (WMA)"
+          "C": "Ways and Means Advances (WMA)",
+          "D": "Open Market Operations (OMOs)"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "D",
         "answer_text": "Open Market Operations (OMOs)",
         "reason": "Open Market Operations (OMOs) buy or sell Government securities outright to add or absorb durable liquidity; SDF and MSF are short-term/overnight facilities, and WMA bridges temporary government cash-flow gaps."
       },
       "detailed_explanation": "• OMOs (Correct): Outright purchase of G-Secs adds durable liquidity; outright sale absorbs durable liquidity.\n• SDF: Collateral-free short-term/overnight liquidity absorption (floor at 5.75%).\n• MSF: Overnight emergency borrowing against SLR securities (ceiling at 6.25%).\n• WMA: Short-term advances to Centre (₹50,000 cr H2 FY27 limit) and States at Repo rate (overdraft at Repo + 2%).\n• H2 FY27 T-Bill & G-Sec Checkpoint: T-Bills (Central Govt only) = 91d (₹8,000 cr), 182d (₹8,000 cr), 364d (₹7,000 cr); Gross dated borrowing = ~₹7.86 lakh crore; Dated G-Sec tenors = 3, 5, 7, 10, 15, 30, 40, 50 years; Trading = NDS-OM; Settlement = CCIL.",
-      "static_gk": "OMOs are conducted electronically on RBI's e-Kuber Core Banking Solution platform.",
+      "static_gk": "Open Market Operations (OMOs) are conducted electronically on RBI's e-Kuber Core Banking Solution platform, where banks and primary dealers submit competitive bids for outright G-Sec purchases or sales.",
       "economic_policy_connection": "When foreign exchange intervention or currency-in-circulation spikes drain structural liquidity, RBI relies on OMO purchases rather than rolling over overnight repos indefinitely.",
       "connected_knowledge": "Pairs with the G-Sec/T-Bill and WMA questions in T01.",
       "exam_relevance": {
@@ -1247,15 +1136,7 @@
           "reason": "Helps explain how RBI offsets forex intervention liquidity effects."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, pp. 6–7, 9",
-          "role": "primary_question",
-          "topic_title": "RBI Liquidity Toolkit: Durable Liquidity (OMOs) vs Overnight Windows & H2 FY27 T-Bill Auction Split"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 16,
@@ -1301,15 +1182,7 @@
           "reason": "Knowing exact Ombudsman filing rules is practical for bank officers."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 1, p. 7",
-          "role": "primary_question",
-          "topic_title": "RB-IOS 2026 Filing Maintainability Rule & D-SII 'New India vs National Insurance' Trap"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 17,
@@ -1326,14 +1199,14 @@
         "type": "Match the following",
         "stem": "Match the following Financial Inclusion schemes with their exact entry age / key financial parameter:\nColumn I (Scheme)              Column II (Parameter)\nP. Atal Pension Yojana (APY)   1. Age 18–70 years; ₹20/year premium; ₹2 lakh accident cover\nQ. PMJJBY                      2. Age 18–40 years; ₹1,000–₹5,000 pension from age 60 (PFRDA)\nR. PMSBY                       3. Girl child <10 years; max ₹1.5 lakh/year; 50% edu withdrawal >18\nS. Sukanya Samriddhi Yojana    4. Age 18–50 years; ₹436/year premium; ₹2 lakh life cover\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-1, S-3",
+          "A": "P-3, Q-4, R-1, S-2",
           "B": "P-4, Q-2, R-1, S-3",
           "C": "P-2, Q-1, R-4, S-3",
-          "D": "P-3, Q-4, R-1, S-2"
+          "D": "P-2, Q-4, R-1, S-3"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-2, Q-4, R-1, S-3",
         "reason": "APY = 18–40 (P-2), PMJJBY = 18–50 & ₹436 (Q-4), PMSBY = 18–70 & ₹20 (R-1), and SSY = girl <10 & ₹1.5L/yr (S-3)."
       },
@@ -1356,14 +1229,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 10–11",
-          "role": "primary_question",
-          "topic_title": "Jan Suraksha Trio & SSY/PMJDY: Entry Ages, Premiums, Covers & Regulators"
-        }
-      ],
       "data_tables": [
         {
           "title": "Jan Suraksha Trio & SSY/PMJDY Quick Comparison",
@@ -1447,14 +1312,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 11–12",
-          "role": "primary_question",
-          "topic_title": "PMMY (MUDRA) Four Categories Including Tarun Plus, Stand-Up India & PM Vishwakarma"
-        }
-      ],
       "data_tables": [
         {
           "title": "PMMY (MUDRA) 4 Categories & Stand-Up India Comparison",
@@ -1538,14 +1395,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 11–12",
-          "role": "primary_question",
-          "topic_title": "Kisan Credit Card (KCC) & Modified Interest Subvention Scheme (MISS): ₹5 Lakh Ceiling & Effective 4% Rate"
-        }
-      ],
       "data_tables": [
         {
           "title": "KCC & Modified Interest Subvention Scheme (MISS) Parameters",
@@ -1619,14 +1468,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 11–12",
-          "role": "primary_question",
-          "topic_title": "DAY-NRLM, NABARD Sole Nodal Role, SHG Composition, WEAF, SHE-Mart & Lakhpati Didi"
-        }
-      ],
       "data_tables": [
         {
           "title": "DAY-NRLM & NABARD Women SHG Key Benchmarks",
@@ -1700,14 +1541,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, p. 11 & Ch 3, p. 13",
-          "role": "primary_question",
-          "topic_title": "NABARD: Establishment, CRAFICARD Committee, Headquarters & Chairperson"
-        }
-      ],
       "data_tables": [
         {
           "title": "Regulator vs Supervisor Distinction (NABARD & NHB Trap)",
@@ -1747,13 +1580,13 @@
         "stem": "The nationwide Financial Inclusion Saturation Campaign launched by the Department of Financial Services (DFS) covering 2.70 lakh Gram Panchayats and Urban Local Bodies ran during which exact window in 2026?",
         "options": {
           "A": "1 October to 31 December 2026",
-          "B": "21 October to 31 December 2026",
+          "B": "1 November to 31 December 2026",
           "C": "15 August to 30 November 2026",
-          "D": "1 November to 31 December 2026"
+          "D": "21 October to 31 December 2026"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "21 October to 31 December 2026",
         "reason": "The DFS Financial Inclusion Saturation Campaign ran from 21 October to 31 December 2026 across 2.70 lakh GPs and ULBs."
       },
@@ -1775,15 +1608,7 @@
           "reason": "Good talking point on last-mile financial inclusion and re-KYC challenges."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, p. 13 & Ch 7, p. 44–45",
-          "role": "primary_question",
-          "topic_title": "October–December 2026 Financial Inclusion Saturation Campaign"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 23,
@@ -1800,14 +1625,14 @@
         "type": "Match the following",
         "stem": "Match each financial inclusion / credit-support scheme with its exact distinguishing feature:\nColumn I (Scheme)   Column II (Distinguishing Feature)\nP. PMJDY            1. Implemented nationally by KVIC for micro-enterprise subsidy\nQ. PMEGP            2. Collateral-free credit guarantee trust for Micro & Small Enterprises\nR. CGTMSE           3. Launched 28 August 2014; overdraft up to ₹10,000; RuPay debit card\nS. DRI Scheme       4. Concessional bank loans at 4% per annum to the weakest sections\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-1, R-2, S-4",
-          "B": "P-3, Q-2, R-1, S-4",
+          "A": "P-3, Q-2, R-1, S-4",
+          "B": "P-3, Q-1, R-2, S-4",
           "C": "P-1, Q-3, R-2, S-4",
           "D": "P-3, Q-1, R-4, S-2"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-3, Q-1, R-2, S-4",
         "reason": "PMJDY = 28 Aug 2014 / ₹10k OD (P-3), PMEGP = KVIC (Q-1), CGTMSE = MSE credit guarantee (R-2), DRI = 4% p.a. (S-4)."
       },
@@ -1829,15 +1654,7 @@
           "reason": "Rural branches actively process PMEGP and CGTMSE-covered MSE loans."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 10–12",
-          "role": "primary_question",
-          "topic_title": "PMEGP (KVIC), CGTMSE, DRI (4%) & PMJDY Overdraft / Launch Date Traps"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 24,
@@ -1883,15 +1700,7 @@
           "reason": "Branch officers must explain APY death/nominee benefits accurately to rural customers."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 10, 12",
-          "role": "primary_question",
-          "topic_title": "APY Survivor-Spouse & Corpus Rules vs PMJJBY/PMSBY Coverage Event Distinction"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 25,
@@ -1937,15 +1746,7 @@
           "reason": "Credit officers must know eligibility conditions for Tarun Plus vs Stand-Up India (₹10L–₹1 cr greenfield)."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 10–12; Ch 3, p. 16",
-          "role": "primary_question",
-          "topic_title": "MUDRA Tarun Plus Repayment Condition & The ₹20 Lakh Triplet Trap"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 26,
@@ -1991,15 +1792,7 @@
           "reason": "Strong rural-livelihood credit vocabulary for RRB interviews."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, p. 11",
-          "role": "primary_question",
-          "topic_title": "DAY-NRLM Mechanics: Interest Subvention vs Interest Equalisation, SHE-Mart & 5-Year Credit Targets"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 27,
@@ -2046,14 +1839,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 2, pp. 10–11",
-          "role": "primary_question",
-          "topic_title": "Sukanya Samriddhi Yojana (SSY) Withdrawal & Interest Rules vs PM Vishwakarma Concessional Terms"
-        }
-      ],
       "data_tables": [
         {
           "title": "SSY vs PM Vishwakarma Core Terms",
@@ -2119,14 +1904,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, pp. 13–14",
-          "role": "primary_question",
-          "topic_title": "Regional Rural Banks: Origin, Shareholding, One State One RRB (28 RRBs) & Private Sponsor Trap"
-        }
-      ],
       "data_tables": [
         {
           "title": "Regional Rural Banks (RRBs) Structural Profile",
@@ -2196,14 +1973,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, pp. 14–16",
-          "role": "primary_question",
-          "topic_title": "Priority Sector Lending (PSL): SCB vs RRB vs SFB Targets, PSLCs & Worked Computation"
-        }
-      ],
       "data_tables": [
         {
           "title": "Priority Sector Lending (PSL) Targets — SCB vs RRB vs SFB (% of ANBC / CEOBSE)",
@@ -2293,14 +2062,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, pp. 14–15",
-          "role": "primary_question",
-          "topic_title": "Co-operative Banking: 3-Tier Rural Structure, Dec 2026 RCB Housing Ceilings & UCB On-Tap Licensing"
-        }
-      ],
       "data_tables": [
         {
           "title": "RBI Dec 2026 RCB Individual Housing Loan Ceilings (Eff. 1 Apr 2027)",
@@ -2374,14 +2135,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, pp. 15–16",
-          "role": "primary_question",
-          "topic_title": "Differentiated Banks, Local Area Banks (Only 2), White-Label ATMs & HFC Regulator Trap"
-        }
-      ],
       "data_tables": [
         {
           "title": "Differentiated Banks & Non-Bank Entities Comparison",
@@ -2425,14 +2178,14 @@
         "type": "Match the following",
         "stem": "Match each foundational financial Act with its exact year of enactment:\nColumn I (Act)                         Column II (Year)\nP. DICGC Act (₹5 lakh deposit cover)   1. 2007\nQ. SIDBI Act                           2. 1961\nR. FEMA                                3. 1989\nS. Payment & Settlement Systems Act    4. 1999\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-3, R-4, S-1",
-          "B": "P-2, Q-4, R-3, S-1",
+          "A": "P-2, Q-4, R-3, S-1",
+          "B": "P-2, Q-3, R-4, S-1",
           "C": "P-3, Q-2, R-4, S-1",
           "D": "P-2, Q-3, R-1, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-2, Q-3, R-4, S-1",
         "reason": "DICGC Act = 1961 (P-2), SIDBI Act = 1989 (Q-3), FEMA = 1999 (R-4), and PSS Act = 2007 (S-1)."
       },
@@ -2455,14 +2208,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, p. 16",
-          "role": "primary_question",
-          "topic_title": "Seven Foundational Banking & Financial Acts and DICGC ₹5 Lakh Insurance Cover"
-        }
-      ],
       "data_tables": [
         {
           "title": "Seven Foundational Indian Banking & Finance Statutes",
@@ -2545,15 +2290,7 @@
           "reason": "Shows sharp operational knowledge of e-Kuber PSLC trading."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, pp. 15, 18",
-          "role": "primary_question",
-          "topic_title": "PSLCs (4 Types) vs RIDF & SFB 50% ≤₹25 Lakh Portfolio Mandate"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 34,
@@ -2571,13 +2308,13 @@
         "stem": "Under the Regional Rural Banks (Amendment) Act, 2015, RRBs are permitted to raise capital from sources other than the Central Government, State Government, and Sponsor Bank, provided that:",
         "options": {
           "A": "The Sponsor Bank retains at least 51% shareholding in the RRB",
-          "B": "The Central Government and State Government together retain at least 51% shareholding",
+          "B": "Public shareholding does not exceed 15% of paid-up capital",
           "C": "The Central Government alone retains at least 50% and NABARD holds 25%",
-          "D": "Public shareholding does not exceed 15% of paid-up capital"
+          "D": "The Central Government and State Government together retain at least 51% shareholding"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "The Central Government and State Government together retain at least 51% shareholding",
         "reason": "The RRB (Amendment) Act, 2015 requires that the combined shareholding of the Central Government and the concerned State Government does not fall below 51%."
       },
@@ -2599,15 +2336,7 @@
           "reason": "Interviewers regularly ask about RRB capital raising and sponsor-bank responsibilities."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, pp. 13, 17",
-          "role": "primary_question",
-          "topic_title": "RRB (Amendment) Act, 2015 Capital-Raising Rule & Sponsor Bank Operational Mandate"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 35,
@@ -2624,14 +2353,14 @@
         "type": "Match the following",
         "stem": "Under the RBI's RCB Concentration Risk Management Directions, 2026 (issued 10 December 2026, effective 1 April 2027), match each Rural Co-operative Bank deposit slab with its individual housing-loan ceiling per dwelling unit:\nColumn I (RCB Deposit Size)              Column II (Ceiling per Individual Housing Loan)\nP. Above ₹10,000 crore                   1. Up to ₹60 lakh\nQ. Above ₹1,000 cr and up to ₹10,000 cr  2. Up to ₹3 crore\nR. Above ₹100 cr and up to ₹1,000 cr     3. Up to ₹1.4 crore\nS. ₹100 crore or less                    4. Up to ₹2 crore\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-3, S-1",
+          "A": "P-2, Q-4, R-1, S-3",
           "B": "P-2, Q-3, R-4, S-1",
           "C": "P-4, Q-2, R-3, S-1",
-          "D": "P-2, Q-4, R-1, S-3"
+          "D": "P-2, Q-4, R-3, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-2, Q-4, R-3, S-1",
         "reason": ">₹10,000 cr = ₹3 cr (P-2); ₹1,000–₹10,000 cr = ₹2 cr (Q-4); ₹100–₹1,000 cr = ₹1.4 cr (R-3); ≤₹100 cr = ₹60 lakh (S-1)."
       },
@@ -2653,15 +2382,7 @@
           "reason": "Shows up-to-the-minute awareness of December 2026 RBI rural-banking directions."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, pp. 14–15",
-          "role": "primary_question",
-          "topic_title": "RCB Concentration Risk Management Directions (10 Dec 2026, eff. 1 Apr 2027): Deposit-Based Housing Loan Slabs"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 36,
@@ -2708,14 +2429,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, p. 15",
-          "role": "primary_question",
-          "topic_title": "Urban Co-operative Banks (UCBs): Four Deposit Tiers & 30 Nov 2026 On-Tap Licensing Eligibility"
-        }
-      ],
       "data_tables": [
         {
           "title": "UCB On-Tap Licensing Criteria (30 Nov 2026) & Four Deposit Tiers",
@@ -2784,15 +2497,7 @@
           "reason": "Helps articulate why Payments Banks and NBFCs have asymmetric restrictions."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 3, p. 15",
-          "role": "primary_question",
-          "topic_title": "Differentiated Entities Precision Trap: Demand Deposits, Card Issuance & Local Area Bank Scheduled Status"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 38,
@@ -2839,14 +2544,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, pp. 20–22",
-          "role": "primary_question",
-          "topic_title": "Payment Systems Operator vs Regulator Trap: RBI vs NPCI vs NBBL"
-        }
-      ],
       "data_tables": [
         {
           "title": "Indian Payment Systems — Regulator vs Operator Matrix",
@@ -2890,14 +2587,14 @@
         "type": "Match the following",
         "stem": "Match each UPI variant with its primary function:\nColumn I (UPI Variant)   Column II (Primary Function)\nP. UPI 123Pay            1. Delegated payments allowing a primary user to authorise secondary users\nQ. UPI Lite X            2. Offline small-value payments via NFC without internet connectivity\nR. UPI Circle            3. UPI payments on basic feature phones (IVR, missed call, sound-based)\nS. UPI AutoPay           4. Recurring e-mandates for bills, subscriptions, and SIPs\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-2, R-1, S-4",
+          "A": "P-4, Q-2, R-1, S-3",
           "B": "P-2, Q-3, R-1, S-4",
           "C": "P-3, Q-1, R-2, S-4",
-          "D": "P-4, Q-2, R-1, S-3"
+          "D": "P-3, Q-2, R-1, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-3, Q-2, R-1, S-4",
         "reason": "UPI 123Pay = feature phones (P-3), UPI Lite X = offline NFC (Q-2), UPI Circle = delegated payments (R-1), UPI AutoPay = recurring e-mandates (S-4)."
       },
@@ -2920,14 +2617,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, pp. 21–22",
-          "role": "primary_question",
-          "topic_title": "UPI Variants (Lite, 123Pay, AutoPay, Lite X, Circle, Credit Line) & ₹1 Lakh vs ₹5 Lakh Limits"
-        }
-      ],
       "data_tables": [
         {
           "title": "UPI Transaction Limits & Key Variants",
@@ -2972,13 +2661,13 @@
         "stem": "NIPL (NPCI International Payments Ltd) partnered with the HUMO / UZQR network to enable UPI acceptance in which country, expanding the broader overseas UPI footprint to 12 nations?",
         "options": {
           "A": "Kazakhstan",
-          "B": "Uzbekistan",
+          "B": "Oman",
           "C": "Kyrgyzstan",
-          "D": "Oman"
+          "D": "Uzbekistan"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "Uzbekistan",
         "reason": "NIPL partnered with Uzbekistan's HUMO / UZQR payment network, bringing the broader overseas UPI count to 12 (11 in standard PIB tally)."
       },
@@ -3000,15 +2689,7 @@
           "reason": "Highlights India's DPI diplomacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, p. 21 & Ch 9, p. 51",
-          "role": "primary_question",
-          "topic_title": "International UPI Footprint (11 PIB / 12 Broader incl. Uzbekistan HUMO/UZQR)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 41,
@@ -3055,14 +2736,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, p. 22 & Ch 15, p. 65",
-          "role": "primary_question",
-          "topic_title": "ATM Free Limits & ₹23 Cap, Cash at POS, Contactless PIN-less Limit, DMT Limits & Unique ID Lengths"
-        }
-      ],
       "data_tables": [
         {
           "title": "RBI Retail Banking & Digital Operational Ceilings",
@@ -3146,14 +2819,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, p. 22",
-          "role": "primary_question",
-          "topic_title": "RBI Digital Payments Index (DPI 536.85), FI-Index (70.0), Utkarsh 3.0 & Project Samudra"
-        }
-      ],
       "data_tables": [
         {
           "title": "RBI Indices (March 2026) & Strategic Frameworks",
@@ -3226,15 +2891,7 @@
           "reason": "Candidates are often asked how e₹ (CBDC) differs from UPI."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, pp. 21–22, 25",
-          "role": "primary_question",
-          "topic_title": "UPI Enhanced ₹5 Lakh Limit Categories vs ₹1 Lakh Standard Cap & Card Tokenisation (1 Oct 2022)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 44,
@@ -3280,15 +2937,7 @@
           "reason": "Explaining PSP vs TPAP architecture is a standout answer in fintech/banking interviews."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, pp. 20–21, 23–25",
-          "role": "primary_question",
-          "topic_title": "UPI Ecosystem Architecture: PSP Bank vs TPAP, UPI–IMPS Independence & Volume vs Value Leadership"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 45,
@@ -3334,15 +2983,7 @@
           "reason": "Practical knowledge for RRB POs managing BC kiosks."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, pp. 22–23",
-          "role": "primary_question",
-          "topic_title": "Domestic Money Transfer (DMT): Walk-In Branch NEFT vs BC/ATM Pay-In and Beneficiary Pay-Out Ceilings"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 46,
@@ -3359,14 +3000,14 @@
         "type": "Match the following",
         "stem": "Match each NPCI retail payment product with its underlying technology or primary payment function:\nColumn I (NPCI Product)            Column II (Technology / Primary Use)\nP. FASTag                          1. Bulk and repetitive credits/debits (dividends, subsidies, EMIs)\nQ. AePS                            2. Electronic toll collection using RFID\nR. NACH                            3. Interoperable bill-payment ecosystem operated by NBBL\nS. Bharat BillPay / Bharat Connect 4. Biometric banking via micro-ATM or Business Correspondent\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-1, S-3",
+          "A": "P-4, Q-2, R-1, S-3",
           "B": "P-2, Q-1, R-4, S-3",
-          "C": "P-4, Q-2, R-1, S-3",
+          "C": "P-2, Q-4, R-1, S-3",
           "D": "P-2, Q-4, R-3, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-2, Q-4, R-1, S-3",
         "reason": "FASTag = RFID tolling (P-2); AePS = biometric BC/micro-ATM banking (Q-4); NACH = bulk/repetitive payments (R-1); Bharat BillPay / Bharat Connect = interoperable bill payments by NBBL (S-3)."
       },
@@ -3388,15 +3029,7 @@
           "reason": "Essential operational literacy for rural banking officers."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, pp. 20–21, 24–25",
-          "role": "primary_question",
-          "topic_title": "NPCI Product Suite Mechanics: FASTag (RFID), AePS (Biometric), NACH (Bulk/Recurring) & Bharat Connect"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 47,
@@ -3442,15 +3075,7 @@
           "reason": "Strong talking points on cash vs CBDC coexistence in India."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 4, pp. 21–22",
-          "role": "primary_question",
-          "topic_title": "MDR Policy Rule Trap, Retail Digital Rupee (e₹) & RBI's Project Samudra"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 48,
@@ -3497,14 +3122,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, pp. 25–27 & Ch 18, p. 87",
-          "role": "primary_question",
-          "topic_title": "Headquarters Trap: Non-Mumbai Financial Regulators & AIFIs (SIDBI, IRDAI, IFSCA, NHB, PFRDA, IBBI)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Financial Regulators & AIFIs — Non-Mumbai Headquarters Trap List",
@@ -3582,14 +3199,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, p. 27",
-          "role": "primary_question",
-          "topic_title": "Bank Nationalisation, PSB Consolidation (27 → 12), IDBI Disinvestment (Fairfax) & M&A 2026"
-        }
-      ],
       "data_tables": [
         {
           "title": "IDBI Bank Strategic Disinvestment & PSB Consolidation Milestones",
@@ -3625,14 +3234,14 @@
         "type": "Match the following",
         "stem": "Match each landmark committee with its core mandate:\nColumn I (Committee & Year)      Column II (Core Mandate)\nP. Nachiket Mor (2013)           1. RBI Economic Capital Framework (ECF) & surplus transfer\nQ. P.J. Nayak (2014)             2. FRBM Act review & fiscal glide path\nR. N.K. Singh (2017)             3. PSB board governance & Bank Board Bureau\nS. Bimal Jalan (2018–19)         4. Comprehensive financial services & Payments Banks\nSelect the correct match:",
         "options": {
-          "A": "P-4, Q-3, R-2, S-1",
+          "A": "P-1, Q-3, R-2, S-4",
           "B": "P-3, Q-4, R-2, S-1",
           "C": "P-4, Q-2, R-3, S-1",
-          "D": "P-1, Q-3, R-2, S-4"
+          "D": "P-4, Q-3, R-2, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-4, Q-3, R-2, S-1",
         "reason": "Nachiket Mor = Financial inclusion/Payments Banks (P-4), P.J. Nayak = PSB governance (Q-3), N.K. Singh = FRBM (R-2), Bimal Jalan = RBI ECF (S-1)."
       },
@@ -3655,14 +3264,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, p. 27",
-          "role": "primary_question",
-          "topic_title": "Landmark Banking & Fiscal Committees (Narasimham, Nachiket Mor, Urjit Patel, P.J. Nayak, Bimal Jalan, N.K. Singh)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Seven Landmark Banking & Fiscal Committees",
@@ -3751,14 +3352,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, pp. 27–29 & Ch 18, p. 87",
-          "role": "primary_question",
-          "topic_title": "Who's Who 2026: Key Regulatory, Commission, Bank & Sports Heads"
-        }
-      ],
       "data_tables": [
         {
           "title": "Who's Who 2026 — Key Commissions, Regulators & Institutions",
@@ -3807,13 +3400,13 @@
         "stem": "Which Self-Regulatory Organisation (SRO) in the fintech space was launched on 10 September at the Global Fintech Fest in Mumbai, alongside FACE (the first fintech SRO)?",
         "options": {
           "A": "SAHAMAT",
-          "B": "Unified FinTech Forum (UFF)",
+          "B": "FIMMDA",
           "C": "Finance Industry Development Council (FIDC)",
-          "D": "FIMMDA"
+          "D": "Unified FinTech Forum (UFF)"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "Unified FinTech Forum (UFF)",
         "reason": "Unified FinTech Forum (UFF) was launched on 10 September at the Global Fintech Fest, Mumbai, alongside FACE (the first fintech SRO)."
       },
@@ -3836,14 +3429,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, p. 28",
-          "role": "primary_question",
-          "topic_title": "Self-Regulatory Organisations (SROs) in Indian Finance: FACE, UFF (10 Sep, Mumbai), FEDAI, SAHAMAT, FIMMDA, FIDC & SRPA"
-        }
-      ],
       "data_tables": [
         {
           "title": "Self-Regulatory Organisations (SROs) in Indian Finance",
@@ -3887,14 +3472,14 @@
         "type": "Match the following",
         "stem": "Match each 2020 Public Sector Bank anchor with the exact bank(s) amalgamated into it:\nColumn I (Anchor PSB)          Column II (Amalgamated Bank[s])\nP. Punjab National Bank (PNB)  1. Syndicate Bank\nQ. Canara Bank                 2. Allahabad Bank\nR. Union Bank of India         3. Oriental Bank of Commerce & United Bank of India\nS. Indian Bank                 4. Andhra Bank & Corporation Bank\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-1, R-4, S-2",
+          "A": "P-4, Q-1, R-3, S-2",
           "B": "P-3, Q-4, R-1, S-2",
-          "C": "P-4, Q-1, R-3, S-2",
+          "C": "P-3, Q-1, R-4, S-2",
           "D": "P-3, Q-1, R-2, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-3, Q-1, R-4, S-2",
         "reason": "PNB took OBC + United Bank of India (P-3); Canara took Syndicate Bank (Q-1); Union Bank took Andhra + Corporation Bank (R-4); Indian Bank took Allahabad Bank (S-2)."
       },
@@ -3917,14 +3502,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, p. 27",
-          "role": "primary_question",
-          "topic_title": "PSB Consolidation Mapping (2019–2020): Exact Anchor Banks & Amalgamated Banks"
-        }
-      ],
       "data_tables": [
         {
           "title": "Public Sector Bank Mega-Mergers (2019–2020: 27 → 12 PSBs)",
@@ -4008,14 +3585,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, pp. 26, 29; Ch 14.3, p. 63",
-          "role": "primary_question",
-          "topic_title": "Financial Regulators' Origin & Statutory Milestones: SEBI, IRDAI, PFRDA, IFSCA, CCI, IBBI & LIC's 70th Year"
-        }
-      ],
       "data_tables": [
         {
           "title": "Regulators — Formation Year vs Statutory Status Year",
@@ -4070,13 +3639,13 @@
         "stem": "Dr Arvind Panagariya — Chairman of the 16th Finance Commission (2026–31, which retains the States' vertical share at 41% of the divisible pool) — previously held which pioneering office, and what is cited as the largest single source of the Centre's tax revenue?",
         "options": {
           "A": "First Chief Economic Adviser of NITI Aayog | Corporate Tax",
-          "B": "First Vice-Chairman of NITI Aayog | Income Tax",
+          "B": "First Governor of IFSCA | Union Excise Duties",
           "C": "First Chairman of IBBI | Goods and Services Tax (GST)",
-          "D": "First Governor of IFSCA | Union Excise Duties"
+          "D": "First Vice-Chairman of NITI Aayog | Income Tax"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "First Vice-Chairman of NITI Aayog | Income Tax",
         "reason": "Arvind Panagariya was the first Vice-Chairman of NITI Aayog, and income tax is cited as the largest single source of the Centre's tax revenue."
       },
@@ -4098,15 +3667,7 @@
           "reason": "Expect questions on 41% tax devolution and direct-tax buoyancy in interviews."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, pp. 27–28",
-          "role": "primary_question",
-          "topic_title": "16th Finance Commission (2026–31): Arvind Panagariya, 41% Divisible Pool & Largest Central Tax Source"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 56,
@@ -4123,14 +3684,14 @@
         "type": "Match the following",
         "stem": "Match each major financial/strategic institution with its Head / Chairperson as listed in the 2026 compendium:\nColumn I (Institution)     Column II (Head / Chairperson)\nP. NaBFID                  1. Sanjay Shukla\nQ. National Housing Bank   2. K.V. Kamath\nR. GIFT City               3. Jagannath Nayak\nS. DRDO                    4. Uday Kotak\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
-          "B": "P-2, Q-4, R-1, S-3",
+          "A": "P-2, Q-4, R-1, S-3",
+          "B": "P-2, Q-1, R-4, S-3",
           "C": "P-1, Q-2, R-4, S-3",
           "D": "P-2, Q-1, R-3, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "NaBFID = K.V. Kamath (P-2); NHB = Sanjay Shukla (Q-1); GIFT City = Uday Kotak (R-4); DRDO = Jagannath Nayak (S-3)."
       },
@@ -4152,15 +3713,7 @@
           "reason": "Knowing AIFI heads (Kamath, Mittal, Shukla, Shaji K.V.) is essential for banking interviews."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 5, pp. 27–29",
-          "role": "primary_question",
-          "topic_title": "Who's Who 2026 Cross-Check: AIFIs, GIFT City, Banks, ONGC & DRDO Leadership"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 57,
@@ -4207,14 +3760,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 31–32, 35",
-          "role": "primary_question",
-          "topic_title": "Q2 FY27 GDP Release (30 Nov 2026): Real GDP 7.9%, Nominal 12.5%, GVA 7.8% & H1 FY27"
-        }
-      ],
       "data_tables": [
         {
           "title": "Q2 FY27 & H1 FY27 GDP Release (MoSPI, 30 Nov 2026)",
@@ -4293,14 +3838,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 31, 34–35",
-          "role": "primary_question",
-          "topic_title": "CPI vs WPI Inflation Trajectory (Sep–Nov 2026) & CFPI Divergence"
-        }
-      ],
       "data_tables": [
         {
           "title": "CPI vs WPI Inflation Path (Sep–Nov 2026)",
@@ -4374,14 +3911,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 31–32, 36",
-          "role": "primary_question",
-          "topic_title": "2026 Base Year Overhaul (GDP/WPI/IIP/Core = 2022–23; CPI = 2024; ISP = 2024–25) & 9 Core Industries"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026 Indian Statistical Base-Year Overhaul",
@@ -4455,14 +3984,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, p. 36",
-          "role": "primary_question",
-          "topic_title": "PLFS November 2026 (Age 15+, CWS): LFPR 56.3%, WPR 53.7%, UR 4.7% & Female LFPR 36.1%"
-        }
-      ],
       "data_tables": [
         {
           "title": "PLFS Monthly Comparison — Oct vs Nov 2026 (Age 15+, CWS)",
@@ -4541,14 +4062,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 32, 37",
-          "role": "primary_question",
-          "topic_title": "Indian Agriculture, BAHS 2026 Livestock Data, MSP (22 Crops) & Extreme Poverty Reduction"
-        }
-      ],
       "data_tables": [
         {
           "title": "Indian Agriculture & BAHS 2026 Livestock Benchmarks",
@@ -4593,13 +4106,13 @@
         "stem": "Which sovereign rating agency upgraded India's credit rating from BBB+ to A- in 2026, while NSE became the world's 3rd largest listed exchange?",
         "options": {
           "A": "Moody's Investors Service",
-          "B": "Japan Credit Rating Agency (JCRA)",
+          "B": "S&P Global Ratings",
           "C": "Fitch Ratings",
-          "D": "S&P Global Ratings"
+          "D": "Japan Credit Rating Agency (JCRA)"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "Japan Credit Rating Agency (JCRA)",
         "reason": "Japan Credit Rating Agency (JCRA) upgraded India's sovereign rating from BBB+ to A- in 2026."
       },
@@ -4621,15 +4134,7 @@
           "reason": "Helps explain why sovereign ratings matter for foreign portfolio inflows."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 32–33",
-          "role": "primary_question",
-          "topic_title": "Sovereign Ratings (JCRA BBB+ → A-), Capital Markets (NSE, Jio IPO) & 2026 FTAs"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 63,
@@ -4675,15 +4180,7 @@
           "reason": "Explaining why nominal GDP surged to 12.5% while real GDP eased to 7.9% is an impressive interview insight."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 34–35",
-          "role": "primary_question",
-          "topic_title": "Q2 FY27 vs Q2 FY26 GDP Growth Comparison & WPI Sub-Group Dynamics (Oct vs Nov 2026)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 64,
@@ -4729,15 +4226,7 @@
           "reason": "Directly answers the favourite interview question: 'Why is WPI ~12% while CPI is ~6%?'"
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 31, 33, 35",
-          "role": "primary_question",
-          "topic_title": "National Accounts Fundamentals: Value Added (GVA), Real vs Nominal Illusion & Inflation Drivers in Late 2026"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 65,
@@ -4754,14 +4243,14 @@
         "type": "Match the following",
         "stem": "Match each of India's 2026 Free Trade Agreement (FTA / CEPA) partners with its exact 2026 milestone:\nColumn I (Partner)    Column II (2026 Milestone)\nP. European Union     1. Entered into force on 1 June 2026 (signed Dec 2025)\nQ. Oman (CEPA)        2. Concluded on 27 January 2026 (leaders were Republic Day guests)\nR. New Zealand        3. Concluded in December 2026\nS. Canada (CEPA)      4. Signed in April 2026; entered into force on 20 October 2026\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
+          "A": "P-1, Q-2, R-4, S-3",
           "B": "P-2, Q-4, R-1, S-3",
-          "C": "P-1, Q-2, R-4, S-3",
+          "C": "P-2, Q-1, R-4, S-3",
           "D": "P-2, Q-1, R-3, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "EU = concluded 27 Jan (P-2); Oman CEPA = in force 1 June (Q-1); New Zealand = signed Apr / in force 20 Oct (R-4); Canada CEPA = concluded Dec 2026 (S-3)."
       },
@@ -4784,14 +4273,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 32–33; Ch 9, p. 51",
-          "role": "primary_question",
-          "topic_title": "India's 2026 Free Trade Agreements (FTAs): Exact Dates & Milestones for EU, US, Oman, New Zealand & Canada"
-        }
-      ],
       "data_tables": [
         {
           "title": "India's Five 2026 Trade Agreement Milestones",
@@ -4868,15 +4349,7 @@
           "reason": "Shows disciplined reading of macroeconomic releases."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 6, pp. 32, 36–37",
-          "role": "primary_question",
-          "topic_title": "Economic Data Discipline: IIP Release Lag, Livestock vs Crop Publishing Agencies & MSP 1.5x Formula"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 67,
@@ -4923,14 +4396,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 38–39",
-          "role": "primary_question",
-          "topic_title": "GOBARdhan (₹23,731 cr, FY27–36) & CBG Blending Trajectory vs Sagarmala 2.0 (₹8,872.85 cr)"
-        }
-      ],
       "data_tables": [
         {
           "title": "10-Year Cabinet Schemes (FY 2026–27 to FY 2035–36)",
@@ -4999,14 +4464,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 38, 42, 45",
-          "role": "primary_question",
-          "topic_title": "PM Viksit Gram Swaraj Yojana (₹7,395.55 cr, 28 Oct 2026) & PM-DevINE 2.0 (FY27–31)"
-        }
-      ],
       "data_tables": [
         {
           "title": "5-Year Rural & North-East Schemes (FY27–31)",
@@ -5045,14 +4502,14 @@
         "type": "Match the following",
         "stem": "Match each 2026 industrial/strategic scheme with its exact Cabinet outlay and duration/target:\nColumn I (Scheme)                          Column II (Outlay & Key Feature)\nP. Container Manufacturing Scheme          1. ₹1,856.67 cr | 8 yrs to FY34 | Youth Affairs & Sports\nQ. Construction Equipment Mfg Scheme       2. ₹10,000 cr | 13 yrs to FY40 | 70k → 7.5L TEUs\nR. Khelo India Sports Goods Mfg Scheme     3. ₹84,084 cr | 5 yrs | Deepwater exploration (ONGC Mahanadi)\nS. Samudra Manthan Mission                 4. ₹11,000 cr | Approved 25 Nov 2026 | Heavy Industries\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-1, S-3",
+          "A": "P-3, Q-4, R-1, S-2",
           "B": "P-4, Q-2, R-1, S-3",
           "C": "P-2, Q-1, R-4, S-3",
-          "D": "P-3, Q-4, R-1, S-2"
+          "D": "P-2, Q-4, R-1, S-3"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-2, Q-4, R-1, S-3",
         "reason": "Container Mfg = ₹10,000 cr / 13 yrs to FY40 (P-2), Construction Equipment = ₹11,000 cr (Q-4), Khelo India Sports Goods = ₹1,856.67 cr / 8 yrs to FY34 (R-1), Samudra Manthan = ₹84,084 cr / 5 yrs (S-3)."
       },
@@ -5075,14 +4532,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 39, 42–45",
-          "role": "primary_question",
-          "topic_title": "Manufacturing & Energy Push: ISM 2.0, Construction Equipment, Container Mfg, Khelo India Sports Goods & Samudra Manthan"
-        }
-      ],
       "data_tables": [
         {
           "title": "Manufacturing & Strategic Schemes Outlay Comparison",
@@ -5133,12 +4582,12 @@
         "options": {
           "A": "60%",
           "B": "50%",
-          "C": "40%",
-          "D": "30%"
+          "C": "30%",
+          "D": "40%"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "D",
         "answer_text": "40%",
         "reason": "The disability eligibility threshold under the revamped NSAP (PM Samajik Sahayata Yojana) was cut in half from 80% to 40% (aligning with benchmark disability under RPwD Act 2016)."
       },
@@ -5160,15 +4609,7 @@
           "reason": "Shows awareness of DBT pension schemes credited into rural bank accounts."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 39–41, 43",
-          "role": "primary_question",
-          "topic_title": "NSAP / PM Samajik Sahayata Yojana (14 Oct 2026, ₹53,428 cr) & Disability Threshold Cut (80% → 40%)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 71,
@@ -5215,14 +4656,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 40, 43",
-          "role": "primary_question",
-          "topic_title": "PM-VBRY (₹99,446 cr), PM SVANidhi (to Mar 2030, ₹15k/₹25k/₹50k) & Stand-Up India / CGFMU Continuation"
-        }
-      ],
       "data_tables": [
         {
           "title": "Employment & Micro-Credit Schemes Snapshot (2026)",
@@ -5266,14 +4699,14 @@
         "type": "Match the following",
         "stem": "Match each November 2026 Cabinet approval with its exact outlay and key parameter:\nColumn I (Scheme / Approval)             Column II (Outlay & Key Feature)\nP. NBS for Rabi 2026–27 (11 Nov)         1. ₹2,814 cr | 30% CAPEX subsidy | 2 Li + 2 Ni plants (Mines)\nQ. VISTAR (4 Nov)                        2. ₹14,500 cr | 92 GWh (30 BESS + 60 Pumped + 2 Emerging) (Power)\nR. Critical Mineral Processing (4 Nov)   3. ₹62,370.02 cr | Chemicals & Fertilisers (J.P. Nadda)\nS. Grid-Scale Energy Storage VGF (4 Nov) 4. ₹4,371.10 cr | FY27–31 | MoSPI (Rao Inderjit Singh)\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-4, R-1, S-2",
-          "B": "P-3, Q-1, R-4, S-2",
+          "A": "P-3, Q-1, R-4, S-2",
+          "B": "P-3, Q-4, R-1, S-2",
           "C": "P-4, Q-3, R-1, S-2",
           "D": "P-3, Q-4, R-2, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-3, Q-4, R-1, S-2",
         "reason": "NBS Rabi = ₹62,370.02 cr (P-3), VISTAR = ₹4,371.10 cr (Q-4), Critical Mineral Processing = ₹2,814 cr / 30% / 2 Li+2 Ni (R-1), Grid Storage VGF = ₹14,500 cr / 92 GWh (S-2)."
       },
@@ -5296,14 +4729,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 43–45",
-          "role": "primary_question",
-          "topic_title": "November 2026 Cabinet Cluster: NBS Rabi (₹62,370.02 cr), VISTAR (₹4,371.10 cr), Critical Minerals CAPEX (₹2,814 cr) & Grid Storage VGF (₹14,500 cr)"
-        }
-      ],
       "data_tables": [
         {
           "title": "November 2026 Cabinet Approvals Cluster",
@@ -5381,15 +4806,7 @@
           "reason": "EPFO wage ceiling and SVAMITVA property-card collateralisation are strong interview points."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 41–42 & Ch 18, p. 87",
-          "role": "primary_question",
-          "topic_title": "Digital, Mission & Green Schemes: DILRMP 3.0, SVAMITVA, PM-WANI, JanSamarth, Bhashini, Coastal Mission 2.0, GEC-III & EPFO 74th Day"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 74,
@@ -5406,14 +4823,14 @@
         "type": "Match the following",
         "stem": "Match each Union Cabinet Minister / MoS-IC (as on 30 November 2026) with their exact dual/key portfolio:\nColumn I (Minister)                 Column II (Portfolio)\nP. Rajiv Ranjan Singh (Lalan Singh) 1. Power; Housing and Urban Affairs\nQ. Manohar Lal                      2. Panchayati Raj; Fisheries, Animal Husbandry & Dairying\nR. Dr Mansukh Mandaviya             3. DoNER; Communications\nS. Jyotiraditya M. Scindia          4. Youth Affairs & Sports; Labour and Employment\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
-          "B": "P-2, Q-4, R-1, S-3",
+          "A": "P-2, Q-4, R-1, S-3",
+          "B": "P-2, Q-1, R-4, S-3",
           "C": "P-1, Q-2, R-4, S-3",
           "D": "P-2, Q-1, R-3, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "Rajiv Ranjan Singh = Panchayati Raj & Fisheries/AH/Dairying (P-2), Manohar Lal = Power & Housing/Urban Affairs (Q-1), Mansukh Mandaviya = Youth/Sports & Labour (R-4), Jyotiraditya Scindia = DoNER & Communications (S-3)."
       },
@@ -5435,15 +4852,7 @@
           "reason": "Expected baseline general awareness for any officer interview."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 45–46",
-          "role": "primary_question",
-          "topic_title": "Union Cabinet & MoS Portfolio Mapping (as on 30 November 2026) — Cabinet vs MoS Trap"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 75,
@@ -5489,15 +4898,7 @@
           "reason": "Useful when discussing social security and healthcare financing."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 39–40",
-          "role": "primary_question",
-          "topic_title": "Confused-Pair Trap: Ayushman Vay Vandana (70+ Health) vs PM Vaya Vandana Yojana (LIC Pension) & PM-JAY Milestones"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 76,
@@ -5544,14 +4945,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 38–39, 41–44",
-          "role": "primary_question",
-          "topic_title": "Cabinet Scheme Horizon Grouping Trap: 10-Year (FY27–36) vs Finance Commission 5-Year (FY27–31) vs Multi-Year"
-        }
-      ],
       "data_tables": [
         {
           "title": "Cabinet Scheme Horizon Grouping Cheat Sheet",
@@ -5620,15 +5013,7 @@
           "reason": "Strong infrastructure and green-energy scheme clarity."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 38, 43",
-          "role": "primary_question",
-          "topic_title": "PM-DevINE 2.0 Merger Architecture & GOBARdhan Approval/Launch Dates and Capital Assistance"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 78,
@@ -5674,15 +5059,7 @@
           "reason": "Great talking point when asked about formal job creation policies in interviews."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, p. 40",
-          "role": "primary_question",
-          "topic_title": "PM Viksit Bharat Rozgar Yojana (PM-VBRY, ₹99,446 cr): Exact Employee & Employer Incentive Structure"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 79,
@@ -5729,14 +5106,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 40–41",
-          "role": "primary_question",
-          "topic_title": "NSAP / PM Samajik Sahayata Yojana (14 Oct 2026): Four Renamed Components, Annapurna Trap & Age/Pension Slabs"
-        }
-      ],
       "data_tables": [
         {
           "title": "PM Samajik Sahayata Yojana (Revamped NSAP, 14 Oct 2026 — ₹53,428 cr, FY27–31)",
@@ -5780,14 +5149,14 @@
         "type": "Match the following",
         "stem": "Match each mission-mode government initiative with its exact ministry / distinguishing mandate:\nColumn I (Initiative)         Column II (Ministry / Mandate)\nP. SAMAVESH                   1. Ministry of Minority Affairs — heritage skills + EV tech & CNC training\nQ. PM-VIKAS                   2. Ministry of Social Justice — single digital gateway unifying portals\nR. SVAMITVA                   3. Department of Telecom — public Wi-Fi (4,36,465 hotspots as of 7 Dec 2026)\nS. PM-WANI                    4. Rural inhabited (abadi) dwelling property cards (distinct from ULPIN)\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
+          "A": "P-2, Q-1, R-3, S-4",
           "B": "P-1, Q-2, R-4, S-3",
-          "C": "P-2, Q-1, R-3, S-4",
+          "C": "P-2, Q-1, R-4, S-3",
           "D": "P-4, Q-1, R-2, S-3"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "SAMAVESH = Social Justice unified digital gateway (P-2); PM-VIKAS = Minority Affairs heritage + EV/CNC skills (Q-1); SVAMITVA = rural abadi property cards (R-4); PM-WANI = DoT public Wi-Fi (S-3)."
       },
@@ -5809,15 +5178,7 @@
           "reason": "SVAMITVA collateralisation is directly relevant to rural mortgage lending."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, p. 41",
-          "role": "primary_question",
-          "topic_title": "Mission-Mode Digital & Skilling Schemes: SAMAVESH, PM-VIKAS, SVAMITVA vs ULPIN & National Coastal Mission 2.0"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 81,
@@ -5863,15 +5224,7 @@
           "reason": "Shows granular awareness of fiscal subsidies and investment multipliers."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, pp. 38, 42–44",
-          "role": "primary_question",
-          "topic_title": "November 2026 Cabinet Deep Numbers: NBS Rabi 64% Jump, Stand-Up India 2.5 Lakh Target & Critical Minerals ₹10,000 Cr Leverage"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 82,
@@ -5918,14 +5271,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 8, p. 47",
-          "role": "primary_question",
-          "topic_title": "UNESCO 2026 Live Counts: 45th WHS (Sarnath), 17th ICH (Henna), 103 Ramsar & New DG Khaled El-Enany"
-        }
-      ],
       "data_tables": [
         {
           "title": "India UNESCO & Wetland Live Counts (Dec 2026)",
@@ -5969,14 +5314,14 @@
         "type": "Single best answer",
         "stem": "Which bridge over the Ganga at Patna (9.76 km) surpassed the Bhupen Hazarika Setu (9.15 km) to become India's longest RIVER bridge?",
         "options": {
-          "A": "Atal Setu (MTHL)",
+          "A": "Nitish Setu",
           "B": "Bogibeel Bridge",
-          "C": "Nitish Setu",
+          "C": "Atal Setu (MTHL)",
           "D": "Mahatma Gandhi Setu"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Nitish Setu",
         "reason": "Nitish Setu (9.76 km across the Ganga at Patna) surpassed Bhupen Hazarika Setu (9.15 km) as India's longest river bridge; Atal Setu (21.8 km) is the longest SEA bridge, and Bogibeel is the longest rail-cum-road bridge."
       },
@@ -5999,14 +5344,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 8, pp. 47–48",
-          "role": "primary_question",
-          "topic_title": "Record Bridges & Dams Trap: Nitish Setu (9.76 km) vs Bhupen Hazarika (9.15 km) vs Atal Setu (21.8 km)"
-        }
-      ],
       "data_tables": [
         {
           "title": "India Bridge & Dam Superlatives (2026 Updated)",
@@ -6055,14 +5392,14 @@
         "type": "Match the following",
         "stem": "Match each Indian military exercise with its partner nation / format:\nColumn I (Exercise)   Column II (Partner / Format)\nP. Veer Guardian      1. India – Uzbekistan\nQ. Dustlik            2. India – Japan\nR. KAZIND             3. India – Kazakhstan\nS. Tarang Shakti      4. India's multilateral air exercise\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-3, S-4",
+          "A": "P-2, Q-1, R-4, S-3",
           "B": "P-2, Q-3, R-1, S-4",
           "C": "P-1, Q-2, R-3, S-4",
-          "D": "P-2, Q-1, R-4, S-3"
+          "D": "P-2, Q-1, R-3, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-2, Q-1, R-3, S-4",
         "reason": "Veer Guardian = India–Japan (P-2), Dustlik = India–Uzbekistan (Q-1), KAZIND = India–Kazakhstan (R-3), Tarang Shakti = multilateral air exercise (S-4)."
       },
@@ -6085,14 +5422,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 8, p. 48",
-          "role": "primary_question",
-          "topic_title": "Defence Affairs 2026: Shaurya Bhawan, GRSE Amini-Class, Vajra-SET & Bilateral Military Exercises"
-        }
-      ],
       "data_tables": [
         {
           "title": "Key Bilateral/Multilateral Military Exercises & 2026 Defence Notes",
@@ -6165,15 +5494,7 @@
           "reason": "General awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 8, pp. 47–48",
-          "role": "primary_question",
-          "topic_title": "Heritage PPP Policy (144→500 Monuments), 3 Maharashtra Blue Flag Beaches, CBFC (11 Offices) & State Highlights"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 86,
@@ -6219,15 +5540,7 @@
           "reason": "Useful cultural heritage awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 8, p. 47",
-          "role": "primary_question",
-          "topic_title": "Sarnath's Three Inscribed Stupas & Henna Multinational UNESCO ICH Extension (17th Element)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 87,
@@ -6273,15 +5586,7 @@
           "reason": "Good general awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 8, pp. 47–48; Ch 13, p. 61",
-          "role": "primary_question",
-          "topic_title": "Vajra-SET Animal-Disease Trap, Shaurya Bhawan Army HQ & Repatriated Antiquities from Australia"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 88,
@@ -6310,7 +5615,7 @@
         "reason": "Statements 1, 2, and 3 are correct. Statement 4 is FALSE on two counts: CBFC is headquartered in MUMBAI (with 11 regional offices including new ones at Chandigarh & Ahmedabad) and functions under the Ministry of INFORMATION AND BROADCASTING (not Culture)."
       },
       "detailed_explanation": "• Statement 1 (Correct): Sagarmala 2.0 (9 Dec 2026) = ₹8,872.85 cr | Up to 50% project cost assistance, up to 100% for island projects (18 island projects; 160 MTPA new port capacity; Maritime Research Institute at NMHC Lothal).\n• Statement 2 (Correct): >3,600 protected monuments | 144 ticketed → target 500 via Heritage PPP Policy.\n• Statement 3 (Correct): Padma field for singers, dancers, and actors = 'Art' (explicitly flagged in Ch 8.2 as 'the field is the question').\n• Statement 4 (Incorrect): CBFC HQ = Mumbai | Ministry = Information and Broadcasting | 11 regional offices (new: Chandigarh & Ahmedabad).",
-      "static_gk": "National Maritime Heritage Complex (NMHC) is being developed at Lothal, Gujarat.",
+      "static_gk": "The National Maritime Heritage Complex (NMHC) is being developed at Lothal, Gujarat — the ancient Indus Valley Civilisation dockyard site — under the Ministry of Ports, Shipping and Waterways.",
       "economic_policy_connection": "100% central funding for island port projects bridges connectivity gaps in Andaman & Nicobar and Lakshadweep where private commercial viability is limited.",
       "connected_knowledge": "Deepens Q67 (Sagarmala 2.0) and Q85 (Heritage PPP & CBFC).",
       "exam_relevance": {
@@ -6327,15 +5632,7 @@
           "reason": "Useful national policy awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 7, p. 38; Ch 8, p. 47",
-          "role": "primary_question",
-          "topic_title": "Sagarmala 2.0 Island Funding Cap, Heritage PPP Monuments Count & Padma 'Art' Field Rule"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 89,
@@ -6382,14 +5679,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 9, pp. 49–50",
-          "role": "primary_question",
-          "topic_title": "18th BRICS Summit (New Delhi, Sep 2026) & 2026 Global Summit Calendar (ASEAN, SCO, COP31, CHOGM, G20, UNCCD)"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026–2027 Major Global Summits Host Tracker",
@@ -6468,14 +5757,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 9, p. 50 & Ch 18, p. 88",
-          "role": "primary_question",
-          "topic_title": "Asian Development Bank (ADB): 69 Members, Masato Kanda, Kartik Muralidharan, $524M Karnataka & $850M PM Surya Ghar"
-        }
-      ],
       "data_tables": [
         {
           "title": "Asian Development Bank (ADB) 2026 Profile & India Loans",
@@ -6520,13 +5801,13 @@
         "stem": "The joint thermal-infrared earth observation satellite mission 'TRISHNA', highlighted during the 2026 Year of Innovation, is a collaboration between ISRO and the space agency of which country?",
         "options": {
           "A": "Japan (JAXA)",
-          "B": "France (CNES)",
+          "B": "European Union (ESA)",
           "C": "United States (NASA)",
-          "D": "European Union (ESA)"
+          "D": "France (CNES)"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "D",
         "answer_text": "France (CNES)",
         "reason": "TRISHNA is a joint ISRO–CNES (France) satellite mission highlighted during the India–France Year of Innovation."
       },
@@ -6548,15 +5829,7 @@
           "reason": "Good bilateral diplomacy awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 9, pp. 50–51",
-          "role": "primary_question",
-          "topic_title": "India–France Year of Innovation (TRISHNA, Evian G7, Nice, BAPS Akshardham), Sanjeevani Project & BBNJ Treaty"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 92,
@@ -6602,15 +5875,7 @@
           "reason": "High-probability foreign-policy interview topic."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 9, pp. 49–50",
-          "role": "primary_question",
-          "topic_title": "18th BRICS Summit (New Delhi, 12–13 Sep 2026): 20 Years of BRICS, Theme, Membership & Historical Milestones"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 93,
@@ -6656,15 +5921,7 @@
           "reason": "Good MDB awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 9, p. 50; Ch 18, p. 88",
-          "role": "primary_question",
-          "topic_title": "Asian Development Bank (ADB): Regional vs Non-Regional Membership Split, Predecessor & Karnataka Package Scope"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 94,
@@ -6710,15 +5967,7 @@
           "reason": "Great talking point on India's neighbourhood climate & DPI cooperation."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 9, p. 51",
-          "role": "primary_question",
-          "topic_title": "UPI Global Rollout, IMF Endorsement, Uzbekistan UZQR & Regional Environmental/Static Twins (Nepal & Koshi)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 95,
@@ -6765,14 +6014,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 10, p. 52",
-          "role": "primary_question",
-          "topic_title": "Core Global Indices 2026: HDI (127/0.700), GII (38), GHI (100/24.1), GPI (127) & Press Freedom (157)"
-        }
-      ],
       "data_tables": [
         {
           "title": "India's Core Global Index Rankings (2026)",
@@ -6856,14 +6097,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 10, pp. 52–53",
-          "role": "primary_question",
-          "topic_title": "CCPI 2026 (Top 3 Empty Trap), SIPRI Arms Imports & Top 100 (HAL/BEL/MDL), Kantar BrandZ & Best Banks"
-        }
-      ],
       "data_tables": [
         {
           "title": "CCPI 2026, SIPRI Arms & Corporate Rankings",
@@ -6903,14 +6136,14 @@
         "type": "Match the following",
         "stem": "Match each 2026 Indian Cleanliness / Air-Quality Survey category with its #1 ranked city/state:\nColumn I (2026 Category)                Column II (#1 Ranked)\nP. Swachh Vayu Survekshan (Clean Air)   1. Visakhapatnam\nQ. Cleanest City (>10 lakh population)  2. Ujjain\nR. Cleanest City (3–10 lakh population) 3. Lucknow\nS. North-East & Hilly States            4. Assam\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-1, R-2, S-4",
+          "A": "P-3, Q-1, R-4, S-2",
           "B": "P-1, Q-3, R-2, S-4",
           "C": "P-3, Q-2, R-1, S-4",
-          "D": "P-3, Q-1, R-4, S-2"
+          "D": "P-3, Q-1, R-2, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-3, Q-1, R-2, S-4",
         "reason": "Swachh Vayu #1 = Lucknow (P-3), Cleanest >10L #1 = Visakhapatnam (Q-1), Cleanest 3–10L #1 = Ujjain (R-2), NE/Hilly #1 = Assam (S-4)."
       },
@@ -6933,14 +6166,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 10, p. 53",
-          "role": "primary_question",
-          "topic_title": "Cleanliness & Air Quality Surveys 2026: Swachh Vayu (Lucknow #1), Super Swachh League & Cleanest Cities"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026 Indian Clean Air & Swachh Survekshan Winners",
@@ -7029,15 +6254,7 @@
           "reason": "Knowing exact GHI parameters helps handle critical interview questions on India's rank."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 10, pp. 52–54",
-          "role": "primary_question",
-          "topic_title": "Global Index Methodologies: What HDI, GHI, Global Gender Gap & CCPI Actually Measure"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 99,
@@ -7054,14 +6271,14 @@
         "type": "Match the following",
         "stem": "Match each 2026 global index with India's exact rank and publisher:\nColumn I (Index)                   Column II (India's Rank & Publisher)\nP. World Happiness Report 2026     1. 131 of 145 — World Economic Forum\nQ. Global Gender Gap Index 2026    2. 116 of 147 — Wellbeing Research Centre\nR. Environmental Performance Index 3. 3rd (8 dimensions) — Lowy Institute\nS. Asia Power Index                4. 176 of 177 (ahead of Laos) — Yale & Columbia\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
+          "A": "P-4, Q-1, R-2, S-3",
           "B": "P-1, Q-2, R-4, S-3",
           "C": "P-2, Q-1, R-3, S-4",
-          "D": "P-4, Q-1, R-2, S-3"
+          "D": "P-2, Q-1, R-4, S-3"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "World Happiness = 116/147 (P-2); Gender Gap = 131/145 (Q-1); EPI = 176/177 (R-4); Asia Power = 3rd (S-3)."
       },
@@ -7084,14 +6301,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 10, p. 52",
-          "role": "primary_question",
-          "topic_title": "Secondary Global Indices 2026: Happiness (116), Gender Gap (131), Henley (84), EPI (176), Climate Risk (10) & Asia Power (3rd)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Secondary Global Indices 2026 — India Standings",
@@ -7151,7 +6360,7 @@
         "reason": "Statements 1, 2, and 3 are correct. Statement 4 swaps the two mentee cities: Indore (MP) mentors DEVALPUR (MP), and Ahmedabad (Gujarat) mentors SANAND (Gujarat)."
       },
       "detailed_explanation": "• Statement 1 (Correct): SIPRI Top 3 = Lockheed Martin (US), RTX (US), Rostec (Russia); country tally: US 38, China 8, UK 6; Indian PSUs: HAL (48), BEL (62), Mazagon Dock (96).\n• Statement 2 (Correct): Swachh Vayu top 6 = 1. Lucknow, 2. Indore, 3. Jabalpur, 4. Bhopal, 5. Agra, 6. Surat.\n• Statement 3 (Correct): Category winners — River = Rewa | Himalayan = Rudrapur | Coastal = Puri. Super Swachh League (>10L) = Navi Mumbai, Surat, Vijayawada (no #1 order established).\n• Statement 4 (Incorrect — Geography Logic Check): Indore → Devalpur (both MP); Ahmedabad → Sanand (both Gujarat). NE & hilly states: 1. Assam, 2. Sikkim, 3. Mizoram, 4. Tripura.",
-      "static_gk": "RTX is the renamed corporate entity of Raytheon Technologies.",
+      "static_gk": "RTX Corporation is the renamed corporate entity of Raytheon Technologies, one of the top three global arms-producing companies alongside Lockheed Martin and Northrop Grumman in SIPRI rankings.",
       "economic_policy_connection": "Pairing champion ULBs (Indore, Ahmedabad) with neighbouring smaller towns (Devalpur, Sanand) builds regional waste-management clusters.",
       "connected_knowledge": "Deepens Q96 (SIPRI) and Q97 (Cleanliness surveys).",
       "exam_relevance": {
@@ -7168,15 +6377,7 @@
           "reason": "General awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 10, pp. 52–53",
-          "role": "primary_question",
-          "topic_title": "SIPRI Global Top 3 Arms Firms, Swachh Vayu Top 6 & Special Cleanliness / Mentor City Winners"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 101,
@@ -7193,14 +6394,14 @@
         "type": "Match the following",
         "stem": "Match each 2026 Nobel Prize category with its exact laureate(s):\nColumn I (2026 Nobel Category)   Column II (Laureate / Work)\nP. Physics                       1. Karl Deisseroth, Peter Hegemann & Georg Nagel (optogenetics)\nQ. Physiology or Medicine        2. Francis Halzen (IceCube Neutrino Observatory)\nR. Literature                    3. Navi Pillay (South Africa)\nS. Peace                         4. Anne Carson (Canada)\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
+          "A": "P-1, Q-2, R-4, S-3",
           "B": "P-2, Q-1, R-3, S-4",
-          "C": "P-1, Q-2, R-4, S-3",
+          "C": "P-2, Q-1, R-4, S-3",
           "D": "P-4, Q-1, R-2, S-3"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "Physics = Francis Halzen (P-2), Medicine = Deisseroth/Hegemann/Nagel (Q-1), Literature = Anne Carson (R-4), Peace = Navi Pillay (S-3)."
       },
@@ -7223,14 +6424,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 11, pp. 55–56 & p. 58",
-          "role": "primary_question",
-          "topic_title": "2026 Nobel Prizes: All 10 Laureates (2 Women), 12M SEK, Oslo vs Stockholm & Satyajit Ray Trap"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026 Nobel Prizes — All 10 Laureates (12 Million SEK; 2 Women)",
@@ -7319,14 +6512,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 11, pp. 56–58",
-          "role": "primary_question",
-          "topic_title": "2026 Booker & International Booker Prizes, Padma Awards 2026 (5–13–113), Gallantry & Major Books"
-        }
-      ],
       "data_tables": [
         {
           "title": "Padma Awards 2026 (131 Total; 5–13–113; NO Bharat Ratna) & Booker 2026",
@@ -7405,14 +6590,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 11, pp. 57–58",
-          "role": "primary_question",
-          "topic_title": "2026 Books & Authors Master Match (Ch 11): Kovind, Chandrachud, Jaishankar, Urjit Patel, Vinod Rai & Tushar Mehta"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026 Exam-Priority Books & Authors Master Match",
@@ -7494,14 +6671,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 11, pp. 55–56",
-          "role": "primary_question",
-          "topic_title": "India & The Nobel Prize: Firsts, Economic Sciences Duo, Married-Couple Record & Henry Dunant Static"
-        }
-      ],
       "data_tables": [
         {
           "title": "Landmark Indian Nobel Laureates Quick Reference",
@@ -7545,14 +6714,14 @@
         "type": "Match the following",
         "stem": "Match each International Booker Prize winning book with its language, author, and translator:\nColumn I (Winning Work & Year)        Column II (Author / Translator / Milestone)\nP. Taiwan Travelogue (2026)           1. Geetanjali Shree / Daisy Rockwell (first Hindi winner)\nQ. Heart Lamp (2025)                  2. Yang Shuang-zi / Lin King (first Mandarin Chinese / Taiwanese win)\nR. Tomb of Sand (2022)                3. Arundhati Roy (first Indian woman Booker Prize winner)\nS. The God of Small Things (Booker)   4. Banu Mushtaq / Deepa Bhasthi (Kannada)\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-1, S-3",
+          "A": "P-2, Q-4, R-3, S-1",
           "B": "P-2, Q-1, R-4, S-3",
           "C": "P-4, Q-2, R-1, S-3",
-          "D": "P-2, Q-4, R-3, S-1"
+          "D": "P-2, Q-4, R-1, S-3"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-2, Q-4, R-1, S-3",
         "reason": "Taiwan Travelogue = Yang Shuang-zi / Lin King (P-2); Heart Lamp = Banu Mushtaq / Deepa Bhasthi (Q-4); Tomb of Sand = Geetanjali Shree / Daisy Rockwell (R-1); The God of Small Things = Arundhati Roy (S-3)."
       },
@@ -7574,15 +6743,7 @@
           "reason": "Literary awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 11, pp. 56–57",
-          "role": "primary_question",
-          "topic_title": "Booker & International Booker Milestones: First Mandarin/Taiwanese Win (2026), Banu Mushtaq (2025) & Geetanjali Shree (2022)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 106,
@@ -7599,14 +6760,14 @@
         "type": "Single best answer",
         "stem": "Among the 2026 Padma Awardees (131 total: 5 Vibhushan, 13 Bhushan, 113 Shri), which banker/industrialist received the Padma Bhushan while veteran actor Dharmendra and former Kerala CM V.S. Achuthanandan received the Padma Vibhushan (posthumous)?",
         "options": {
-          "A": "K.V. Kamath",
-          "B": "Uday Kotak",
+          "A": "Uday Kotak",
+          "B": "K.V. Kamath",
           "C": "Deepak Parekh",
           "D": "Nandan Nilekani"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Uday Kotak",
         "reason": "Uday Kotak (also head of GIFT City) received the Padma Bhushan in 2026, while Dharmendra and V.S. Achuthanandan received the Padma Vibhushan posthumously."
       },
@@ -7628,15 +6789,7 @@
           "reason": "General national awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 11, p. 57",
-          "role": "primary_question",
-          "topic_title": "Padma Awards 2026 Tier Mapping (Vibhushan vs Bhushan vs Shri) & Global Honours Precision"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 107,
@@ -7683,14 +6836,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 12, pp. 58–60",
-          "role": "primary_question",
-          "topic_title": "20th Asian Games 2026 (Aichi-Nagoya): India's 4th Rank, 85 Medals (21G/27S/37B) & Tie-Break Over Uzbekistan"
-        }
-      ],
       "data_tables": [
         {
           "title": "20th Asian Games 2026 (Aichi-Nagoya, Japan — 19 Sep to 4 Oct 2026)",
@@ -7763,15 +6908,7 @@
           "reason": "General sports awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 12, pp. 59–60",
-          "role": "primary_question",
-          "topic_title": "2026 Sports Appointments & BCCI Sponsorships: Smriti Mandhana, P.V. Sindhu, Manu Bhaker, Muthoot FinCorp & Apollo Tyres"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 109,
@@ -7818,14 +6955,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 12, pp. 58–59",
-          "role": "primary_question",
-          "topic_title": "20th Asian Games 2026 (Aichi-Nagoya): Top-5 Medal Table, Hangzhou 2022 Comparison & India's Historic Firsts/Doubles"
-        }
-      ],
       "data_tables": [
         {
           "title": "20th Asian Games 2026 (Aichi-Nagoya) — Top 5 Medal Table",
@@ -7914,15 +7043,7 @@
           "reason": "Good general sports awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 12, pp. 59–60; Ch 14, p. 64",
-          "role": "primary_question",
-          "topic_title": "Sports Governance & Office-Distinction Traps: IOA Athletes Commission vs IOA President, ISSF Pistol & Vijay Hazare Record"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 111,
@@ -7968,15 +7089,7 @@
           "reason": "Good general science literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 13, pp. 60–62",
-          "role": "primary_question",
-          "topic_title": "Space 2026: Voyager 1 (1 Light-Day / 25.9B km), NavIC NVS-03, Kulasekarapattinam & ISRO Statics"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 112,
@@ -8023,14 +7136,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 13, pp. 61–62 & Ch 18–19",
-          "role": "primary_question",
-          "topic_title": "North Indian Ocean Cyclone Naming (13 Countries), Project Cheetah (Botswana 2026) & One Nation One Time"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026 North Indian Ocean Cyclone Names (13-Country Panel) & Project Cheetah",
@@ -8104,14 +7209,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 14, pp. 62, 64",
-          "role": "primary_question",
-          "topic_title": "Economic Definitions (M0/M1/M3, Fiscal vs Revenue Deficit), Agricultural Revolutions & Judicial Structure (SC/NCLT/NCLAT)"
-        }
-      ],
       "data_tables": [
         {
           "title": "RBI Money Supply Aggregates & Union Deficit Formulas",
@@ -8185,14 +7282,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 13, pp. 60–62",
-          "role": "primary_question",
-          "topic_title": "ISRO Launch vs Development Trap (SDSC vs VSSC), NavIC NVS Sequence & Indian Space Pioneers"
-        }
-      ],
       "data_tables": [
         {
           "title": "ISRO Centres Distinction & Next-Gen NavIC (NVS) Series",
@@ -8236,14 +7325,14 @@
         "type": "Match the following",
         "stem": "Match each colour-coded revolution or modern economic concept from Chapter 14.1 with its exact domain:\nColumn I (Term)        Column II (Domain)\nP. White Revolution    1. Creating wealth from waste through recycling\nQ. Orange Economy      2. Milk & Operation Flood (Verghese Kurien; Amul & NDDB HQ Anand)\nR. Circular Economy    3. Meat and poultry exports\nS. Pink Revolution     4. The creative and content-creator economy\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-1, S-3",
+          "A": "P-4, Q-2, R-1, S-3",
           "B": "P-2, Q-1, R-4, S-3",
-          "C": "P-4, Q-2, R-1, S-3",
+          "C": "P-2, Q-4, R-1, S-3",
           "D": "P-2, Q-4, R-3, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-2, Q-4, R-1, S-3",
         "reason": "White Revolution = Milk / Operation Flood / Anand (P-2); Orange Economy = Creative & content-creator economy (Q-4); Circular Economy = Wealth from waste / recycling (R-1); Pink Revolution = Meat & poultry exports (S-3)."
       },
@@ -8266,14 +7355,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 13, p. 61; Ch 14, p. 62",
-          "role": "primary_question",
-          "topic_title": "Revolutions & Modern Economies (Orange/Circular/Pink/White), Anand Dairy Hub & Cheetah / Cyclone Deep Details"
-        }
-      ],
       "data_tables": [
         {
           "title": "Agricultural Revolutions & Modern Economy Terms",
@@ -8342,15 +7423,7 @@
           "reason": "Customers and interview panels frequently ask how DICGC ₹5 lakh cover works across multiple accounts."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 14, p. 64; Ch 15, p. 66",
-          "role": "primary_question",
-          "topic_title": "Currency-Issue Split (₹1 Note vs RBI), Supreme Court/NCLAT Details & Macroeconomic Definition Traps"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 117,
@@ -8397,14 +7470,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.2, pp. 76–77",
-          "role": "primary_question",
-          "topic_title": "January Important Days: National Youth Day (12 Jan), World Hindi Day (10 Jan) & International Day of Peaceful Coexistence (28 Jan)"
-        }
-      ],
       "data_tables": [
         {
           "title": "January Important Days Calendar",
@@ -8458,14 +7523,14 @@
         "type": "Match the following",
         "stem": "Match each February observance with its exact date and commemoration hook:\nColumn I (Observance)     Column II (Date & Hook)\nP. World Wetland Day      1. 28 February (Raman Effect)\nQ. World Cancer Day       2. 13 February (Sarojini Naidu)\nR. National Women's Day   3. 2 February (Ramsar Convention)\nS. National Science Day   4. 4 February\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-4, R-2, S-1",
+          "A": "P-2, Q-4, R-3, S-1",
           "B": "P-4, Q-3, R-2, S-1",
           "C": "P-3, Q-4, R-1, S-2",
-          "D": "P-2, Q-4, R-3, S-1"
+          "D": "P-3, Q-4, R-2, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-3, Q-4, R-2, S-1",
         "reason": "World Wetland Day = 2 Feb (P-3), World Cancer Day = 4 Feb (Q-4), National Women's Day = 13 Feb (R-2), National Science Day = 28 Feb (S-1)."
       },
@@ -8488,14 +7553,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.2, p. 77",
-          "role": "primary_question",
-          "topic_title": "February Important Days: World Wetland Day (2 Feb), National Women's Day (13 Feb) & National Science Day (28 Feb)"
-        }
-      ],
       "data_tables": [
         {
           "title": "February Important Days Calendar",
@@ -8574,14 +7631,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.2 & 17.5, pp. 77, 82",
-          "role": "primary_question",
-          "topic_title": "March Important Days: Women's Day (8 Mar), Happiness (20 Mar), Water (22 Mar), Shaheed Diwas (23 Mar) & Commonwealth Day"
-        }
-      ],
       "data_tables": [
         {
           "title": "March Important Days Calendar",
@@ -8655,14 +7704,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.2, pp. 77–78",
-          "role": "primary_question",
-          "topic_title": "April Important Days: World Health (7 Apr), Ambedkar Jayanti (14 Apr), Civil Services (21 Apr), Earth (22 Apr) & Panchayati Raj (24 Apr)"
-        }
-      ],
       "data_tables": [
         {
           "title": "April Important Days Calendar (11 Key Entries)",
@@ -8710,14 +7751,14 @@
         "type": "Match the following",
         "stem": "Match each May observance with its exact date:\nColumn I (Observance)         Column II (Date)\nP. World Press Freedom Day    1. 11 May\nQ. World Red Cross Day        2. 3 May\nR. National Technology Day    3. 12 May\nS. International Nurses Day   4. 8 May\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-1, S-3",
+          "A": "P-4, Q-2, R-1, S-3",
           "B": "P-2, Q-1, R-4, S-3",
-          "C": "P-4, Q-2, R-1, S-3",
+          "C": "P-2, Q-4, R-1, S-3",
           "D": "P-2, Q-4, R-3, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-2, Q-4, R-1, S-3",
         "reason": "Press Freedom Day = 3 May (P-2), Red Cross Day = 8 May (Q-4), National Technology Day = 11 May (R-1), International Nurses Day = 12 May (S-3)."
       },
@@ -8740,14 +7781,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.2 & 17.5, pp. 78, 82",
-          "role": "primary_question",
-          "topic_title": "May Important Days: Labour (1 May), Press Freedom (3 May), Red Cross (8 May), Technology (11 May), Nurses (12 May) & No Tobacco (31 May)"
-        }
-      ],
       "data_tables": [
         {
           "title": "May Important Days Calendar",
@@ -8821,14 +7854,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.2 & 17.9, pp. 78, 85",
-          "role": "primary_question",
-          "topic_title": "June Important Days: Milk (1 Jun), Environment (5 Jun), Yoga (21 Jun), Olympic (23 Jun) & Statistics Day (29 Jun)"
-        }
-      ],
       "data_tables": [
         {
           "title": "June Important Days Calendar",
@@ -8872,14 +7897,14 @@
         "type": "Single best answer",
         "stem": "Which single calendar date in India simultaneously marks National Doctors' Day (Dr B.C. Roy), Chartered Accountants (CA) Day, State Bank of India (SBI) Foundation Day, and Goods & Services Tax (GST) Day?",
         "options": {
-          "A": "1 April",
-          "B": "1 July",
+          "A": "1 July",
+          "B": "1 April",
           "C": "12 July",
           "D": "24 July"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "1 July",
         "reason": "1 July marks all four: Doctors' Day (B.C. Roy), CA Day (ICAI 1949), SBI Foundation Day (1955), and GST Day (2017)."
       },
@@ -8902,14 +7927,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.3 & 17.9, pp. 78–79, 85",
-          "role": "primary_question",
-          "topic_title": "July Important Days: The 1 July Quadruple (Doctors/CA/SBI/GST), Population (11 Jul), Hope (12 Jul), Kargil (26 Jul) & Tiger (29 Jul)"
-        }
-      ],
       "data_tables": [
         {
           "title": "July Important Days Calendar (Incl. 1 July Quadruple)",
@@ -8953,14 +7970,14 @@
         "type": "Match the following",
         "stem": "Match each August observance with its exact date:\nColumn I (Observance)          Column II (Date)\nP. National Javelin Day        1. 23 August (Chandrayaan-3, 2023)\nQ. World Lion Day              2. 7 August\nR. World Elephant Day          3. 10 August\nS. National Space Day          4. 12 August\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-3, R-4, S-1",
-          "B": "P-2, Q-4, R-3, S-1",
+          "A": "P-2, Q-4, R-3, S-1",
+          "B": "P-2, Q-3, R-4, S-1",
           "C": "P-3, Q-2, R-4, S-1",
           "D": "P-2, Q-3, R-1, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-2, Q-3, R-4, S-1",
         "reason": "Javelin Day = 7 Aug (P-2), Lion Day = 10 Aug (Q-3), Elephant Day = 12 Aug (R-4), National Space Day = 23 Aug (S-1)."
       },
@@ -8983,14 +8000,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.3 & 17.9, pp. 79, 85",
-          "role": "primary_question",
-          "topic_title": "August Important Days: Javelin (7 Aug), Lion (10 Aug), Elephant & Int'l Youth (12 Aug), Space (23 Aug), Sports (29 Aug) & Sanskrit Day"
-        }
-      ],
       "data_tables": [
         {
           "title": "August Important Days Calendar",
@@ -9064,14 +8073,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.3 & 17.9, pp. 79, 85",
-          "role": "primary_question",
-          "topic_title": "September Important Days: Teachers' (5 Sep), Engineers' & Democracy (15 Sep), Ozone (16 Sep), Peace (21 Sep), Antyodaya (25 Sep) & World Tourism (27 Sep)"
-        }
-      ],
       "data_tables": [
         {
           "title": "September Important Days Calendar",
@@ -9120,14 +8121,14 @@
         "type": "Match the following",
         "stem": "Match each October observance with its exact date or rule:\nColumn I (Observance)     Column II (Date / Rule)\nP. Indian Air Force Day   1. 16 October (FAO founding)\nQ. World Food Day         2. 1st Monday of October\nR. United Nations Day     3. 8 October\nS. World Habitat Day      4. 24 October\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-1, R-4, S-2",
-          "B": "P-3, Q-4, R-1, S-2",
+          "A": "P-3, Q-4, R-1, S-2",
+          "B": "P-3, Q-1, R-4, S-2",
           "C": "P-1, Q-3, R-4, S-2",
           "D": "P-3, Q-1, R-2, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-3, Q-1, R-4, S-2",
         "reason": "IAF Day = 8 Oct (P-3), World Food Day = 16 Oct (Q-1), UN Day = 24 Oct (R-4), World Habitat Day = 1st Monday of Oct (S-2)."
       },
@@ -9150,14 +8151,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.3, 17.5 & 17.9, pp. 79–80, 82, 86",
-          "role": "primary_question",
-          "topic_title": "October Important Days: Gandhi/Shastri (2 Oct), World Teachers' (5 Oct), IAF (8 Oct), Students' (15 Oct), Food (16 Oct), UN (24 Oct), Unity (31 Oct) & Habitat Day"
-        }
-      ],
       "data_tables": [
         {
           "title": "October Important Days Calendar",
@@ -9231,14 +8224,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.3 & 17.10, pp. 80, 86",
-          "role": "primary_question",
-          "topic_title": "November Important Days: National Education (11 Nov), National Press (16 Nov), Constitution & Milk Day (26 Nov) & Child Marriage Elimination (27 Nov)"
-        }
-      ],
       "data_tables": [
         {
           "title": "November Important Days Calendar",
@@ -9317,14 +8302,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.3 & 17.10, pp. 80, 86",
-          "role": "primary_question",
-          "topic_title": "December Important Days: AIDS (1 Dec), Navy (4 Dec), Civil Aviation (7 Dec), Human Rights & Nobel Day (10 Dec), Kisan (23 Dec) & Consumer Day (24 Dec)"
-        }
-      ],
       "data_tables": [
         {
           "title": "December Important Days Calendar",
@@ -9373,20 +8350,20 @@
         "type": "Single best answer",
         "stem": "Which combination correctly states the moving day-of-week rules for (i) Commonwealth Day, (ii) Mother's Day, and (iii) World Habitat Day respectively?",
         "options": {
-          "A": "1st Monday of March | 1st Sunday of May | 2nd Monday of October",
-          "B": "2nd Monday of March | 2nd Sunday of May | 1st Monday of October",
+          "A": "2nd Monday of March | 2nd Sunday of May | 1st Monday of October",
+          "B": "1st Monday of March | 1st Sunday of May | 2nd Monday of October",
           "C": "2nd Sunday of March | 2nd Monday of May | 1st Monday of October",
           "D": "2nd Monday of March | 1st Sunday of May | 1st Monday of October"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "2nd Monday of March | 2nd Sunday of May | 1st Monday of October",
         "reason": "Commonwealth Day = 2nd Monday of March | Mother's Day = 2nd Sunday of May | World Habitat Day = 1st Monday of October."
       },
       "detailed_explanation": "• Exam Trap (Ch 17.1): Moving days and fixed days look identical in 4-option MCQs. Memorise the exact 3 rules:\n  1. Commonwealth Day → 2nd Monday of March\n  2. Mother's Day → 2nd Sunday of May\n  3. World Habitat Day → 1st Monday of October\n• Bonus Lunar Moving Day: World Sanskrit Day → Shravana Purnima (28 August in 2026).",
       "static_gk": "World Habitat Day was established by the UN in 1985 to reflect on the state of human settlements and the basic right to adequate shelter.",
-      "economic_policy_connection": "Links with CHOGM 2026 (St John's) and urban housing/habitat missions.",
+      "economic_policy_connection": "Rule-based international observances connect directly to multilateral diplomacy such as CHOGM 2026 (St John's) and urban-development priorities under UN-Habitat and national affordable-housing missions.",
       "connected_knowledge": "Reinforces Q119 (March), Q121 (May), and Q126 (October).",
       "exam_relevance": {
         "RBI_Grade_A": {
@@ -9403,14 +8380,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.1 & 17.5, pp. 76, 82",
-          "role": "primary_question",
-          "topic_title": "Moving / Rule-Based Days Trap (Ch 17.5): Commonwealth Day, Mother's Day & World Habitat Day"
-        }
-      ],
       "data_tables": [
         {
           "title": "Rule-Based / Moving Calendar Days (No Fixed Date)",
@@ -9454,14 +8423,14 @@
         "type": "Match the following",
         "stem": "Match each Indian personality with the exact National observance marking their birth anniversary:\nColumn I (Personality)         Column II (Observance & Date)\nP. Sarojini Naidu              1. Engineers' Day (15 September)\nQ. M. Visvesvaraya             2. National Education Day (11 November)\nR. Maulana Abul Kalam Azad     3. National Women's Day (13 February)\nS. Prof. P.C. Mahalanobis      4. National Statistics Day (29 June)\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-1, R-2, S-4",
+          "A": "P-1, Q-3, R-2, S-4",
           "B": "P-3, Q-2, R-1, S-4",
-          "C": "P-1, Q-3, R-2, S-4",
+          "C": "P-3, Q-1, R-2, S-4",
           "D": "P-3, Q-1, R-4, S-2"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-3, Q-1, R-2, S-4",
         "reason": "Sarojini Naidu = 13 Feb (P-3), M. Visvesvaraya = 15 Sep (Q-1), Maulana Azad = 11 Nov (R-2), P.C. Mahalanobis = 29 Jun (S-4)."
       },
@@ -9483,15 +8452,7 @@
           "reason": "General awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.6 & 17.9, pp. 82–86",
-          "role": "primary_question",
-          "topic_title": "Seven Personality-Attached Days (Ch 17.6): Vivekananda, Sarojini Naidu, Bhagat Singh, Dhyan Chand, Radhakrishnan, Visvesvaraya & Maulana Azad"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 131,
@@ -9522,7 +8483,7 @@
       "detailed_explanation": "Complete Ch 17.7 Flagged / New Days Table (all 8 entries):\n• 28 Jan — International Day of Peaceful Coexistence\n• 21 Apr — International Day of Women in Industry\n• 22 Apr — International Day of Planet Greening\n• 4 Jul — International Cooperation Day\n• 12 Jul — International Day of Hope\n• 27 Jul — CRPF Foundation Day\n• Shravana Purnima (28 Aug 2026) — World Sanskrit Day\n• 27 Nov — International Day for the Elimination of Child, Early & Forced Marriage.\nNote: This completes the 15-question Important Days cap while preserving 100% of all 89 Static Calendar entries + 6 Sec 17.9 entries across T14!",
       "static_gk": "The UN General Assembly regularly proclaims new International Days by resolution to draw attention to emerging social, peace, and gender priorities.",
       "economic_policy_connection": "Women in Industry (21 Apr) and eliminating child marriage (27 Nov) align with SDG 5 (Gender Equality) and SDG 9 (Industry).",
-      "connected_knowledge": "Completes the 15-question Important Days cluster (Q117–Q131).",
+      "connected_knowledge": "Rounds off the 15-question Important Days cluster alongside Q117–Q130, folding all 89 calendar entries across the revision compendium.",
       "exam_relevance": {
         "RBI_Grade_A": {
           "importance": "Medium",
@@ -9537,15 +8498,7 @@
           "reason": "Current international observance awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.7, pp. 83–84",
-          "role": "primary_question",
-          "topic_title": "Newly Listed / Flagged UN Days (Ch 17.7): Peaceful Coexistence (28 Jan), Women in Industry (21 Apr), Hope (12 Jul) & Child Marriage Elimination (27 Nov)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 132,
@@ -9592,14 +8545,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 19, pp. 94–96",
-          "role": "primary_question",
-          "topic_title": "Equator (11 Land / 13 Waters, Congo River >220m, Lake Victoria), Prime Meridian (8 Countries) & Point Nemo (2,688 km)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Earth Lines, River Crossings & Point Nemo",
@@ -9643,14 +8588,14 @@
         "type": "Match the following",
         "stem": "Match each North-Eastern state with its exact festival group (frequently confused in banking exams):\nColumn I (State)    Column II (Festivals)\nP. Manipur          1. Wangala, Nongkrem, Behdienkhlam\nQ. Mizoram          2. Hornbill ('Festival of Festivals'), Moatsu\nR. Meghalaya        3. Lai Haraoba, Sangai, Ningol Chakouba, Yaoshang\nS. Nagaland         4. Chapchar Kut, Mim Kut, Pawl Kut, Thal Kut\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-4, R-1, S-2",
-          "B": "P-4, Q-3, R-1, S-2",
+          "A": "P-4, Q-3, R-1, S-2",
+          "B": "P-3, Q-4, R-1, S-2",
           "C": "P-3, Q-1, R-4, S-2",
           "D": "P-1, Q-4, R-3, S-2"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-3, Q-4, R-1, S-2",
         "reason": "Manipur = Lai Haraoba/Sangai/Ningol Chakouba/Yaoshang (P-3), Mizoram = 4 Kuts (Q-4), Meghalaya = Wangala/Nongkrem/Behdienkhlam (R-1), Nagaland = Hornbill/Moatsu (S-2)."
       },
@@ -9673,14 +8618,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 17.8, pp. 84–85",
-          "role": "primary_question",
-          "topic_title": "North-East & State Festivals Trap (Ch 17.8): Manipur, Mizoram (4 Kuts), Meghalaya, Nagaland, Odisha, Telangana & MP"
-        }
-      ],
       "data_tables": [
         {
           "title": "Easy-to-Confuse Indian State Festivals",
@@ -9741,7 +8678,7 @@
       },
       "detailed_explanation": "• Report-Publisher Trap (Statement 3): IMF → World Economic Outlook (WEO) & GFSR | World Bank → Global Economic Prospects (GEP) & World Development Report.\n• Bank Tie-Ups: BoB + Mizuho Bank | PNB + Indian Army & Bhashini.\n• Regulators & EPFO: SEBI 11th Chair = Tuhin Kanta Pandey | PFRDA = Sivasubramanian Ramann | EPFO wage ceiling ₹15,000 → ₹25,000 from 17 Sep 2026.\n• IST Custodian: CSIR-NPL (New Delhi) maintains IST, backed by Legal Metrology (IST) Rules 2026 and RRSL Bengaluru rubidium atomic clock.",
       "static_gk": "Both IMF and World Bank (IBRD) were founded at the 1944 Bretton Woods Conference and are headquartered in Washington, D.C.",
-      "economic_policy_connection": "PNB's Bhashini integration enables vernacular voice/text banking across 23 Indian languages.",
+      "economic_policy_connection": "PNB's Bhashini integration enables vernacular voice and text banking across 23 Indian languages, lowering linguistic barriers to rural digital adoption while BoB–Mizuho deepens India–Japan corporate trade finance.",
       "connected_knowledge": "Links with Q51 (Who's Who), Q73 (EPFO & Bhashini), Q112 (One Nation One Time), and Q139 (IMF WEO vintages).",
       "exam_relevance": {
         "RBI_Grade_A": {
@@ -9757,15 +8694,7 @@
           "reason": "Shows awareness of PSB international tie-ups and vernacular fintech."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 18, pp. 87–91",
-          "role": "primary_question",
-          "topic_title": "Expanded Organisations & Bank Tie-Ups (Ch 18): BoB–Mizuho, PNB–Army/Bhashini, IMF WEO, World Bank GEP & CSIR-NPL"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 135,
@@ -9812,14 +8741,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 19, pp. 91–94",
-          "role": "primary_question",
-          "topic_title": "Earth Coordinates, Tropic of Cancer (8 States + Mahi River Twice) & IST 82°30'E (5 States + IST Rules 2026)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Tropic of Cancer (8 States) vs IST 82°30′E (5 States)",
@@ -9884,15 +8805,7 @@
           "reason": "General aptitude."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 19, pp. 96–98",
-          "role": "primary_question",
-          "topic_title": "Worked Longitude & Time Zone Calculation (15°/hr, 4 min/deg, IST 82°30'E & IDL 180°)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 137,
@@ -9939,14 +8852,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 20–21, pp. 98–112",
-          "role": "primary_question",
-          "topic_title": "Physical & World Geography (Ch 20): Mig La Pass (19,400 ft), Straits/Canals, ENSO, Ring of Fire & Regional Blocs Trap"
-        }
-      ],
       "data_tables": [
         {
           "title": "World Regional Blocs Precision Distinctions",
@@ -9990,14 +8895,14 @@
         "type": "Match the following",
         "stem": "Match each strategic maritime passage with the exact pair of water bodies it connects (beware the Hormuz vs Bab-el-Mandeb trap!):\nColumn I (Maritime Passage)   Column II (Water Bodies Connected)\nP. Strait of Hormuz           1. Red Sea and Gulf of Aden ('Gate of Tears')\nQ. Bab-el-Mandeb              2. Atlantic Ocean and Mediterranean Sea\nR. Strait of Gibraltar        3. Persian Gulf and Gulf of Oman\nS. English Channel            4. Atlantic Ocean and North Sea (Great Britain / France)\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-1, R-2, S-4",
+          "A": "P-3, Q-2, R-1, S-4",
           "B": "P-1, Q-3, R-2, S-4",
-          "C": "P-3, Q-2, R-1, S-4",
+          "C": "P-3, Q-1, R-2, S-4",
           "D": "P-3, Q-1, R-4, S-2"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-3, Q-1, R-2, S-4",
         "reason": "Hormuz = Persian Gulf–Gulf of Oman (P-3); Bab-el-Mandeb = Red Sea–Gulf of Aden (Q-1); Gibraltar = Atlantic–Mediterranean (R-2); English Channel = Atlantic–North Sea (S-4)."
       },
@@ -10020,14 +8925,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 20, pp. 100–101; Ch 21, pp. 106–107",
-          "role": "primary_question",
-          "topic_title": "Global Straits, Canals & Channels Swap Trap (Ch 20.2 & 21.1): Hormuz, Bab-el-Mandeb, Gibraltar, Malacca, Bering & Palk"
-        }
-      ],
       "data_tables": [
         {
           "title": "Global Straits & Maritime Chokepoints Swap-Proof Grid",
@@ -10105,15 +9002,7 @@
           "reason": "Useful global macro and geography literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "RRB_PO_Mains_2026_GA_Revision_Book_Corrected.pdf",
-          "source_question_no": "Ch 18, p. 88; Ch 20, pp. 99, 102, 104–105",
-          "role": "primary_question",
-          "topic_title": "Ch 18–21 Compendium Traps: IMF WEO Vintages, RBI Annual Reports, Ramsar 100–103, Punjab Wetlands & Continent/Ocean Order"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 140,
@@ -10130,14 +9019,14 @@
         "type": "Single best answer",
         "stem": "Which Indus Valley Civilisation site in Gujarat is famous for its ancient tidal dockyard, while Rakhigarhi (in the news in June 2026 for its ancient DNA handover) is located in Haryana?",
         "options": {
-          "A": "Kalibangan",
-          "B": "Lothal",
+          "A": "Lothal",
+          "B": "Kalibangan",
           "C": "Chanhudaro",
           "D": "Banawali"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Lothal",
         "reason": "Lothal (Gujarat) is the famous Harappan dockyard site (and today hosts the National Maritime Heritage Complex / Sagarmala 2.0 Maritime Research Institute)."
       },
@@ -10159,15 +9048,7 @@
           "reason": "General cultural heritage awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 1–2",
-          "role": "primary_question",
-          "topic_title": "Archaeological Survey of India (ASI 1861), Prehistory & Indus Valley Civilisation (Rakhigarhi & Lothal)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 141,
@@ -10184,20 +9065,20 @@
         "type": "Single best answer",
         "stem": "Which of the four Vedas is the oldest and contains the Gayatri Mantra, while Samaveda is primarily associated with musical chants?",
         "options": {
-          "A": "Yajurveda",
+          "A": "Rigveda",
           "B": "Atharvaveda",
-          "C": "Rigveda",
+          "C": "Yajurveda",
           "D": "Upaveda"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Rigveda",
         "reason": "The Rigveda (1,028 hymns across 10 Mandalas) is the oldest Veda and contains the Gayatri Mantra (in Mandala 3, composed by Vishwamitra)."
       },
       "detailed_explanation": "• Four Vedas (p. 3): Rigveda (1,028 hymns, oldest, Gayatri Mantra) | Samaveda (melodies/chants — origin of Indian classical music) | Yajurveda (prose & verse ritual formulas) | Atharvaveda (everyday life, healing, spells).\n• Early vs Later Vedic: Early (1500–1000 BCE, Sapta Sindhu, pastoral, cattle wealth, Indra/Agni/Varuna, Sabha & Samiti) → Later (1000–600 BCE, iron use, Kuru–Panchala, Prajapati/Vishnu/Rudra, Upanishads/Vedanta).\n• 2026 News Trigger: UNESCO MOWCAP (Nov 2026) inscribed Indian manuscripts of the Mahabharata, Kautilya's Arthashastra, and Kalhana's Rajatarangini.",
-      "static_gk": "'Satyameva Jayate' (India's national motto) is taken from the Mundaka Upanishad.",
-      "economic_policy_connection": "UNESCO MOWCAP recognition boosts India's National Manuscript Survey and cultural diplomacy.",
+      "static_gk": "India's national motto 'Satyameva Jayate' (Truth Alone Triumphs) is taken from the Mundaka Upanishad, part of the Atharvaveda's philosophical Vedanta tradition.",
+      "economic_policy_connection": "UNESCO MOWCAP documentary-heritage recognition strengthens India's National Mission for Manuscripts, archival preservation, and cultural soft-power diplomacy across Asia-Pacific.",
       "connected_knowledge": "Links with Q152 (Mundaka Upanishad & MOWCAP) and Q154 (Kautilya's Arthashastra).",
       "exam_relevance": {
         "RBI_Grade_A": {
@@ -10214,14 +9095,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 3",
-          "role": "primary_question",
-          "topic_title": "Vedic Age (Four Vedas & Early vs Later Vedic) & UNESCO MOWCAP Nov 2026 Inscriptions"
-        }
-      ],
       "data_tables": [
         {
           "title": "Four Vedas & Early vs Later Vedic Shift",
@@ -10261,14 +9134,14 @@
         "type": "Single best answer",
         "stem": "At which site — inscribed as India's 45th UNESCO World Heritage Site in July 2026 — did Gautama Buddha deliver his first sermon (Dharmachakra Pravartana)?",
         "options": {
-          "A": "Bodh Gaya",
+          "A": "Sarnath",
           "B": "Lumbini",
-          "C": "Sarnath",
+          "C": "Bodh Gaya",
           "D": "Kushinagar"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Sarnath",
         "reason": "Gautama Buddha delivered his first sermon at Sarnath (near Varanasi, UP), which became India's 45th UNESCO WHS on 25 July 2026."
       },
@@ -10290,15 +9163,7 @@
           "reason": "General cultural heritage awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 4–5",
-          "role": "primary_question",
-          "topic_title": "Mahajanapadas, Magadha, Buddhism & Jainism (4 Buddhist Councils, Sarnath 45th WHS & Sirpur)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 143,
@@ -10315,20 +9180,20 @@
         "type": "Single best answer",
         "stem": "Which Gupta ruler founded Nalanda University, while Samudragupta's conquests are famously recorded in Harisena's Allahabad Pillar Inscription (Prayag Prashasti)?",
         "options": {
-          "A": "Chandragupta I",
+          "A": "Kumaragupta I",
           "B": "Chandragupta II (Vikramaditya)",
-          "C": "Kumaragupta I",
+          "C": "Chandragupta I",
           "D": "Skandagupta"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Kumaragupta I",
         "reason": "Kumaragupta I founded the famous Nalanda Mahavihara (University) in Bihar during the 5th century CE."
       },
       "detailed_explanation": "• Mauryan Empire (p. 6): Chandragupta Maurya (defeated Dhana Nanda & Seleucus Nicator) | Bindusara | Ashoka (Kalinga War 261 BCE, Major Rock Edict XIII, Dhamma Mahamattas, Sanchi Stupa, James Prinsep 1837 deciphered Brahmi) | Kautilya's Arthashastra | Megasthenes' Indica | 2026 News: Vaishya Tekri (Ujjain).\n• Gupta Empire (p. 7): 5 key rulers — Chandragupta I (Maharajadhiraja), Samudragupta (Prayag Prashasti by Harisena), Chandragupta II Vikramaditya (Navaratnas incl. Kalidasa & Varahamihira; Fa-Hien visited; rust-resistant Mehrauli Iron Pillar), Kumaragupta I (Nalanda University), Skandagupta (defeated Hunas). Aryabhata wrote Aryabhatiya.",
       "static_gk": "James Prinsep deciphered Ashoka's Brahmi script in 1837; Fa-Hien visited under Chandragupta II, while Hiuen Tsang (Xuanzang) visited later under Harshavardhana.",
-      "economic_policy_connection": "Arthashastra remains a foundational text on statecraft, taxation, and public finance.",
+      "economic_policy_connection": "Kautilya's Arthashastra remains a foundational classical treatise on statecraft, taxation, treasury administration, trade regulation, and public finance frequently referenced in Indian economic policy.",
       "connected_knowledge": "Links with Q154 (Ashoka Rock Edict XIII & Arthashastra) and Q155 (Fa-Hien & Gupta science).",
       "exam_relevance": {
         "RBI_Grade_A": {
@@ -10344,15 +9209,7 @@
           "reason": "General historical awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 6–7",
-          "role": "primary_question",
-          "topic_title": "Mauryan Empire (Chandragupta, Kautilya, Ashoka Edicts & Vaishya Tekri) & Gupta Golden Age"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 144,
@@ -10369,14 +9226,14 @@
         "type": "Single best answer",
         "stem": "The Brihadeeswarar Temple at Thanjavur (a UNESCO World Heritage Site) and the Uttaramerur village self-government inscriptions are celebrated achievements of which South Indian dynasty?",
         "options": {
-          "A": "Pallavas",
-          "B": "Cholas",
+          "A": "Cholas",
+          "B": "Pallavas",
           "C": "Satavahanas",
           "D": "Rashtrakutas"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Cholas",
         "reason": "Rajaraja Chola I built the Brihadeeswarar Temple at Thanjavur, and the Cholas are renowned for the Uttaramerur inscriptions detailing village assemblies (Sabha/Ur)."
       },
@@ -10398,15 +9255,7 @@
           "reason": "Cultural awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 8",
-          "role": "primary_question",
-          "topic_title": "South Indian History (Sangam, Pallavas, Cholas, Keeladi XI & Pratyagam Dec 2026)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 145,
@@ -10423,20 +9272,20 @@
         "type": "Single best answer",
         "stem": "Which medieval ruler introduced the standard silver coin called 'Rupiya', rebuilt the Grand Trunk Road (Sadak-e-Azam), and is associated with Purana Qila in Delhi?",
         "options": {
-          "A": "Alauddin Khalji",
-          "B": "Sher Shah Suri",
+          "A": "Sher Shah Suri",
+          "B": "Alauddin Khalji",
           "C": "Muhammad bin Tughlaq",
           "D": "Shah Jahan"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Sher Shah Suri",
         "reason": "Sher Shah Suri (1540–1545) introduced the silver 'Rupiya' (precursor to the modern Rupee), built/extended the Grand Trunk Road, and built structures at Purana Qila."
       },
       "detailed_explanation": "• 5 Delhi Sultanate Dynasties (1206–1526, p. 9): Slave (1206–90) → Khalji (1290–1320) → Tughlaq (1320–1414) → Sayyid (1414–51) → Lodi (1451–1526). 2026 News: Heritage PPP Policy (9 Dec 2026, 144→500 monuments).\n• Mughals & Sher Shah (p. 10): Babur (1st Panipat 1526) | Humayun | Sher Shah Suri (Rupiya, GT Road, Patta/Qabuliyat, Purana Qila) | Akbar (2nd Panipat 1556, Mansabdari system, Todar Mal's land revenue, Ibadat Khana, Sulh-i-Kul) | Jahangir (painting, Sir Thomas Roe) | Shah Jahan (Taj Mahal, Jama Masjid, Red Fort) | Aurangzeb.",
       "static_gk": "The Three Battles of Panipat: 1st (1526 — Babur vs Ibrahim Lodi), 2nd (1556 — Akbar vs Hemu), 3rd (1761 — Ahmad Shah Abdali vs Marathas).",
-      "economic_policy_connection": "Sher Shah's silver Rupiya (178 grains) standardised Indian currency for centuries.",
+      "economic_policy_connection": "Sher Shah Suri's standardised 178-grain silver Rupiya unified North Indian monetary exchange, laying the fiscal and currency foundation inherited by the Mughals and modern Indian Rupee.",
       "connected_knowledge": "Links with Q85 (Heritage PPP Policy 9 Dec 2026) and Q157–Q158 (Sultanate & Mughal administration).",
       "exam_relevance": {
         "RBI_Grade_A": {
@@ -10453,14 +9302,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 9–10",
-          "role": "primary_question",
-          "topic_title": "Delhi Sultanate (5 Dynasties, Heritage PPP 9 Dec 2026) & Mughal Empire / Sher Shah Suri"
-        }
-      ],
       "data_tables": [
         {
           "title": "Five Dynasties of the Delhi Sultanate (1206–1526 CE)",
@@ -10509,20 +9350,20 @@
         "type": "Single best answer",
         "stem": "In Chhatrapati Shivaji Maharaj's administration, what was the council of eight ministers headed by the Peshwa (Prime Minister) called?",
         "options": {
-          "A": "Navaratnas",
-          "B": "Ashtapradhan",
+          "A": "Ashtapradhan",
+          "B": "Navaratnas",
           "C": "Ashtadiggajas",
           "D": "Diwan-i-Arz"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Ashtapradhan",
         "reason": "Shivaji's council of eight ministers was called Ashtapradhan (Navaratnas = Chandragupta II/Akbar; Ashtadiggajas = Krishnadevaraya's 8 Telugu poets)."
       },
       "detailed_explanation": "• Bhakti & Sufi (p. 11): Nirguna (Kabir, Guru Nanak) vs Saguna (Tulsidas, Mirabai, Chaitanya); South India: Alvars (Vaishnava) & Nayanars (Shaiva); Shankaracharya (Advaita), Ramanuja (Vishishtadvaita), Madhvacharya (Dvaita). Sufi Silsilas: Chishti (Ajmer/Delhi) & Suhrawardi (Multan).\n• Regional Kingdoms & Marathas (p. 12): Vijayanagara (1336, Krishnadevaraya — Ashtadiggajas, Hampi) | Marathas (Shivaji, 1674 Raigad, Ashtapradhan, Chauth & Sardeshmukhi) | UNESCO WHS chronology: 44th = Maratha Military Landscapes (July 2025) → 45th = Sarnath (July 2026).",
       "static_gk": "Guru Nanak Dev founded Sikhism; the Guru Granth Sahib includes hymns of Bhakti and Sufi saints like Kabir, Ravidas, and Baba Farid.",
-      "economic_policy_connection": "Vijayanagara's Hampi and Maratha hill forts form major heritage tourism corridors.",
+      "economic_policy_connection": "Vijayanagara's UNESCO site at Hampi and the Maratha Military Landscapes hill forts anchor regional heritage-tourism corridors, hospitality employment, and state cultural revenues.",
       "connected_knowledge": "Links with Q142 (Sarnath 45th WHS vs Maratha Military Landscapes 44th WHS) and Q159 (Bhakti–Sufi & 18th-c. kingdoms).",
       "exam_relevance": {
         "RBI_Grade_A": {
@@ -10538,15 +9379,7 @@
           "reason": "Cultural awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 11–12",
-          "role": "primary_question",
-          "topic_title": "Bhakti & Sufi Movements (Saguna/Nirguna, Silsilas) & Regional Kingdoms / Marathas (Ashtapradhan & 44th WHS)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 147,
@@ -10563,14 +9396,14 @@
         "type": "Single best answer",
         "stem": "Who founded the Brahmo Samaj in 1828 and played a decisive role in the abolition of Sati in 1829, while 'Vande Mataram' (marking 150 years in 2026) was composed by Bankim Chandra Chattopadhyay?",
         "options": {
-          "A": "Swami Dayananda Saraswati",
-          "B": "Raja Ram Mohan Roy",
+          "A": "Raja Ram Mohan Roy",
+          "B": "Swami Dayananda Saraswati",
           "C": "Jyotirao Phule",
           "D": "Ishwar Chandra Vidyasagar"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Raja Ram Mohan Roy",
         "reason": "Raja Ram Mohan Roy founded the Brahmo Samaj (1828) and campaigned for the Bengal Sati Regulation (1829) under Lord William Bentinck."
       },
@@ -10592,15 +9425,7 @@
           "reason": "Basic national history."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 13",
-          "role": "primary_question",
-          "topic_title": "Modern Indian History, Social Reformers & Freedom Struggle (150 Years of Vande Mataram — 15 Aug 2026)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 148,
@@ -10617,14 +9442,14 @@
         "type": "Single best answer",
         "stem": "The ancient Mesopotamian civilisation — known for cuneiform writing and the Code of Hammurabi — developed between which two rivers?",
         "options": {
-          "A": "Nile and Congo",
-          "B": "Tigris and Euphrates",
+          "A": "Tigris and Euphrates",
+          "B": "Nile and Congo",
           "C": "Huang He and Yangtze",
           "D": "Danube and Rhine"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Tigris and Euphrates",
         "reason": "Mesopotamia ('land between rivers', modern Iraq) flourished between the Tigris and Euphrates rivers."
       },
@@ -10646,15 +9471,7 @@
           "reason": "General knowledge."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 14–15",
-          "role": "primary_question",
-          "topic_title": "Ancient World Civilisations (Egypt, Mesopotamia, China, Greece, Rome) & 2026 Archaeological Finds"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 149,
@@ -10671,14 +9488,14 @@
         "type": "Single best answer",
         "stem": "Which 1944 international conference established both the International Monetary Fund (IMF) and the International Bank for Reconstruction and Development (World Bank)?",
         "options": {
-          "A": "Treaty of Versailles",
-          "B": "Bretton Woods Conference",
+          "A": "Bretton Woods Conference",
+          "B": "Treaty of Versailles",
           "C": "Yalta Conference",
           "D": "Kyoto Conference"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "Bretton Woods Conference",
         "reason": "The Bretton Woods Conference (New Hampshire, USA, July 1944) created the IMF and the World Bank ('Bretton Woods Twins')."
       },
@@ -10700,15 +9517,7 @@
           "reason": "Useful historical background on IMF/World Bank."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 16",
-          "role": "primary_question",
-          "topic_title": "Modern World Developments (1400–2026): Renaissance, Industrial Revolution, Bretton Woods (1944) & UN 2026"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 150,
@@ -10725,14 +9534,14 @@
         "type": "Single best answer",
         "stem": "Who deciphered the ancient Indian Brahmi and Kharosthi scripts in 1837, unlocking the inscriptions of Emperor Ashoka?",
         "options": {
-          "A": "Alexander Cunningham",
-          "B": "James Prinsep",
+          "A": "James Prinsep",
+          "B": "Alexander Cunningham",
           "C": "Sir John Marshall",
           "D": "Mortimer Wheeler"
         }
       },
       "correct_answer": {
-        "option": "B",
+        "option": "A",
         "answer_text": "James Prinsep",
         "reason": "James Prinsep deciphered the Brahmi and Kharosthi scripts in 1837; Alexander Cunningham founded the Archaeological Survey of India (ASI) in 1861."
       },
@@ -10754,15 +9563,7 @@
           "reason": "General heritage awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 1",
-          "role": "primary_question",
-          "topic_title": "Ancient Indian Sources, Decipherment of Brahmi/Kharosthi & Prehistoric Ages (p. 1)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 151,
@@ -10791,7 +9592,7 @@
         "reason": "Mohenjo-daro (Sindh, Pakistan; excavated by R.D. Banerji in 1922) is famous for the Great Bath, Great Granary, bronze Dancing Girl, bearded priest, and Pashupati seal."
       },
       "detailed_explanation": "• Site-to-Discovery Quick Recall (p. 2):\n  - Harappa (Ravi, D.R. Sahni 1921): Six granaries in two rows, H-cemetery.\n  - Mohenjo-daro (Indus, R.D. Banerji 1922): Great Bath, Great Granary, bronze Dancing Girl, Pashupati seal.\n  - Rakhigarhi (Haryana, Amarendra Nath/ASI): Largest IVC site (~550 ha); Jun 2026 skeletal remains from Mound No. 7 handed to AnSI Kolkata for aDNA study (highest-funded active ASI dig at ₹2.16 cr).\n  - Dholavira (Gujarat): 3-part city, reservoirs, 10-sign board, UNESCO WHS 2021.\n  - Kalibangan (Rajasthan): Ploughed field, fire altars, no covered drainage.\n  - Chanhudaro (Sindh): ONLY major city without a citadel; bead-making & lipstick.\n  - Banawali (Haryana): Terracotta plough | Surkotada (Gujarat): Reported horse bones.\n• Town Planning: Grid streets, uniform 1:2:4 baked bricks, covered drains, steatite seals, boustrophedon pictographic script, NO iron (copper/bronze only).",
-      "static_gk": "Mesopotamian cuneiform records refer to the Indus Valley region as 'Meluhha'.",
+      "static_gk": "Ancient Mesopotamian cuneiform trade records refer to the Indus Valley Civilisation region as 'Meluhha', reflecting active maritime commerce via Lothal and Persian Gulf ports.",
       "economic_policy_connection": "Standardised Harappan weights and brick ratios (1:2:4) illustrate one of the earliest regulated trade economies in history.",
       "connected_knowledge": "Complements Q140 (Lothal dockyard & Rakhigarhi).",
       "exam_relevance": {
@@ -10808,15 +9609,7 @@
           "reason": "General heritage awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 2",
-          "role": "primary_question",
-          "topic_title": "Indus Valley Civilisation: Mohenjo-daro, Harappa, Kalibangan, Chanhudaro & Urban Features (p. 2)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 152,
@@ -10862,15 +9655,7 @@
           "reason": "Standard Indian heritage knowledge."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 3",
-          "role": "primary_question",
-          "topic_title": "Vedic Age Shift (Early vs Later), Upanishads & Nov 2026 UNESCO MOWCAP Inscriptions (p. 3)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 153,
@@ -10887,14 +9672,14 @@
         "type": "Match the following",
         "stem": "Match the Four Buddhist Councils with their respective royal patrons:\nColumn I (Buddhist Council & Venue)   Column II (Royal Patron)\nP. 1st Council (483 BCE, Rajagriha)   1. Ashoka\nQ. 2nd Council (383 BCE, Vaishali)    2. Kanishka\nR. 3rd Council (250 BCE, Pataliputra) 3. Ajatashatru\nS. 4th Council (72 CE, Kashmir)       4. Kalashoka\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-4, R-1, S-2",
+          "A": "P-3, Q-1, R-4, S-2",
           "B": "P-4, Q-3, R-1, S-2",
-          "C": "P-3, Q-1, R-4, S-2",
+          "C": "P-3, Q-4, R-1, S-2",
           "D": "P-3, Q-4, R-2, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-3, Q-4, R-1, S-2",
         "reason": "1st Council = Ajatashatru (P-3); 2nd = Kalashoka (Q-4); 3rd = Ashoka (R-1); 4th = Kanishka (S-2)."
       },
@@ -10917,14 +9702,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 4–5",
-          "role": "primary_question",
-          "topic_title": "16 Mahajanapadas, Magadha's Rise, Jainism vs Buddhism & Four Buddhist Councils (pp. 4–5)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Four Buddhist Councils Master Table",
@@ -10978,14 +9755,14 @@
         "type": "Single best answer",
         "stem": "Which of Emperor Ashoka's Major Rock Edicts explicitly describes the devastation of the Kalinga War (261 BCE) and his turn toward Dhamma?",
         "options": {
-          "A": "Major Rock Edict I",
+          "A": "Major Rock Edict XIII",
           "B": "Major Rock Edict VII",
-          "C": "Major Rock Edict XIII",
+          "C": "Major Rock Edict I",
           "D": "Major Rock Edict XIV"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Major Rock Edict XIII",
         "reason": "Major Rock Edict XIII describes the Kalinga War (261 BCE) and Ashoka's transformation from Bherighosha (war) to Dhammaghosha (Dhamma)."
       },
@@ -11007,15 +9784,7 @@
           "reason": "Standard civic & historical literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 6",
-          "role": "primary_question",
-          "topic_title": "Mauryan Empire: Ashoka's Major Rock Edict XIII, National Emblem & Kautilya's Arthashastra (p. 6)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 155,
@@ -11032,14 +9801,14 @@
         "type": "Single best answer",
         "stem": "During the reign of which Gupta ruler — who adopted the title 'Vikramaditya' and patronised the Navaratnas including Kalidasa — did the Chinese Buddhist pilgrim Fa-Hien visit India?",
         "options": {
-          "A": "Chandragupta I",
+          "A": "Chandragupta II",
           "B": "Samudragupta",
-          "C": "Chandragupta II",
+          "C": "Chandragupta I",
           "D": "Skandagupta"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Chandragupta II",
         "reason": "Chinese pilgrim Fa-Hien visited India during the reign of Chandragupta II (Vikramaditya), whose court also featured the Navaratnas."
       },
@@ -11061,15 +9830,7 @@
           "reason": "General heritage knowledge."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 7",
-          "role": "primary_question",
-          "topic_title": "Gupta Classical Age: Aryabhata, Navaratnas, Fa-Hien & Mehrauli Iron Pillar (p. 7)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 156,
@@ -11115,15 +9876,7 @@
           "reason": "Heritage awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 8",
-          "role": "primary_question",
-          "topic_title": "South Indian Dynasties: Sangam Epics, Pallava Architecture & 2026 Keeladi / Chola Repatriations (p. 8)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 157,
@@ -11169,15 +9922,7 @@
           "reason": "General history awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 9",
-          "role": "primary_question",
-          "topic_title": "Delhi Sultanate (1206–1526): Five Dynasties, Reforms & Parallel Deccan Kingdoms (p. 9)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 158,
@@ -11223,15 +9968,7 @@
           "reason": "General history awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 10",
-          "role": "primary_question",
-          "topic_title": "Mughal Empire: Akbar's Mansabdari & Zabt Systems, Key Monuments & Rajatarangini UNESCO Milestone (p. 10)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 159,
@@ -11277,15 +10014,7 @@
           "reason": "General Indian heritage."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 11–12",
-          "role": "primary_question",
-          "topic_title": "Bhakti & Sufi Movements and 18th-Century Regional Kingdoms (pp. 11–12)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 160,
@@ -11332,14 +10061,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 13",
-          "role": "primary_question",
-          "topic_title": "British Land-Revenue Systems, Revolt of 1857 & Indian Freedom Struggle Milestones (p. 13)"
-        }
-      ],
       "data_tables": [
         {
           "title": "British Land-Revenue Systems & 1857 Revolt Centres",
@@ -11408,15 +10129,7 @@
           "reason": "General historical literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 14–16",
-          "role": "primary_question",
-          "topic_title": "Ancient & Modern World History: China's 4 Inventions, Greek–Roman Legacy, French Revolution & 2026 Finds (pp. 14–16)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 162,
@@ -11445,7 +10158,7 @@
         "reason": "Directive Principles of State Policy (DPSP, Part IV) were borrowed from the Constitution of Ireland."
       },
       "detailed_explanation": "• Constituent Assembly Facts (p. 17): First meeting 9 Dec 1946 | President: Dr Rajendra Prasad | Drafting Committee Chair: Dr B.R. Ambedkar | Adopted: 26 Nov 1949 (Constitution Day) | Enforced: 26 Jan 1950.\n• Borrowed Features Grid: UK (Parliamentary govt, single citizenship, writs) | USA (Fundamental Rights, Judicial Review, impeachment) | Ireland (DPSP) | Canada (Strong-Centre Federation) | Australia (Concurrent List) | USSR (Fundamental Duties) | South Africa (Amendment Art. 368) | France (Republic, Liberty/Equality/Fraternity).",
-      "static_gk": "India's Constitution is the world's longest written constitution.",
+      "static_gk": "Adopted on 26 November 1949 and enforced on 26 January 1950, India's Constitution is the world's longest written constitution of any sovereign nation.",
       "economic_policy_connection": "DPSP (Part IV) guides welfare schemes such as NSAP (Art. 41) and Panchayati Raj (Art. 40).",
       "connected_knowledge": "Links with Q127 (26 Nov Constitution Day) and Q170 (Objective Resolution & Constituent Assembly).",
       "exam_relevance": {
@@ -11463,14 +10176,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 17",
-          "role": "primary_question",
-          "topic_title": "Making of the Indian Constitution, Drafting Committee & Borrowed Features"
-        }
-      ],
       "data_tables": [
         {
           "title": "Making of the Indian Constitution — Milestones & Borrowed Features",
@@ -11539,15 +10244,7 @@
           "reason": "Foundational constitutional awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 18",
-          "role": "primary_question",
-          "topic_title": "Preamble, Fundamental Rights, Duties (42nd/44th/86th Amdts), Basic Structure & Harish Rana (Mar 2026)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 164,
@@ -11593,15 +10290,7 @@
           "reason": "Baseline civic awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 19–20",
-          "role": "primary_question",
-          "topic_title": "Union Executive (President, 15th VP C.P. Radhakrishnan, PM & AG) & Parliament (132nd Amdt Bill Dec 2026)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 165,
@@ -11618,14 +10307,14 @@
         "type": "Single best answer",
         "stem": "Which constitutional writ literally means 'to have the body of' and is issued by a court to protect a person from unlawful detention?",
         "options": {
-          "A": "Mandamus",
+          "A": "Habeas Corpus",
           "B": "Quo Warranto",
-          "C": "Habeas Corpus",
+          "C": "Mandamus",
           "D": "Certiorari"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Habeas Corpus",
         "reason": "Habeas Corpus ('to have the body of') commands the detaining authority to produce a detained person before the court to verify legality of detention."
       },
@@ -11648,14 +10337,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 21",
-          "role": "primary_question",
-          "topic_title": "Indian Judiciary: 53rd CJI Justice Surya Kant, SC Strength Raised to 38 (22 Dec 2026) & 5 Constitutional Writs"
-        }
-      ],
       "data_tables": [
         {
           "title": "Five Constitutional Writs (Art. 32 SC / Art. 226 HC) & 2026 SC Strength",
@@ -11728,15 +10409,7 @@
           "reason": "Expected awareness of Indian states and Chief Ministers."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 22–23",
-          "role": "primary_question",
-          "topic_title": "Federalism, 12 Schedules, Kerala Renamed 'Keralam' (25 Aug 2026) & May 2026 State Elections"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 167,
@@ -11753,14 +10426,14 @@
         "type": "Single best answer",
         "stem": "Which pair of Constitutional Amendments granted constitutional status to Panchayati Raj Institutions (11th Schedule) and Urban Local Bodies / Municipalities (12th Schedule) respectively?",
         "options": {
-          "A": "42nd and 44th Amendments",
+          "A": "73rd and 74th Amendments",
           "B": "61st and 69th Amendments",
-          "C": "73rd and 74th Amendments",
+          "C": "42nd and 44th Amendments",
           "D": "86th and 101st Amendments"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "73rd and 74th Amendments",
         "reason": "The 73rd Amendment (1992) constitutionalised Panchayati Raj (11th Schedule, 29 subjects), and the 74th Amendment (1992) constitutionalised Urban Local Bodies (12th Schedule, 18 subjects)."
       },
@@ -11782,15 +10455,7 @@
           "reason": "Rural banking officers interact regularly with Gram Panchayats."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 24–26",
-          "role": "primary_question",
-          "topic_title": "Elections & ECI (26th CEC Gyanesh Kumar), Panchayati Raj (73rd) & Urban Local Bodies (74th) with 16th FC Grants"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 168,
@@ -11836,15 +10501,7 @@
           "reason": "16th Finance Commission devolution is a great fiscal-federalism interview topic."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 27–29",
-          "role": "primary_question",
-          "topic_title": "Constitutional Bodies (16th FC 10% GDP Weight, CAG, UPSC), Statutory Bodies (NITI Aayog, ISRO, DRDO) & Emergency Provisions"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 169,
@@ -11861,14 +10518,14 @@
         "type": "Single best answer",
         "stem": "Which of the six principal organs of the United Nations is the ONLY one headquartered outside New York — located at the Peace Palace in The Hague, Netherlands?",
         "options": {
-          "A": "United Nations Security Council (UNSC)",
+          "A": "International Court of Justice (ICJ)",
           "B": "Economic and Social Council (ECOSOC)",
-          "C": "International Court of Justice (ICJ)",
+          "C": "United Nations Security Council (UNSC)",
           "D": "United Nations General Assembly (UNGA)"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "International Court of Justice (ICJ)",
         "reason": "The International Court of Justice (ICJ, 15 judges elected for 9-year terms) is headquartered at The Hague, Netherlands; all other 5 UN organs are in New York."
       },
@@ -11890,15 +10547,7 @@
           "reason": "Standard international awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 30–32",
-          "role": "primary_question",
-          "topic_title": "United Nations (6 Organs, 81st UNGA Khalilur Rahman), Major Global Blocs (ASEAN 11 Timor-Leste, BRICS 11, WTO MC14) & World Political Systems"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 170,
@@ -11915,14 +10564,14 @@
         "type": "Single best answer",
         "stem": "Who moved the historic 'Objective Resolution' in the Constituent Assembly on 13 December 1946, which later formed the philosophical basis of the Preamble to the Indian Constitution?",
         "options": {
-          "A": "Dr B.R. Ambedkar",
+          "A": "Jawaharlal Nehru",
           "B": "Dr Rajendra Prasad",
-          "C": "Jawaharlal Nehru",
+          "C": "Dr B.R. Ambedkar",
           "D": "Sardar Vallabhbhai Patel"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "Jawaharlal Nehru",
         "reason": "Jawaharlal Nehru moved the Objective Resolution on 13 December 1946; Dr B.R. Ambedkar chaired the 7-member Drafting Committee, and Dr Rajendra Prasad was the permanent President of the Constituent Assembly."
       },
@@ -11944,15 +10593,7 @@
           "reason": "Essential civic literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 17",
-          "role": "primary_question",
-          "topic_title": "Constituent Assembly Milestones, Committees & Voting Age Reduction (p. 17)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 171,
@@ -11998,15 +10639,7 @@
           "reason": "Basic Structure and Art. 21 dignity are common interview questions."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 18",
-          "role": "primary_question",
-          "topic_title": "Preamble (42nd Amdt), Key DPSP Articles, 11th Fundamental Duty & Basic Structure Doctrine (p. 18)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 172,
@@ -12052,15 +10685,7 @@
           "reason": "Important constitutional literacy for interviews."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 19",
-          "role": "primary_question",
-          "topic_title": "Union Executive: President vs Vice-President Electoral Colleges, Impeachment (Art. 61) & Ordinance Power (p. 19)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 173,
@@ -12077,14 +10702,14 @@
         "type": "Single best answer",
         "stem": "Under the Constitution (132nd Amendment) Bill, 2026 — passed by Parliament and ratified by 14 states in December 2026 — the maximum strength of the Lok Sabha is proposed to increase from 550 to what figure, while freezing each state's proportional share until 2051?",
         "options": {
-          "A": "650",
+          "A": "850",
           "B": "750",
-          "C": "850",
+          "C": "650",
           "D": "1,000"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "850",
         "reason": "The Constitution (132nd Amendment) Bill, 2026 raises the maximum Lok Sabha strength from 550 to 850 (and State Assembly max from 500 to 650), freezes each state's share until 2051, and operationalises 33% women's reservation for 15 years."
       },
@@ -12107,14 +10732,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 20",
-          "role": "primary_question",
-          "topic_title": "Parliamentary Procedures & Constitution (132nd Amendment) Bill, 2026 (p. 20)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Constitution (132nd Amendment) Bill, 2026 — Key Changes",
@@ -12154,14 +10771,14 @@
         "type": "Single best answer",
         "stem": "Following the Supreme Court (Number of Judges) Amendment Bill, 2026 and the oath-taking of two new judges on 22 December 2026, what is the expanded sanctioned strength of the Supreme Court of India (including the Chief Justice)?",
         "options": {
-          "A": "31 judges",
+          "A": "38 judges",
           "B": "34 judges",
-          "C": "38 judges",
+          "C": "31 judges",
           "D": "42 judges"
         }
       },
       "correct_answer": {
-        "option": "C",
+        "option": "A",
         "answer_text": "38 judges",
         "reason": "The Supreme Court's sanctioned strength was expanded from 34 (set in 2019) to 38 judges (CJI + 37), reaching full strength on 22 December 2026."
       },
@@ -12183,15 +10800,7 @@
           "reason": "Judicial pendency and AI-citation safeguards are timely interview topics."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 21",
-          "role": "primary_question",
-          "topic_title": "Indian Judiciary: SC Expansion to 38 Judges (22 Dec 2026), Retirement Ages & Writs Distinction (p. 21)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 175,
@@ -12237,15 +10846,7 @@
           "reason": "Essential Indian federalism knowledge."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 22",
-          "role": "primary_question",
-          "topic_title": "Federalism, 12 Schedules, Residuary Powers & Kerala → Keralam Act 2026 (p. 22)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 176,
@@ -12262,14 +10863,14 @@
         "type": "Match the following",
         "stem": "Match each State / UT that went to Assembly polls in May 2026 with its sworn-in Chief Minister:\nColumn I (State / UT)   Column II (Chief Minister sworn in May 2026)\nP. West Bengal          1. V.D. Satheesan (INC / UDF)\nQ. Tamil Nadu           2. Suvendu Adhikari (BJP)\nR. Keralam (Kerala)     3. N. Rangaswamy (AINRC / NDA)\nS. Puducherry (UT)      4. C. Joseph Vijay (TVK)\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-4, R-1, S-3",
+          "A": "P-2, Q-4, R-3, S-1",
           "B": "P-2, Q-1, R-4, S-3",
           "C": "P-4, Q-2, R-1, S-3",
-          "D": "P-2, Q-4, R-3, S-1"
+          "D": "P-2, Q-4, R-1, S-3"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "D",
         "answer_text": "P-2, Q-4, R-1, S-3",
         "reason": "West Bengal = Suvendu Adhikari (P-2); Tamil Nadu = C. Joseph Vijay (Q-4); Keralam = V.D. Satheesan (R-1); Puducherry = N. Rangaswamy (S-3); Assam = Himanta Biswa Sarma."
       },
@@ -12292,14 +10893,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 23",
-          "role": "primary_question",
-          "topic_title": "State Executive, Six Bicameral States & May 2026 Assembly Election Outcomes (p. 23)"
-        }
-      ],
       "data_tables": [
         {
           "title": "May 2026 State Assembly Election Results",
@@ -12361,7 +10954,7 @@
       },
       "detailed_explanation": "• ECI Profile (p. 24): Article 324 | Founded 25 January 1950 (National Voters' Day) | 26th CEC: Gyanesh Kumar | ECs: Dr Sukhbir Singh Sandhu & Dr Vivek Joshi | Tenure: 6 years or age 65 | Conducts: Parliament, State Legislatures, President & Vice-President elections (NOT local bodies!).\n• Voting Systems: FPTP (plurality — Lok Sabha & State Assemblies) vs PR-STV (President, VP, Rajya Sabha, Vidhan Parishad) | VVPAT slip stays visible for 7 seconds | NOTA introduced in 2013.\n• 2026 SC Ruling (27 May 2026, ADR v. ECI): CJI Surya Kant & Justice Joymalya Bagchi upheld ECI's Bihar Special Intensive Revision (SIR) under Sec 21(3) of RP Act 1950 & Art. 324.",
       "static_gk": "Two core statutes govern Indian elections: Representation of the People Act, 1950 (seat allocation, delimitation, voter rolls) and RP Act, 1951 (conduct of elections, qualifications, disqualifications).",
-      "economic_policy_connection": "Transparent electoral-roll maintenance and independent election bodies sustain institutional confidence.",
+      "economic_policy_connection": "Transparent electoral-roll maintenance, independent election administration under Article 324, and predictable democratic transitions sustain institutional confidence, policy continuity, and sovereign investor trust.",
       "connected_knowledge": "Complements Q167 (73rd & 74th Amendments).",
       "exam_relevance": {
         "RBI_Grade_A": {
@@ -12377,15 +10970,7 @@
           "reason": "Baseline democratic awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 24",
-          "role": "primary_question",
-          "topic_title": "Election Commission of India (Art. 324), Electoral Terms & May 2026 SC SIR Ruling (p. 24)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 178,
@@ -12431,15 +11016,7 @@
           "reason": "Useful grassroots governance literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 25–26",
-          "role": "primary_question",
-          "topic_title": "Local Self-Government: Balwant Rai Mehta (Nagaur 1959), 3 ULB Types, DPC/MPC & 16th FC Grants (pp. 25–26)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 179,
@@ -12486,14 +11063,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 27–28",
-          "role": "primary_question",
-          "topic_title": "16th Finance Commission Horizontal Formula (New 10% GDP Weight) & Constitutional vs Executive Bodies (pp. 27–28)"
-        }
-      ],
       "data_tables": [
         {
           "title": "16th Finance Commission Horizontal Devolution Weights (2026–31)",
@@ -12582,14 +11151,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 29",
-          "role": "primary_question",
-          "topic_title": "Emergency Provisions (Art. 352, 356, 360), Citizenship Act 1955 & RTI Act 2005 (p. 29)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Constitutional Emergency Provisions (Part XVIII, Arts. 352–360)",
@@ -12662,15 +11223,7 @@
           "reason": "Good global governance overview."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 30–32",
-          "role": "primary_question",
-          "topic_title": "United Nations Leadership (2026), Major Global Groupings (ASEAN 11, WTO MC14, IMF) & World Constitutions (pp. 30–32)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 182,
@@ -12717,14 +11270,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 33–35",
-          "role": "primary_question",
-          "topic_title": "India's Location, 7 Land Neighbours, 6 Physical Divisions & Zoji La Tunnel Breakthrough (9 Jun 2026)"
-        }
-      ],
       "data_tables": [
         {
           "title": "India's 7 Land Neighbours (Descending Border Length: B-C-P-N-M-B-A)",
@@ -12802,15 +11347,7 @@
           "reason": "Connects monsoon performance to food inflation."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 36–38",
-          "role": "primary_question",
-          "topic_title": "Indian Rivers, 2026 Water Developments (IWT Abeyance, Ken-Betwa ₹44,605 cr), Monsoon 2026 & Soils / ISFR 2023"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 184,
@@ -12856,15 +11393,7 @@
           "reason": "Strong talking point on India's clean-energy and nuclear milestones."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 39–42",
-          "role": "primary_question",
-          "topic_title": "Indian Agriculture (2025–26 Record 3,785.38 LT), Dams & Lakes (PM Surya Sarovar), Energy (PFBR Kalpakkam) & Ports (Vadhavan)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 185,
@@ -12911,14 +11440,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 43–45",
-          "role": "primary_question",
-          "topic_title": "Protected Areas (106 NPs, 58 Tiger Reserves — Madhav, 18 Biosphere Reserves), 5 New 2026 Ramsar Sites (99th–103rd) & Census 2027"
-        }
-      ],
       "data_tables": [
         {
           "title": "India's 5 New 2026 Ramsar Sites (Total = 103; TN #1: 20, UP #2: 14)",
@@ -12997,14 +11518,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 46–50",
-          "role": "primary_question",
-          "topic_title": "Indian Channels (8°/9°/10°), Coastline (~11,099 km), Puducherry 4 Enclaves, World Geography, COP31 & Global Chokepoints"
-        }
-      ],
       "data_tables": [
         {
           "title": "Indian Ocean Channels & Puducherry Four Enclaves",
@@ -13077,15 +11590,7 @@
           "reason": "Basic geographic literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 33",
-          "role": "primary_question",
-          "topic_title": "India's Extreme Points, Dimensions, Largest/Smallest States & UTs, and Border Lines (p. 33)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 188,
@@ -13131,15 +11636,7 @@
           "reason": "General geography."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 34",
-          "role": "primary_question",
-          "topic_title": "India's Six Physical Divisions: Northern Plains Alluvial Zones, Aravallis, Western vs Eastern Ghats & Islands (p. 34)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 189,
@@ -13156,14 +11653,14 @@
         "type": "Match the following",
         "stem": "Match each strategic Himalayan mountain pass with its State/UT and key connectivity fact:\nColumn I (Mountain Pass)   Column II (State/UT & Significance)\nP. Zoji La                 1. Himachal Pradesh — Sutlej River enters India from Tibet\nQ. Shipki La               2. J&K–Ladakh (NH-1) — ~14-km tunnel breakthrough achieved 9 June 2026\nR. Nathu La                3. Arunachal Pradesh — India–China–Myanmar tri-junction\nS. Diphu Pass              4. Sikkim — historic trade pass connecting to Chumbi Valley (Tibet)\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
+          "A": "P-1, Q-2, R-4, S-3",
           "B": "P-2, Q-4, R-1, S-3",
-          "C": "P-1, Q-2, R-4, S-3",
+          "C": "P-2, Q-1, R-4, S-3",
           "D": "P-2, Q-1, R-3, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "C",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "Zoji La = J&K–Ladakh / 9 Jun 2026 tunnel breakthrough (P-2); Shipki La = HP / Sutlej entry (Q-1); Nathu La = Sikkim (R-4); Diphu = Arunachal tri-junction (S-3)."
       },
@@ -13185,15 +11682,7 @@
           "reason": "Good infrastructure awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 35",
-          "role": "primary_question",
-          "topic_title": "Himalayan Ranges, Strategic Mountain Passes & June 2026 Zoji La Tunnel Breakthrough (p. 35)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 190,
@@ -13239,15 +11728,7 @@
           "reason": "Ken-Betwa and IWT abeyance are topical interview subjects."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 36",
-          "role": "primary_question",
-          "topic_title": "Major Indian Rivers, Indus Waters Treaty (1960) Split & 2026 Ken-Betwa / Cauvery Updates (p. 36)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 191,
@@ -13294,14 +11775,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 37",
-          "role": "primary_question",
-          "topic_title": "Indian Climate, Regional Winds & 2026 Deficient Southwest Monsoon (87% LPA) / Twin Cyclones (p. 37)"
-        }
-      ],
       "data_tables": [
         {
           "title": "2026 Southwest Monsoon Monthly Performance (IMD, 30 Sep 2026)",
@@ -13370,15 +11843,7 @@
           "reason": "Useful environmental awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 38",
-          "role": "primary_question",
-          "topic_title": "Indian Soils (ICAR) & India State of Forest Report (ISFR 2023) Baselines (p. 38)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 193,
@@ -13424,15 +11889,7 @@
           "reason": "Essential rural-banking agricultural literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 39",
-          "role": "primary_question",
-          "topic_title": "Indian Cropping Seasons (Kharif, Rabi, Zaid) & 2025–26 All-Time Record Foodgrain Estimates (p. 39)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 194,
@@ -13478,15 +11935,7 @@
           "reason": "General Indian geography."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 40",
-          "role": "primary_question",
-          "topic_title": "Major Dams, Classified Lakes of India (Loktak, Chilika, Lonar, Sambhar) & PM Surya Sarovar Yojana (p. 40)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 195,
@@ -13533,14 +11982,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 41",
-          "role": "primary_question",
-          "topic_title": "India's Mineral Belts & Oct 2026 Renewable Energy Mix (308 GW Non-Fossil / 55% Share) (p. 41)"
-        }
-      ],
       "data_tables": [
         {
           "title": "India Power & Renewable Energy Mix (MNRE/PIB, Oct 2026)",
@@ -13609,15 +12050,7 @@
           "reason": "Useful logistics & infrastructure literacy."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Page 42",
-          "role": "primary_question",
-          "topic_title": "Major Seaports (West vs East Coast), National Waterway-1, Vadhavan Port & Indigenous Hydrogen Train (p. 42)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 197,
@@ -13663,15 +12096,7 @@
           "reason": "Good biodiversity awareness."
         }
       },
-      "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 43–44",
-          "role": "primary_question",
-          "topic_title": "Protected Areas (106 NPs, 58 Tiger Reserves, 13 UNESCO MAB) & Five New 2026 Ramsar Sites (pp. 43–44)"
-        }
-      ]
+      "merged": false
     },
     {
       "question_no": 198,
@@ -13718,14 +12143,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 45–46",
-          "role": "primary_question",
-          "topic_title": "Census 2011 Baselines, Census 2027 Digital/Caste Schedule & Puducherry's Four Coastal Enclaves (pp. 45–46)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Census 2011 Reference Baselines (Until Census 2027)",
@@ -13785,14 +12202,14 @@
         "type": "Match the following",
         "stem": "Match each global physical superlative with its correct geographic feature:\nColumn I (Global Superlative)           Column II (Feature)\nP. Longest mountain range on Earth      1. Lake Baikal (Russia)\nQ. Deepest and oldest lake in the world 2. Andes (South America, ~7,000 km)\nR. Driest non-polar desert              3. Angel Falls (Venezuela)\nS. Tallest waterfall in the world       4. Atacama Desert (Chile)\nSelect the correct match:",
         "options": {
-          "A": "P-2, Q-1, R-4, S-3",
-          "B": "P-2, Q-4, R-1, S-3",
+          "A": "P-2, Q-4, R-1, S-3",
+          "B": "P-2, Q-1, R-4, S-3",
           "C": "P-1, Q-2, R-4, S-3",
           "D": "P-2, Q-1, R-3, S-4"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-2, Q-1, R-4, S-3",
         "reason": "Longest mountain range = Andes (P-2); Deepest & oldest lake = Lake Baikal (Q-1); Driest non-polar desert = Atacama (R-4); Tallest waterfall = Angel Falls (S-3)."
       },
@@ -13815,14 +12232,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 47–48",
-          "role": "primary_question",
-          "topic_title": "World Physical Geography: Continents, Highest Peaks, Longest/Deepest Features & Deserts (pp. 47–48)"
-        }
-      ],
       "data_tables": [
         {
           "title": "Seven Continents & Their Highest Peaks",
@@ -13866,14 +12275,14 @@
         "type": "Match the following",
         "stem": "Match each regional Temperate Grassland (fertile wheat/granary belt) with its continent/country:\nColumn I (Temperate Grassland)   Column II (Region / Country)\nP. Pampas                        1. South Africa\nQ. Steppes                       2. Australia\nR. Veld                          3. Argentina (South America)\nS. Downs                         4. Eurasia\nSelect the correct match:",
         "options": {
-          "A": "P-3, Q-4, R-1, S-2",
-          "B": "P-3, Q-1, R-4, S-2",
+          "A": "P-3, Q-1, R-4, S-2",
+          "B": "P-3, Q-4, R-1, S-2",
           "C": "P-4, Q-3, R-1, S-2",
           "D": "P-3, Q-4, R-2, S-1"
         }
       },
       "correct_answer": {
-        "option": "A",
+        "option": "B",
         "answer_text": "P-3, Q-4, R-1, S-2",
         "reason": "Pampas = Argentina (P-3); Steppes = Eurasia (Q-4); Veld = South Africa (R-1); Downs = Australia (S-2); Prairies = North America."
       },
@@ -13896,14 +12305,6 @@
         }
       },
       "merged": false,
-      "source_questions": [
-        {
-          "source_file": "Static_GK_Knowledge_Book_2026_Editorial_50_Pages.pdf",
-          "source_question_no": "Pages 49–50",
-          "role": "primary_question",
-          "topic_title": "World Biomes, Temperate Grasslands, India's 4 Biodiversity Hotspots, COP31/COP32 & 2026 Chokepoints/Capitals (pp. 49–50)"
-        }
-      ],
       "data_tables": [
         {
           "title": "World Grasslands & India’s 4 Biodiversity Hotspots",
