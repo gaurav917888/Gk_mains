@@ -156,6 +156,30 @@
       vertical-align: top;
     }
 
+    /* ==================== STRUCTURED DATA TABLES ==================== */
+    .dt-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+    }
+    .dt-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: calc(var(--exp-font-size) * 0.93);
+      line-height: 1.5;
+    }
+    .dt-table th {
+      padding: 0.55rem 0.75rem;
+      text-align: left;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .dt-table td {
+      padding: 0.55rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
@@ -314,7 +338,7 @@
             </div>
             <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white">Question Banks</h1>
             <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              Four monthly banks (<code class="font-mono text-zinc-700 dark:text-zinc-300">1.json</code> – <code class="font-mono text-zinc-700 dark:text-zinc-300">4.json</code>) plus General Knowledge (<code class="font-mono text-zinc-700 dark:text-zinc-300">10.json</code>) with point-by-point breakdowns, interactive sub-parts, and local auto-save.
+              Monthly banks (<code class="font-mono text-zinc-700 dark:text-zinc-300">1.json</code> – <code class="font-mono text-zinc-700 dark:text-zinc-300">4.json</code>) plus Master GK (<code class="font-mono text-zinc-700 dark:text-zinc-300">10.json</code>) with structured data tables, bold numerical breakdowns, and local auto-save.
             </p>
           </div>
           <div class="flex flex-wrap items-center gap-2 pt-1">
@@ -389,6 +413,7 @@
             <option value="WRONG">Wrong Only</option>
             <option value="CORRECT">Correct Only</option>
             <option value="BOOKMARKED">Saved Only</option>
+            <option value="HAS_TABLES">With Data Tables</option>
             <option value="HAS_SUBPARTS">With Sub-Parts</option>
           </select>
           <input id="searchFilter" type="search" placeholder="Search topic, fact, keyword..." class="sm:col-span-4 text-xs bg-zinc-50 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500/40" />
@@ -503,9 +528,9 @@
   <script>
     // ==================== 4 MONTHLY SECTIONS (1.json .. 4.json) + GENERAL KNOWLEDGE (10.json) ====================
     const SECTIONS = [
-      { id: '1', file: '1.json', code: '01', monthKey: 'oct', title: 'October 2026', subtitle: 'Current Affairs, Banking & ESI', period: '1 Oct – 31 Oct 2026' },
-      { id: '2', file: '2.json', code: '02', monthKey: 'nov', title: 'November 2026', subtitle: 'Current Affairs, Banking & ESI', period: '1 Nov – 30 Nov 2026' },
-      { id: '3', file: '3.json', code: '03', monthKey: 'dec', title: 'December 2026', subtitle: 'Current Affairs, Banking & ESI', period: '1 Dec – 31 Dec 2026' },
+      { id: '1', file: '1.json', code: '01', monthKey: 'oct', title: 'October 2026', subtitle: 'Moderate & Below · CA, Banking & ESI', period: '1 Oct – 31 Oct 2026' },
+      { id: '2', file: '2.json', code: '02', monthKey: 'nov', title: 'November 2026', subtitle: 'Moderate & Below · CA, Banking & ESI', period: '1 Nov – 30 Nov 2026' },
+      { id: '3', file: '3.json', code: '03', monthKey: 'dec', title: 'December 2026', subtitle: 'Moderate & Below · CA, Banking & ESI', period: '1 Dec – 15 Dec 2026' },
       { id: '4', file: '4.json', code: '04', monthKey: 'jan', title: 'January 2027', subtitle: 'Current Affairs, Banking & ESI', period: '1 Jan – 31 Jan 2027' },
       { id: '10', file: '10.json', code: 'GK', monthKey: 'gk', title: 'General Knowledge', subtitle: 'RRB PO Mains GA & Static GK Master Bank', period: 'Sep – 22 Dec 2026 · Complete Compendium', spanFull: true }
     ];
@@ -549,6 +574,18 @@
             RRB_PO_Mains: { importance: 'High', reason: 'Current repo, SDF, MSF and Bank Rate values are routine banking questions.' },
             Interview: { importance: 'High', reason: 'Explaining why RBI reversed course and what calibrated tightening means.' }
           },
+          data_tables: [
+            {
+              title: '63rd MPC Policy Corridor (7 October 2026)',
+              headers: ['Policy Rate', 'Before (Sep)', 'After (7 Oct)', 'Change / Role'],
+              rows: [
+                ['Policy Repo Rate', '5.25%', '5.50%', '+25 bps (6–0 unanimous)'],
+                ['Standing Deposit Facility (SDF)', '5.00%', '5.25%', 'LAF floor (Repo − 25 bps)'],
+                ['MSF & Bank Rate', '5.50%', '5.75%', 'LAF ceiling (Repo + 25 bps)'],
+                ['Policy Stance', 'Neutral', 'Calibrated tightening', '4–2 majority vote']
+              ]
+            }
+          ],
           merged: true,
           sub_parts: [
             {
@@ -885,6 +922,15 @@
         connected_knowledge: rawQ.connected_knowledge || '',
         exam_relevance: rawQ.exam_relevance || null,
         key_facts: Array.isArray(rawQ.key_facts) ? rawQ.key_facts : [],
+        data_tables: Array.isArray(rawQ.data_tables)
+          ? rawQ.data_tables
+              .filter(t => t && Array.isArray(t.headers) && t.headers.length && Array.isArray(t.rows) && t.rows.length)
+              .map(t => ({
+                title: String(t.title || 'Key Data Summary'),
+                headers: t.headers.map(h => String(h ?? '')),
+                rows: t.rows.map(r => Array.isArray(r) ? r.map(c => String(c ?? '')) : [String(r ?? '')])
+              }))
+          : [],
         merged: !!rawQ.merged || subParts.length > 0,
         sub_parts: subParts
       };
@@ -1023,6 +1069,54 @@
             return `<li class="point-item exp-text ${toneClass || 'text-zinc-700 dark:text-zinc-300'}">${bodyHtml}</li>`;
           }).join('')}
         </ul>
+      `;
+    }
+
+    function renderDataTablesHTML(tables) {
+      if (!Array.isArray(tables) || !tables.length) return '';
+      return `
+        <div class="space-y-3">
+          ${tables.map(tbl => {
+            const headers = Array.isArray(tbl.headers) ? tbl.headers : [];
+            const rows = Array.isArray(tbl.rows) ? tbl.rows : [];
+            if (!headers.length || !rows.length) return '';
+            return `
+              <div class="rounded-xl border border-zinc-200/90 dark:border-zinc-800 bg-white dark:bg-zinc-950/60 overflow-hidden shadow-[0_1px_2px_rgba(15,23,42,0.03)]">
+                <div class="px-3.5 py-2 bg-zinc-50 dark:bg-zinc-900/90 border-b border-zinc-200/80 dark:border-zinc-800 flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2 min-w-0">
+                    <svg class="w-3.5 h-3.5 shrink-0 text-indigo-600 dark:text-indigo-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 6h18M3 12h18M3 18h18M9 6v12" />
+                    </svg>
+                    <span class="text-[11px] sm:text-xs font-bold text-zinc-800 dark:text-zinc-100 truncate">${esc(tbl.title || 'Data Summary')}</span>
+                  </div>
+                  <span class="text-[10px] font-mono text-zinc-400 shrink-0">${rows.length} rows</span>
+                </div>
+                <div class="dt-scroll">
+                  <table class="dt-table">
+                    <thead>
+                      <tr class="bg-zinc-100/70 dark:bg-zinc-900/60 border-b border-zinc-200/80 dark:border-zinc-800">
+                        ${headers.map(h => `<th class="text-[11px] font-mono uppercase tracking-wider text-zinc-600 dark:text-zinc-300">${esc(h)}</th>`).join('')}
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-zinc-100 dark:divide-zinc-800/80">
+                      ${rows.map((row, rIdx) => `
+                        <tr class="${rIdx % 2 === 1 ? 'bg-zinc-50/60 dark:bg-zinc-900/35' : 'bg-white dark:bg-transparent'} hover:bg-indigo-50/40 dark:hover:bg-indigo-950/20 transition-colors">
+                          ${headers.map((_, cIdx) => {
+                            const cell = row[cIdx] !== undefined ? String(row[cIdx]) : '';
+                            const cellCls = cIdx === 0
+                              ? 'font-semibold text-zinc-900 dark:text-zinc-100'
+                              : 'text-zinc-700 dark:text-zinc-300';
+                            return `<td class="${cellCls}">${highlightKeyDataHTML(cell)}</td>`;
+                          }).join('')}
+                        </tr>
+                      `).join('')}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
       `;
     }
 
@@ -1366,7 +1460,8 @@
               correct_answer: q.correct_answer,
               answer_text: q.answer_text,
               reason: q.answer_reason || q.detailed_explanation,
-              static_gk: q.static_gk
+              static_gk: q.static_gk,
+              data_tables: q.data_tables || []
             });
           }
           (q.sub_parts || []).forEach(sp => {
@@ -1797,11 +1892,12 @@
       const ds = state.datasets[sec.id];
       const prog = getSectionProgress(sec.id);
       const total = ds ? ds.questions.length : (prog.totalKnown || 0);
-      let correct = 0, wrong = 0, subPartsTotal = 0;
+      let correct = 0, wrong = 0, subPartsTotal = 0, tablesTotal = 0;
 
       if (ds) {
         ds.questions.forEach(q => {
           subPartsTotal += (q.sub_parts || []).length;
+          tablesTotal += (q.data_tables || []).length;
           const picked = prog.answers[q.id];
           if (picked !== undefined) {
             if (picked === q.correct_answer) correct++;
@@ -1816,7 +1912,7 @@
       }
       const attempted = correct + wrong;
       const notVisited = Math.max(0, total - attempted);
-      return { total, correct, wrong, attempted, notVisited, subPartsTotal };
+      return { total, correct, wrong, attempted, notVisited, subPartsTotal, tablesTotal };
     }
 
     function renderHome() {
@@ -1853,7 +1949,7 @@
                   <span class="font-mono text-[11px] text-zinc-400">${sec.file}</span>
                 </div>
                 ${isReady
-                  ? `<span class="text-xs font-mono font-semibold text-zinc-500 dark:text-zinc-400">${c.total} Qs${c.subPartsTotal ? ' · ' + c.subPartsTotal + ' sub' : ''}</span>`
+                  ? `<span class="text-xs font-mono font-semibold text-zinc-500 dark:text-zinc-400">${c.total} Qs${c.tablesTotal ? ' · ' + c.tablesTotal + ' tables' : ''}${c.subPartsTotal ? ' · ' + c.subPartsTotal + ' sub' : ''}</span>`
                   : `<span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-500 dark:text-zinc-400">Awaiting ${sec.file}</span>`
                 }
               </div>
@@ -2016,9 +2112,11 @@
         if (st === 'CORRECT' && picked !== q.correct_answer) return false;
         if (st === 'WRONG' && (picked === undefined || picked === q.correct_answer)) return false;
         if (st === 'BOOKMARKED' && !bm[q.id]) return false;
+        if (st === 'HAS_TABLES' && !(q.data_tables && q.data_tables.length)) return false;
         if (st === 'HAS_SUBPARTS' && !(q.sub_parts && q.sub_parts.length)) return false;
         if (kw) {
-          const hay = (q.stem + ' ' + q.topic + ' ' + q.category + ' ' + q.static_gk + ' ' + q.detailed_explanation + ' ' + Object.values(q.options || {}).join(' ')).toLowerCase();
+          const tblTxt = (q.data_tables || []).map(t => (t.title || '') + ' ' + (t.headers || []).join(' ') + ' ' + (t.rows || []).map(r => r.join(' ')).join(' ')).join(' ');
+          const hay = (q.stem + ' ' + q.topic + ' ' + q.category + ' ' + q.static_gk + ' ' + q.detailed_explanation + ' ' + tblTxt + ' ' + Object.values(q.options || {}).join(' ')).toLowerCase();
           if (!hay.includes(kw)) return false;
         }
         return true;
@@ -2181,6 +2279,7 @@
                 <span class="text-[11px] font-mono text-zinc-400">${answeredCount}/${list.length} done</span>
               </div>
               ${renderPointsListHTML(q.reason || q.static_gk)}
+              ${(q.data_tables && q.data_tables.length) ? renderDataTablesHTML(q.data_tables) : ''}
             </div>
           ` : ''}
 
@@ -2245,8 +2344,9 @@
       }).join('');
 
       const subCount = (q.sub_parts || []).length;
+      const tblCount = (q.data_tables || []).length;
       const qLabel = (q.id ? q.id : ('Q' + (idx + 1))) + '.';
-      $('quizSectionMeta').textContent = (idx + 1) + '/' + list.length + ' · ' + q.category + (subCount ? (' · +' + subCount + ' sub') : '');
+      $('quizSectionMeta').textContent = (idx + 1) + '/' + list.length + ' · ' + q.category + (tblCount ? (' · ' + tblCount + (tblCount > 1 ? ' tables' : ' table')) : '') + (subCount ? (' · +' + subCount + ' sub') : '');
 
       stage.innerHTML = `
         <div>${formatStemHTML(q.stem, qLabel)}</div>
@@ -2287,8 +2387,16 @@
         ? 'px-3 py-1.5 rounded-lg bg-white dark:bg-zinc-800 text-zinc-900 dark:text-white text-xs font-bold shadow-xs transition-all'
         : 'px-3 py-1.5 rounded-lg text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 text-xs font-semibold transition-all';
 
+      const dataTables = q.data_tables || [];
       const explanationBlock = `
         <div class="space-y-4">
+          ${dataTables.length ? `
+            <div class="space-y-2">
+              <div class="text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Structured Data Table${dataTables.length > 1 ? 's' : ''}</div>
+              ${renderDataTablesHTML(dataTables)}
+            </div>
+          ` : ''}
+
           ${q.detailed_explanation ? `
             <div class="space-y-2">
               <div class="text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-400">Detailed Breakdown</div>
@@ -2455,7 +2563,7 @@
 
           ${!expandAll ? `
             <div class="flex flex-wrap items-center gap-1 p-1 rounded-xl bg-zinc-200/60 dark:bg-zinc-900 border border-zinc-200/60 dark:border-zinc-800 w-fit">
-              <button type="button" data-ans-tab="explanation" class="${tabCls('explanation')}">Explanation</button>
+              <button type="button" data-ans-tab="explanation" class="${tabCls('explanation')}">Explanation${dataTables.length ? ' · Table' : ''}</button>
               ${hasStatic ? `<button type="button" data-ans-tab="static" class="${tabCls('static')}">Static GK &amp; Policy</button>` : ''}
               ${subParts.length ? `<button type="button" data-ans-tab="subparts" class="${tabCls('subparts')}">Sub-Parts (${subParts.length})</button>` : ''}
             </div>
@@ -2692,8 +2800,9 @@
                 <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
                   Correct: Option ${esc(q.correct_answer)} — ${esc(q.answer_text || (q.options && q.options[q.correct_answer]))}
                 </div>
-                <div class="pt-1 border-t border-zinc-100 dark:border-zinc-800">
+                <div class="pt-1 border-t border-zinc-100 dark:border-zinc-800 space-y-2.5">
                   ${renderPointsListHTML(q.reason || q.static_gk)}
+                  ${(q.data_tables && q.data_tables.length) ? renderDataTablesHTML(q.data_tables) : ''}
                 </div>
               </div>
             `;
