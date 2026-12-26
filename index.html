@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>GA Prep Studio — Current Affairs, GK &amp; Recall Drills</title>
+  <title>GA Prep Studio — Current Affairs &amp; General Knowledge</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -382,9 +382,7 @@
     }
     .ec-accent-btn,
     #brandHomeBtn > div:first-child,
-    #nextQBtn,
-    #drillFinishHeaderBtn,
-    #analysisStartDrillBtn {
+    #nextQBtn {
       background-color: var(--ec-accent) !important;
       color: var(--ec-accent-fg) !important;
       border-color: transparent !important;
@@ -453,10 +451,6 @@
 
       <nav class="flex items-center gap-0.5 bg-zinc-100 dark:bg-zinc-900 p-1 rounded-xl border border-zinc-200/60 dark:border-zinc-800" aria-label="Primary Navigation">
         <button id="navHomeBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold transition-all">Sections</button>
-        <button id="navDrillBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold transition-all inline-flex items-center gap-1.5">
-          <span>Recall Drill</span>
-          <span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>
-        </button>
         <button id="navAnalysisBtn" type="button" class="px-3 py-1 rounded-lg text-xs font-semibold transition-all">Analysis</button>
       </nav>
 
@@ -516,19 +510,6 @@
       </div>
 
       <div class="flex items-center gap-1 sm:gap-1.5 shrink-0">
-        <!-- Live Drill Countdown Badge -->
-        <div id="drillTimerPill" class="hidden inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900 font-mono text-xs font-bold text-zinc-800 dark:text-zinc-100">
-          <svg class="w-3.5 h-3.5 text-indigo-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="9" />
-            <path stroke-linecap="round" d="M12 7v5l3 2" />
-          </svg>
-          <span id="drillTimerText">08:00</span>
-        </div>
-
-        <button id="drillFinishHeaderBtn" type="button" class="hidden px-2.5 py-1.5 rounded-lg bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-semibold hover:opacity-90 transition-opacity">
-          Submit
-        </button>
-
         <button id="toggleFiltersBtn" type="button" title="Filters & Search" class="relative p-2 rounded-lg text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors" aria-label="Toggle Filters">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h18l-7 8v6l-4 2v-8L3 4z" />
@@ -588,53 +569,26 @@
 
     <!-- ==================== VIEW 1: HOME ==================== -->
     <section id="view-home" class="space-y-6 anim-view">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
-        <div class="lg:col-span-7 bg-white dark:bg-zinc-900/70 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-5 sm:p-6 flex flex-col justify-between gap-4">
-          <div class="space-y-1.5">
-            <div class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-              <span>Current Affairs, Banking &amp; Static GK Workspace</span>
-            </div>
-            <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white">Question Banks</h1>
-            <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed">
-              Monthly banks (<code class="font-mono text-zinc-700 dark:text-zinc-300">1.json</code> – <code class="font-mono text-zinc-700 dark:text-zinc-300">4.json</code>) plus Master GK (<code class="font-mono text-zinc-700 dark:text-zinc-300">10.json</code>) with structured data tables, bold numerical breakdowns, and local auto-save.
-            </p>
+      <div class="bg-white dark:bg-zinc-900/70 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="space-y-1.5">
+          <div class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span>Current Affairs, Banking &amp; Static GK Workspace</span>
           </div>
-          <div class="flex flex-wrap items-center gap-2 pt-1">
-            <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-700 bg-zinc-50 hover:bg-zinc-100 dark:bg-zinc-800/80 dark:hover:bg-zinc-800 text-xs font-semibold text-zinc-700 dark:text-zinc-200 cursor-pointer transition-colors">
-              <input id="manualJsonUpload" type="file" accept=".json,application/json" multiple class="hidden" />
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M12 4v12m0-12l-4 4m4-4l4 4" />
-              </svg>
-              <span>Load JSON File(s)</span>
-            </label>
-            <button id="tryDemoBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors">
-              Sample Preview
-            </button>
-            <button id="resetAllProgressBtn" type="button" class="ml-auto px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
-              Reset All
-            </button>
-          </div>
+          <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white">Question Banks</h1>
+          <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed max-w-2xl">
+            Auto-synced from repository banks (<code class="font-mono text-zinc-700 dark:text-zinc-300">1.json</code> – <code class="font-mono text-zinc-700 dark:text-zinc-300">4.json</code> &amp; <code class="font-mono text-zinc-700 dark:text-zinc-300">10.json</code>) with structured data tables, clean study breakdowns, and local auto-save.
+          </p>
         </div>
-
-        <!-- Dedicated Active Recall Drill Launch Card -->
-        <div class="lg:col-span-5 bg-zinc-900 dark:bg-zinc-900 rounded-2xl border border-zinc-800 p-5 sm:p-6 text-white flex flex-col justify-between gap-4 relative overflow-hidden">
-          <div class="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-indigo-500/15 blur-2xl pointer-events-none"></div>
-          <div class="space-y-2 relative">
-            <div class="flex items-center justify-between gap-2">
-              <span class="px-2 py-0.5 rounded-md bg-indigo-500/20 text-indigo-300 font-mono text-[11px] font-semibold">25 Qs · 08:00 Timer</span>
-              <span id="homeDrillPoolChip" class="text-[11px] font-mono text-zinc-400">Ready</span>
-            </div>
-            <h2 class="text-lg font-bold tracking-tight">Active Recall Drill</h2>
-            <p class="text-xs text-zinc-400 leading-relaxed">
-              Auto-generates random MCQs from your <strong class="text-zinc-200">Static GK facts</strong> and mixes in your <strong class="text-zinc-200">wrong answers</strong> to sharpen retention under exam speed.
-            </p>
-          </div>
-          <button id="homeStartDrillBtn" type="button" class="relative w-full py-2.5 px-4 rounded-xl bg-white text-zinc-950 hover:bg-zinc-100 text-xs sm:text-sm font-bold flex items-center justify-center gap-2 transition-all active:scale-[0.99]">
-            <span>Configure &amp; Start Drill</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+        <div class="flex items-center gap-2 shrink-0">
+          <button id="refreshBanksBtn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200 dark:border-zinc-700 text-xs font-semibold text-zinc-700 dark:text-zinc-200 hover:opacity-85 transition-opacity">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h5M20 20v-5h-5M5.6 9A7 7 0 0118.4 7M18.4 15A7 7 0 015.6 17" />
             </svg>
+            <span>Sync</span>
+          </button>
+          <button id="resetAllProgressBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors">
+            Reset All
           </button>
         </div>
       </div>
@@ -690,22 +644,11 @@
       <div id="questionSwipeArea" class="w-full space-y-4 touch-pan-y"></div>
     </section>
 
-    <!-- ==================== VIEW 3: RECALL DRILL SETUP & SUMMARY ==================== -->
-    <section id="view-drill" class="hidden space-y-6 anim-view max-w-3xl mx-auto">
-      <div id="drillSetupContainer" class="space-y-5"></div>
-      <div id="drillResultContainer" class="hidden space-y-5"></div>
-    </section>
-
-    <!-- ==================== VIEW 4: OVERALL ANALYSIS ==================== -->
+    <!-- ==================== VIEW 3: OVERALL ANALYSIS ==================== -->
     <section id="view-analysis" class="hidden space-y-6 anim-view">
-      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
-        <div>
-          <div class="text-[11px] font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Performance Overview</div>
-          <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white mt-0.5">Progress &amp; Retention</h1>
-        </div>
-        <button id="analysisStartDrillBtn" type="button" class="self-start sm:self-auto px-4 py-2 rounded-xl bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-bold hover:opacity-90 transition-opacity">
-          Launch 25-Q Recall Drill &rarr;
-        </button>
+      <div>
+        <div class="text-[11px] font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Performance Overview</div>
+        <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white mt-0.5">Progress &amp; Retention</h1>
       </div>
 
       <div id="analysisKpiGrid" class="grid grid-cols-2 lg:grid-cols-4 gap-3.5"></div>
@@ -714,8 +657,6 @@
         <div id="analysisMonthsCard" class="lg:col-span-7 bg-white dark:bg-zinc-900/75 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-5 space-y-4"></div>
         <div id="analysisWeakCard" class="lg:col-span-5 bg-white dark:bg-zinc-900/75 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-5 space-y-4"></div>
       </div>
-
-      <div id="analysisDrillHistoryCard" class="bg-white dark:bg-zinc-900/75 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-5 space-y-4"></div>
     </section>
 
   </main>
@@ -819,7 +760,6 @@
   </div>
   <div id="warmTintOverlay" aria-hidden="true"></div>
 
-  <input id="slotJsonUpload" type="file" accept=".json,application/json" class="hidden" />
   <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-semibold shadow-lg whitespace-nowrap anim-reveal"></div>
 
   <script>
@@ -831,178 +771,6 @@
       { id: '4', file: '4.json', code: '04', monthKey: 'jan', title: 'January 2027', subtitle: 'Current Affairs, Banking & ESI', period: '1 Jan – 31 Jan 2027' },
       { id: '10', file: '10.json', code: 'GK', monthKey: 'gk', title: 'General Knowledge', subtitle: 'RRB PO Mains GA & Static GK Master Bank', period: 'Sep – 22 Dec 2026 · Complete Compendium', spanFull: true }
     ];
-
-    // Sample preview matching the exact merged JSON schema
-    const DEMO_DATASET = {
-      document_title: 'Sample Preview — October 2026 Current Affairs',
-      coverage_period: '2026-10-01 to 2026-10-31',
-      questions: [
-        {
-          question_no: 1,
-          question_id: 'Q1',
-          theme_id: 'T01',
-          theme_title: 'Monetary policy, liquidity and the rate corridor',
-          topic_title: "MPC's 63rd meeting raises the repo rate to 5.50 per cent",
-          event_date: '2026-10-07',
-          reporting_period: 'October 2026 bi-monthly policy review',
-          development_status: 'Fresh development; shift from neutral to calibrated tightening',
-          news_context: 'The Monetary Policy Committee held its 63rd meeting from 5 to 7 October 2026 under Governor Sanjay Malhotra. On 7 October it voted unanimously to raise the policy repo rate under the Liquidity Adjustment Facility by 25 basis points from 5.25 per cent to 5.50 per cent. The Standing Deposit Facility rate moved to 5.25 per cent and both the Marginal Standing Facility rate and the Bank Rate moved to 5.75 per cent. Along with the hike, the MPC changed its stance from neutral to calibrated tightening by a 4-2 vote.',
-          question: {
-            type: 'Multiple statement - identify the correct statements',
-            stem: 'Consider the following statements about the monetary policy decision announced by the Reserve Bank of India on 7 October 2026:\n1. The policy repo rate was raised by 25 basis points to 5.50 per cent.\n2. The Standing Deposit Facility rate was fixed at 5.25 per cent and the Marginal Standing Facility rate at 5.75 per cent.\n3. The decision to raise the repo rate was taken by a majority of five members against one dissent.\n4. This was the first increase in the policy repo rate since February 2023.\nHow many of the statements above are correct?',
-            options: {
-              A: 'Only one statement is correct',
-              B: 'Only two statements are correct',
-              C: 'Only three statements are correct',
-              D: 'All four statements are correct'
-            }
-          },
-          correct_answer: {
-            option: 'C',
-            answer_text: 'Only three statements are correct',
-            reason: 'Statements 1, 2 and 4 are correct. Statement 3 is wrong because the resolution to raise the repo rate was carried unanimously by all six members; the 4-2 division was on the change of stance, not on the rate.'
-          },
-          detailed_explanation: 'The October 2026 decision reversed the direction of policy after a long easing phase. The repo rate went up by 25 bps to 5.50 per cent. Because the corridor is symmetric around the repo, the SDF rate moved to 5.25 per cent and the MSF rate and Bank Rate moved to 5.75 per cent. The vote on the rate was 6-0; on the stance it was 4-2, with Dr Nagesh Kumar and Prof. Ram Singh preferring to retain neutral.',
-          static_gk: 'The Monetary Policy Committee was constituted under Section 45ZB of the Reserve Bank of India Act, 1934, on the recommendation of the Urjit Patel Committee (2014). It has six members: three from the RBI and three external members appointed by the Central Government for four years. The inflation target of 4 per cent with a tolerance band of plus or minus 2 per cent is reviewed every five years. SDF was introduced on 8 April 2022 as the floor of the LAF corridor. MSF is available under Section 17(3B) of the RBI Act, 1934. Bank Rate is defined in Section 49 of the RBI Act, 1934. CRR is prescribed under Section 42(1) of the RBI Act, 1934, and SLR under Section 24 of the Banking Regulation Act, 1949. MPC minutes are published on the 14th day after the meeting.',
-          economic_policy_connection: 'A 25 bps hike raises the marginal cost of funds for banks, transmitting to lending rates with a lag of one to three quarters. Changing the stance to calibrated tightening signals that rate cuts are off the table in the near term.',
-          connected_knowledge: 'Connect this with CRR daily maintenance tightening (Q2) and the CPI print of 5.54 per cent.',
-          exam_relevance: {
-            RBI_Grade_A: { importance: 'High', reason: 'Rate, corridor, stance and vote split are directly testable in ESI & GA.' },
-            RRB_PO_Mains: { importance: 'High', reason: 'Current repo, SDF, MSF and Bank Rate values are routine banking questions.' },
-            Interview: { importance: 'High', reason: 'Explaining why RBI reversed course and what calibrated tightening means.' }
-          },
-          data_tables: [
-            {
-              title: '63rd MPC Policy Corridor (7 October 2026)',
-              headers: ['Policy Rate', 'Before (Sep)', 'After (7 Oct)', 'Change / Role'],
-              rows: [
-                ['Policy Repo Rate', '5.25%', '5.50%', '+25 bps (6–0 unanimous)'],
-                ['Standing Deposit Facility (SDF)', '5.00%', '5.25%', 'LAF floor (Repo − 25 bps)'],
-                ['MSF & Bank Rate', '5.50%', '5.75%', 'LAF ceiling (Repo + 25 bps)'],
-                ['Policy Stance', 'Neutral', 'Calibrated tightening', '4–2 majority vote']
-              ]
-            }
-          ],
-          merged: true,
-          sub_parts: [
-            {
-              sub_topic: 'Reading the corridor: SDF, MSF and Bank Rate after the hike',
-              question_angle: 'Assertion and reasoning',
-              key_fact: 'The SDF and MSF are defined as fixed spreads around the repo rate, so a change in the repo mechanically shifts both. The corridor width of 50 bps is preserved.',
-              original_mcq: {
-                stem: 'Assertion (A): When the RBI raises the repo rate by 25 basis points, the Standing Deposit Facility rate and the Marginal Standing Facility rate both rise by 25 basis points.\nReason (R): The SDF rate is set 25 basis points below the repo rate and the MSF rate 25 basis points above it, so that the repo remains the centre of the liquidity adjustment corridor.\nSelect the correct option:',
-                options: {
-                  A: 'Both A and R are true, and R is the correct explanation of A',
-                  B: 'Both A and R are true, but R is not the correct explanation of A',
-                  C: 'A is true but R is false',
-                  D: 'A is false but R is true'
-                },
-                correct_option: 'A',
-                answer_text: 'Both A and R are true, and R is the correct explanation of A',
-                reason: 'The SDF and MSF are fixed spreads of -25 bps and +25 bps around the repo rate, keeping the LAF corridor symmetric at 50 bps.',
-                explanation: 'At the floor sits the SDF (5.25%), at the centre sits the repo (5.50%), and at the ceiling sits the MSF (5.75%). The Bank Rate is aligned with MSF at 5.75%.'
-              }
-            },
-            {
-              sub_topic: 'Bank Rate reset and penalties for CRR/SLR shortfalls',
-              question_angle: 'Single best answer',
-              key_fact: 'Penalty pricing for reserve shortfalls is linked to Bank Rate plus 3 percentage points and Bank Rate plus 5 percentage points. With Bank Rate at 5.75%, these equal 8.75% and 10.75%.',
-              original_mcq: {
-                stem: 'With Bank Rate at 5.75%, what are Bank Rate +3pp and +5pp?',
-                options: { A: '7.75% and 8.75%', B: '8.25% and 9.25%', C: '8.75% and 10.75%', D: '9.75% and 11.75%' },
-                correct_option: 'C',
-                answer_text: '8.75% and 10.75%',
-                reason: '5.75% + 3 percentage points = 8.75%; plus 5 percentage points = 10.75%.',
-                explanation: 'The penalty rates are stated in percentage points, not a proportional 3% or 5% increase.'
-              }
-            }
-          ]
-        },
-        {
-          question_no: 2,
-          question_id: 'Q2',
-          theme_id: 'T02',
-          theme_title: 'Inflation, prices and the food economy',
-          topic_title: 'Retail inflation at 5.54 per cent on the 2024 base',
-          event_date: '2026-10-12',
-          reporting_period: 'CPI base 2024 = 100; provisional estimates',
-          development_status: 'Fresh monthly release',
-          news_context: 'MoSPI National Statistical Office released the Consumer Price Index on 12 October. Year-on-year combined CPI inflation was 5.54 per cent provisional on base 2024 = 100, with rural inflation at 6.08 per cent and urban inflation at 4.88 per cent. Consumer Food Price Index inflation reached 7.74 per cent.',
-          question: {
-            type: 'Direct factual with data interpretation',
-            stem: 'As per the CPI release of 12 October 2026, which of the following statements is correct?',
-            options: {
-              A: 'Rural inflation at 6.08 per cent was lower than urban inflation at 4.88 per cent',
-              B: 'Rural inflation at 6.08 per cent was higher than urban inflation at 4.88 per cent, and the combined rate was 5.54 per cent',
-              C: 'Combined inflation was 4.83 per cent and the index stood at 108.74',
-              D: 'The combined rate was 5.54 per cent and the figures were final, not provisional'
-            }
-          },
-          correct_answer: {
-            option: 'B',
-            answer_text: 'Rural inflation at 6.08 per cent was higher than urban inflation at 4.88 per cent, and the combined rate was 5.54 per cent',
-            reason: 'Rural CPI inflation was 6.08 per cent, urban 4.88 per cent and combined 5.54 per cent, all provisional.'
-          },
-          detailed_explanation: 'Rural inflation ran 120 basis points above urban inflation because food carries a heavier weight in the rural basket and rural food inflation reached 8.06 per cent. Provisional figures are revised in the following month.',
-          static_gk: 'CPI in India is compiled by the National Statistical Office under MoSPI. The current CPI series has base year 2024 = 100, replacing the 2012 series. Food and beverages carries a combined weight of about 45.9 per cent in the all-India CPI basket. Housing is surveyed only in the urban CPI basket. WPI is compiled by the Office of the Economic Adviser in DPIIT with base year 2022-23 = 100 and excludes services entirely. CPI for industrial workers is compiled separately by the Labour Bureau.',
-          economic_policy_connection: 'Higher food inflation hits lower-income households disproportionately and feeds into inflation expectations and wage indexation.',
-          connected_knowledge: 'Compare with WPI inflation of 11.39 per cent where fuel and power led the surge.',
-          exam_relevance: {
-            RBI_Grade_A: { importance: 'High', reason: 'CPI figures, base year, compiling agency and rural-urban divergence.' },
-            RRB_PO_Mains: { importance: 'High', reason: 'Current inflation prints and base year are standard GA items.' },
-            Interview: { importance: 'Medium', reason: 'Explaining rural-urban inflation divergence.' }
-          },
-          merged: true,
-          sub_parts: [
-            {
-              sub_topic: 'Base year of the CPI release',
-              question_angle: 'Single best answer',
-              key_fact: 'The CPI release uses the 2024=100 base year with weights derived from the 2022-23 Consumer Expenditure Survey.',
-              original_mcq: {
-                stem: 'Which base year was used in the CPI series released on October 12, 2026?',
-                options: { A: '2011-12', B: '2012=100', C: '2024=100', D: '2022-23' },
-                correct_option: 'C',
-                answer_text: '2024=100',
-                reason: 'The revised CPI series uses 2024=100 as its base year.',
-                explanation: 'Do not confuse CPI base year (2024=100) with WPI and IIP base year (2022-23=100).'
-              }
-            }
-          ]
-        },
-        {
-          question_no: 3,
-          question_id: 'Q3',
-          theme_id: 'T03',
-          theme_title: 'Growth, industry, employment and household sentiment',
-          topic_title: 'UPI crosses 24.07 billion transactions and 802 million a day',
-          event_date: '2026-10-01',
-          reporting_period: 'Monthly NPCI statistics released 1 October 2026',
-          development_status: 'Fresh monthly release; daily volume crossed 800 million',
-          news_context: 'NPCI published UPI statistics showing 24.07 billion transactions worth 29.37 lakh crore rupees. Daily averages hit records of 802 million transactions and 97,913 crore rupees per day, with 756 banks live on UPI.',
-          question: {
-            type: 'Multiple statement',
-            stem: 'Consider the following statements about UPI transactions reported on 1 October 2026:\n1. Average daily transaction volume reached a record level of over 800 million.\n2. The average value per transaction was approximately 1,220 rupees.\n3. More than 750 banks were live on UPI.\nWhich of the statements above are correct?',
-            options: { A: '1 and 2 only', B: '2 and 3 only', C: '1 and 3 only', D: 'All three' }
-          },
-          correct_answer: {
-            option: 'D',
-            answer_text: 'All three',
-            reason: 'All three statements are factually accurate.'
-          },
-          detailed_explanation: 'Average ticket size equals total value divided by transaction count (approx. ₹1,220), confirming strong everyday retail usage.',
-          static_gk: 'UPI was launched on 11 April 2016 by NPCI, set up in 2008 under the Payment and Settlement Systems Act, 2007. NPCI also operates RuPay, IMPS, NACH, AePS, FASTag and Bharat BillPay. Priority sector lending targets are 40 per cent of adjusted net bank credit for domestic commercial banks, with 18 per cent for agriculture. Treasury bills are money-market instruments with original maturities of 91, 182 or 364 days in India. Open Market Operations are purchases or sales of government securities by RBI for durable liquidity management. PLFS is conducted by the National Statistical Office under MoSPI using a seven-day Current Weekly Status reference period. E-way bills are governed by Rule 138 of the Central Goods and Services Tax Rules, 2017 and are mandatory for goods valued above 50,000 rupees.',
-          economic_policy_connection: 'Low-ticket high-frequency UPI transactions generate cash-flow footprints that support automated MSME credit underwriting.',
-          connected_knowledge: 'Links closely with UPI international expansion and MCC dispute frameworks.',
-          exam_relevance: {
-            RBI_Grade_A: { importance: 'High', reason: 'Digital payments architecture and NPCI governance.' },
-            RRB_PO_Mains: { importance: 'High', reason: 'UPI monthly figures and NPCI products.' },
-            Interview: { importance: 'High', reason: 'UPI economics, MDR debate, and cross-border expansion.' }
-          },
-          merged: false,
-          sub_parts: []
-        }
-      ]
-    };
 
     // ==================== PERSISTENT STORAGE ====================
     const STORE_PREFIX = 'ga_studio_v3_';
@@ -1035,11 +803,8 @@
       return { answers: {}, subAnswers: {}, bookmarks: {}, results: {}, totalKnown: 0, categoryStats: {} };
     }
     function saveSectionProgress(secId, prog) { writeStore('prog_' + secId, prog); }
-    function getDrillHistory() { return readStore('drill_history', []); }
-    function saveDrillHistory(list) { writeStore('drill_history', list.slice(0, 25)); }
 
     function saveSessionState() {
-      if (state.mode === 'drill') return;
       writeStore('session', {
         view: state.view,
         moduleId: state.moduleId,
@@ -1078,28 +843,8 @@
       warmTint: !!prefs.warmTint,
       fontSize: Math.min(22, Math.max(13, Number(prefs.fontSize) || 16)),
       pendingConfirm: null,
-      uploadTargetSlot: null,
       navAnim: '',
-      justAnsweredId: null,
-
-      drillConfig: {
-        mix: 'smart',
-        scope: 'ALL',
-        count: 25,
-        durationSec: 480,
-        feedback: 'instant'
-      },
-      drill: {
-        active: false,
-        finished: false,
-        questions: [],
-        answers: {},
-        startedAt: 0,
-        remainingSec: 480,
-        timerId: null,
-        summary: null
-      },
-      recentDrillKeys: readStore('recent_drill_keys', [])
+      justAnsweredId: null
     };
 
     const $ = (id) => document.getElementById(id);
@@ -1374,32 +1119,46 @@
       await Promise.all(SECTIONS.map(sec => probeSection(sec)));
       renderHome();
       if (state.view === 'analysis') renderAnalysis();
-      if (state.view === 'drill' && !state.drill.active) renderDrillSetup();
     }
 
     // ==================== POINT-BY-POINT READABILITY FORMATTERS ====================
+    function stripSourcePageRefs(text) {
+      if (!text) return '';
+      return String(text)
+        .replace(/\s*\((?:(?:Ch(?:apter)?s?\.?\s*\d+(?:\.\d+)?(?:[\s,;]*(?:pp?\.\s*\d+(?:\s*(?:–|-|&|,)\s*\d+)*))?)|pp?\.\s*\d+(?:\s*(?:–|-|&|,)\s*\d+)*)\)/gi, '')
+        .replace(/[,;]\s*pp?\.\s*\d+(?:\s*(?:–|-|&|,)\s*\d+)*/gi, '')
+        .replace(/[ \t]{2,}/g, ' ')
+        .trim();
+    }
+
     function splitIntoPoints(text) {
       if (!text) return [];
-      const clean = String(text).replace(/\r\n/g, '\n').trim();
+      const clean = stripSourcePageRefs(String(text).replace(/\r\n/g, '\n'));
       if (!clean) return [];
 
       const placeholders = [];
+      const hold = (m) => { placeholders.push(m); return '@@P' + (placeholders.length - 1) + '@@'; };
+
       let safe = clean
-        .replace(/(\d)\.(\d)/g, (m) => { placeholders.push(m); return '@@P' + (placeholders.length - 1) + '@@'; })
-        .replace(/\b(Dr|Prof|Mr|Mrs|Ms|Shri|Smt|St|No|Rs|Fig|vs|etc|i\.e|e\.g|U\.S|U\.K|S\.C|A\.P|M\.P|U\.P)\./gi, (m) => {
-          placeholders.push(m); return '@@P' + (placeholders.length - 1) + '@@';
-        })
-        .replace(/\b([A-Z])\.\s*(?=[A-Z]\.?)/g, (m) => {
-          placeholders.push(m); return '@@P' + (placeholders.length - 1) + '@@';
-        });
+        // Never split inside parenthetical expressions like (Mnemonic ..., e.g. 2026)
+        .replace(/\([^()\n]{1,220}\)/g, hold)
+        // Protect decimal numbers
+        .replace(/(\d)\.(\d)/g, hold)
+        // Protect common abbreviations (including p., pp., Ch., Sec., Art., p.a., a.m., p.m., approx., incl., excl., est.)
+        .replace(/\b(Dr|Prof|Mr|Mrs|Ms|Shri|Smt|St|No|Rs|Fig|vs|etc|i\.e|e\.g|p\.a|a\.m|p\.m|pp|p|Ch|Sec|Art|approx|incl|excl|est|min|max|govt|dept|U\.S|U\.K|S\.C|A\.P|M\.P|U\.P)\./gi, hold)
+        // Protect initials like B.R. / A.P.J.
+        .replace(/\b([A-Z])\.\s*(?=[A-Z]\.?)/g, hold);
 
       const rawParts = safe
         .split(/(?:\n+|(?<=[.!?])\s+(?=[A-Z0-9₹"(•]))/)
-        .map(s => s
-          .replace(/@@P(\d+)@@/g, (_, idx) => placeholders[Number(idx)])
-          .replace(/^\s*(?:[•·▪▸]|[-–—])\s+/, '')
-          .trim()
-        )
+        .map(s => {
+          let out = s;
+          // Restore nested placeholders if any
+          for (let pass = 0; pass < 3 && out.includes('@@P'); pass++) {
+            out = out.replace(/@@P(\d+)@@/g, (_, idx) => placeholders[Number(idx)]);
+          }
+          return out.replace(/^\s*(?:[•·▪▸]|[-–—])\s+/, '').trim();
+        })
         .filter(s => s.length > 2);
 
       const seen = new Set();
@@ -1705,547 +1464,19 @@
       ).join('');
     }
 
-    // ==================== ACTIVE RECALL DRILL GENERATOR (STATIC FACTS + WRONG ANSWERS) ====================
-    const FALLBACK_INSTITUTIONS = [
-      'Reserve Bank of India', 'Securities and Exchange Board of India', 'National Statistical Office',
-      'Office of the Economic Adviser', 'National Payments Corporation of India', 'NABARD',
-      'IRDAI', 'DICGC', 'Financial Stability and Development Council', 'Labour Bureau',
-      'NAFED', 'National Pharmaceutical Pricing Authority', 'Joint Plant Committee',
-      'Monetary Policy Committee', 'Urjit Patel Committee', 'FAO', 'MoSPI', 'DPIIT',
-      'SIAM', 'FADA', 'Competition Commission of India', 'PFRDA', 'SIDBI', 'NHB', 'IFSCA', 'IBBI', 'ADB', 'UNESCO'
-    ];
-
-    const FALLBACK_ACTS = [
-      'Section 45ZB of the Reserve Bank of India Act, 1934',
-      'Section 45ZN of the Reserve Bank of India Act, 1934',
-      'Section 45ZM of the Reserve Bank of India Act, 1934',
-      'Section 42(1) of the Reserve Bank of India Act, 1934',
-      'Section 17(3B) of the Reserve Bank of India Act, 1934',
-      'Section 49 of the Reserve Bank of India Act, 1934',
-      'Section 24 of the Banking Regulation Act, 1949',
-      'Section 36(2) of the Banking Regulation Act, 1949',
-      'Payment and Settlement Systems Act, 2007',
-      'Essential Commodities Act, 1955',
-      'Foreign Exchange Management Act, 1999',
-      'Rule 138 of the Central Goods and Services Tax Rules, 2017',
-      'Banking Laws (Amendment) Act, 2025',
-      'DICGC Act, 1961',
-      'NABARD Act, 1981',
-      'SIDBI Act, 1989'
-    ];
-
-    const FALLBACK_CONCEPTS = [
-      'Monetary Policy Committee', 'Standing Deposit Facility', 'Marginal Standing Facility',
-      'Open Market Operations', 'Cash Reserve Ratio', 'Statutory Liquidity Ratio',
-      'Consumer Price Index', 'Wholesale Price Index', 'Index of Industrial Production',
-      'Gross State Value Added', 'Treasury Bills', 'Weighted Average Lending Rate',
-      'Periodic Labour Force Survey', 'Merchant Discount Rate', 'Price Stabilisation Fund',
-      'Non-Food Bank Credit', 'Purchasing Managers Index', 'E-Way Bill',
-      'Ways and Means Advances', 'Priority Sector Lending Certificates'
-    ];
-
-    function shuffleArr(arr) {
-      const a = arr.slice();
-      for (let i = a.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [a[i], a[j]] = [a[j], a[i]];
-      }
-      return a;
-    }
-
-    function pickDistinctDistractors(correct, pool, count) {
-      const normCorrect = correct.toLowerCase().trim();
-      const filtered = [];
-      const seen = new Set([normCorrect]);
-      for (const item of shuffleArr(pool)) {
-        const val = String(item).trim();
-        const k = val.toLowerCase();
-        if (!val || seen.has(k) || k.includes(normCorrect) || normCorrect.includes(k)) continue;
-        seen.add(k);
-        filtered.push(val);
-        if (filtered.length >= count) break;
-      }
-      return filtered;
-    }
-
-    function makeNumericDistractors(rawMatch) {
-      const m = rawMatch.match(/^(\d+(?:,\d+)*(?:\.\d+)?)\s*(.*)$/);
-      if (!m) return [];
-      const hasComma = m[1].includes(',');
-      const numStr = m[1].replace(/,/g, '');
-      const num = parseFloat(numStr);
-      const decimals = (numStr.split('.')[1] || '').length;
-      const unit = m[2].trim();
-      if (isNaN(num)) return [];
-
-      if (/^(19|20)\d{2}(-\d{2})?$/.test(rawMatch.trim())) {
-        const yr = parseInt(rawMatch.slice(0, 4), 10);
-        const isFy = rawMatch.includes('-');
-        const deltas = shuffleArr([-12, -8, -5, -3, -2, -1, 1, 2, 3, 4]).slice(0, 6);
-        const out = [];
-        for (const d of deltas) {
-          const y = yr + d;
-          if (y < 1930 || y > 2030 || y === yr) continue;
-          const formatted = isFy ? (y + '-' + String((y + 1) % 100).padStart(2, '0')) : String(y);
-          if (!out.includes(formatted) && formatted !== rawMatch.trim()) out.push(formatted);
-          if (out.length === 3) break;
-        }
-        return out;
-      }
-
-      let deltas;
-      if (num <= 10) deltas = [-2, -1, 1, 2, 3, 4];
-      else if (num <= 50) deltas = [-10, -5, -2, 2, 5, 10, 15];
-      else if (num <= 200) deltas = [-25, -15, -10, 10, 15, 25, 40];
-      else if (num <= 1000) deltas = [-100, -50, 50, 100, 150, 200];
-      else deltas = [-Math.round(num * 0.4), -Math.round(num * 0.2), Math.round(num * 0.2), Math.round(num * 0.5), Math.round(num * 1.0)];
-
-      const out = [];
-      for (const d of shuffleArr(deltas)) {
-        let v = num + d;
-        if (v <= 0) continue;
-        let s = decimals > 0 ? v.toFixed(decimals) : String(Math.round(v));
-        if (hasComma) s = Number(s).toLocaleString('en-IN');
-        const candidate = unit ? (s + ' ' + unit) : s;
-        if (candidate.toLowerCase() !== rawMatch.toLowerCase() && !out.includes(candidate)) out.push(candidate);
-        if (out.length === 3) break;
-      }
-      return out;
-    }
-
-    function buildOptionsMap(correctText, distractors) {
-      const letters = ['A', 'B', 'C', 'D'];
-      const all = shuffleArr([correctText, ...distractors.slice(0, 3)]);
-      const options = {};
-      let correctLetter = 'A';
-      all.forEach((txt, i) => {
-        options[letters[i]] = txt;
-        if (txt === correctText) correctLetter = letters[i];
-      });
-      return { options, correctLetter };
-    }
-
-    function collectLoadedDatasets(scope) {
-      const list = [];
-      SECTIONS.forEach(sec => {
-        if (scope !== 'ALL' && sec.id !== scope) return;
-        if (state.datasets[sec.id]) list.push({ sec, ds: state.datasets[sec.id] });
-      });
-      if (!list.length && state.datasets['demo']) {
-        list.push({ sec: { id: 'demo', title: 'Sample Preview' }, ds: state.datasets['demo'] });
-      }
-      return list;
-    }
-
-    function collectWrongQuestions(scope) {
-      const entries = collectLoadedDatasets(scope);
-      const wrongList = [];
-
-      entries.forEach(({ sec, ds }) => {
-        const prog = getSectionProgress(sec.id);
-        ds.questions.forEach(q => {
-          const picked = prog.answers[q.id];
-          if (picked !== undefined && picked !== q.correct_answer) {
-            wrongList.push({
-              drillId: 'W_' + sec.id + '_' + q.id,
-              sourceKind: 'wrong',
-              tag: 'Wrong Answer Retry',
-              sourceLabel: sec.title + ' · ' + q.id,
-              topic: q.topic || q.category,
-              category: q.category,
-              stem: q.stem,
-              options: q.options,
-              correct_answer: q.correct_answer,
-              answer_text: q.answer_text,
-              reason: q.answer_reason || q.detailed_explanation,
-              static_gk: q.static_gk,
-              data_tables: q.data_tables || []
-            });
-          }
-          (q.sub_parts || []).forEach(sp => {
-            if (!sp.original_mcq) return;
-            const spPicked = prog.subAnswers && prog.subAnswers[sp.subId];
-            if (spPicked !== undefined && spPicked !== sp.original_mcq.correct_option) {
-              wrongList.push({
-                drillId: 'WSP_' + sec.id + '_' + sp.subId,
-                sourceKind: 'wrong',
-                tag: 'Sub-Part Retry',
-                sourceLabel: sec.title + ' · ' + q.id + ' Sub-Part ' + sp.index,
-                topic: sp.sub_topic || q.topic,
-                category: q.category,
-                stem: sp.original_mcq.stem,
-                options: sp.original_mcq.options,
-                correct_answer: sp.original_mcq.correct_option,
-                answer_text: sp.original_mcq.answer_text,
-                reason: sp.original_mcq.reason || sp.original_mcq.explanation,
-                static_gk: sp.key_fact || q.static_gk
-              });
-            }
-          });
-        });
-      });
-
-      return wrongList;
-    }
-
-    function generateStaticFactPool(scope) {
-      const entries = collectLoadedDatasets(scope);
-      const sentences = [];
-      const extractedActs = new Set(FALLBACK_ACTS);
-      const extractedInsts = new Set(FALLBACK_INSTITUTIONS);
-      const extractedConcepts = new Set(FALLBACK_CONCEPTS);
-
-      const actRegex = /(?:Section\s+\d+[A-Z0-9()]*\s+of\s+the\s+[A-Z][A-Za-z\s()-]+?Act(?:,\s*\d{4})?|Rule\s+\d+[A-Z0-9()]*\s+of\s+the\s+[A-Z][A-Za-z\s()-]+?Rules(?:,\s*\d{4})?|[A-Z][A-Za-z\s()&-]{3,42}\s+Act,\s*\d{4})/g;
-      const instPatterns = [
-        'Reserve Bank of India', 'Securities and Exchange Board of India', 'National Statistical Office',
-        'Office of the Economic Adviser', 'National Payments Corporation of India', 'Monetary Policy Committee',
-        'Urjit Patel Committee', 'Financial Stability and Development Council', 'National Pharmaceutical Pricing Authority',
-        'Joint Plant Committee', 'Department of Consumer Affairs', 'Ministry of Commerce and Industry',
-        'Labour Bureau', 'Price Stabilisation Fund', 'Food Corporation of India',
-        'NPCI', 'MoSPI', 'DPIIT', 'DICGC', 'NABARD', 'SIDBI', 'NHB', 'IFSCA', 'IBBI', 'IRDAI', 'SEBI', 'NAFED', 'SIAM', 'FADA', 'FAO', 'FSDC', 'PFRDA', 'ADB', 'UNESCO'
-      ];
-
-      entries.forEach(({ sec, ds }) => {
-        ds.questions.forEach(q => {
-          const rawStatic = q.static_gk || '';
-          if (!rawStatic.trim()) return;
-          const pts = splitIntoPoints(rawStatic);
-          pts.forEach((s, pIdx) => {
-            if (s.length < 40 || s.length > 260) return;
-            const actMatches = s.match(actRegex);
-            if (actMatches) actMatches.forEach(a => extractedActs.add(a.trim()));
-
-            const defM = s.match(/^([A-Z][A-Za-z0-9\s()/-]{2,44}?)\s+(?:is|are|measures|tracks|compiles|operates)\s+/);
-            if (defM && !/^(The|This|It|A|An|In|Under|Both|All|Such)\b/.test(defM[1])) {
-              extractedConcepts.add(defM[1].trim());
-            }
-
-            sentences.push({
-              key: sec.id + '_' + q.id + '_S' + pIdx,
-              text: s,
-              secTitle: sec.title,
-              qId: q.id,
-              topic: q.topic || q.category,
-              category: q.category
-            });
-          });
-        });
-      });
-
-      const actPool = Array.from(extractedActs);
-      const instPool = Array.from(extractedInsts);
-      const conceptPool = Array.from(extractedConcepts);
-      const generated = [];
-
-      for (const item of shuffleArr(sentences)) {
-        const s = item.text;
-        let qBuilt = null;
-        const startsWithPronoun = /^(It|They|This|These|That|Those|Such)\b/.test(s);
-        const contextPrefix = startsWithPronoun ? ('Regarding ' + item.topic + ': ') : '';
-
-        // 1. Statutory Section / Act Cloze
-        const actMatch = s.match(actRegex);
-        if (!qBuilt && actMatch && actMatch[0]) {
-          const ans = actMatch[0].trim();
-          const distractors = pickDistinctDistractors(ans, actPool, 3);
-          if (distractors.length === 3) {
-            const blanked = s.replace(ans, '________');
-            const { options, correctLetter } = buildOptionsMap(ans, distractors);
-            qBuilt = {
-              subTag: 'Statute & Act',
-              stem: 'Fill in the blank based on static regulatory facts:\n' + contextPrefix + blanked,
-              options,
-              correct_answer: correctLetter,
-              answer_text: ans
-            };
-          }
-        }
-
-        // 2. Numeric Figure / Base Year / Threshold Cloze
-        if (!qBuilt) {
-          const numMatch = s.match(/(?:base\s+year\s+)((?:19|20)\d{2}(?:-\d{2})?)|(\d+(?:,\d+)*(?:\.\d+)?\s*(?:per\s+cent|%|basis\s+points|bps|days|years|months|weeks|crore|lakh|rupees|cities|members))/i);
-          if (numMatch) {
-            const target = (numMatch[1] || numMatch[2]).trim();
-            const distractors = makeNumericDistractors(target);
-            if (distractors.length === 3) {
-              const blanked = s.replace(target, '________');
-              const { options, correctLetter } = buildOptionsMap(target, distractors);
-              qBuilt = {
-                subTag: 'Static Figure',
-                stem: 'Recall the exact static value / threshold:\n' + contextPrefix + blanked,
-                options,
-                correct_answer: correctLetter,
-                answer_text: target
-              };
-            }
-          }
-        }
-
-        // 3. Definition-to-Concept Recall
-        if (!qBuilt && !startsWithPronoun) {
-          const defMatch = s.match(/^([A-Z][A-Za-z0-9\s()/-]{2,46}?)\s+(is|are|measures|tracks|compiles|operates)\s+(.{28,200})$/);
-          if (defMatch && !/^(The\s+(?:current|new|first|second|third|above|following|same|main|key)|A\s+|An\s+|In\s+|Under\s+)/i.test(defMatch[1])) {
-            const term = defMatch[1].replace(/^The\s+/i, '').trim();
-            const verb = defMatch[2];
-            const desc = defMatch[3].trim();
-            const distractors = pickDistinctDistractors(term, conceptPool, 3);
-            if (distractors.length === 3 && term.length >= 3) {
-              const { options, correctLetter } = buildOptionsMap(term, distractors);
-              qBuilt = {
-                subTag: 'Static Concept',
-                stem: 'Which term, body, or instrument ' + verb + ' ' + desc,
-                options,
-                correct_answer: correctLetter,
-                answer_text: term
-              };
-            }
-          }
-        }
-
-        // 4. Institution / Authority Cloze
-        if (!qBuilt) {
-          const foundInst = instPatterns.find(inst => {
-            const re = new RegExp('\\b' + inst.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b');
-            return re.test(s);
-          });
-          if (foundInst) {
-            const distractors = pickDistinctDistractors(foundInst, instPool, 3);
-            if (distractors.length === 3) {
-              const re = new RegExp('\\b' + foundInst.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'g');
-              const blanked = s.replace(re, '________');
-              const { options, correctLetter } = buildOptionsMap(foundInst, distractors);
-              qBuilt = {
-                subTag: 'Institution',
-                stem: 'Identify the institution / authority in this static fact:\n' + contextPrefix + blanked,
-                options,
-                correct_answer: correctLetter,
-                answer_text: foundInst
-              };
-            }
-          }
-        }
-
-        if (qBuilt) {
-          generated.push({
-            drillId: 'SF_' + item.key,
-            sourceKind: 'static',
-            tag: 'Static GK · ' + qBuilt.subTag,
-            sourceLabel: item.secTitle + ' · ' + item.qId,
-            topic: item.topic,
-            category: item.category,
-            stem: qBuilt.stem,
-            options: qBuilt.options,
-            correct_answer: qBuilt.correct_answer,
-            answer_text: qBuilt.answer_text,
-            reason: item.text,
-            static_gk: item.text
-          });
-        }
-      }
-
-      return generated;
-    }
-
-    function collectSubPartBonusPool(scope) {
-      const entries = collectLoadedDatasets(scope);
-      const list = [];
-      entries.forEach(({ sec, ds }) => {
-        ds.questions.forEach(q => {
-          (q.sub_parts || []).forEach(sp => {
-            if (!sp.original_mcq) return;
-            list.push({
-              drillId: 'SPB_' + sec.id + '_' + sp.subId,
-              sourceKind: 'static',
-              tag: 'Sub-Part Recall',
-              sourceLabel: sec.title + ' · ' + q.id + ' Sub-Part ' + sp.index,
-              topic: sp.sub_topic || q.topic,
-              category: q.category,
-              stem: sp.original_mcq.stem,
-              options: sp.original_mcq.options,
-              correct_answer: sp.original_mcq.correct_option,
-              answer_text: sp.original_mcq.answer_text,
-              reason: sp.original_mcq.reason || sp.key_fact,
-              static_gk: sp.key_fact || q.static_gk
-            });
-          });
-        });
-      });
-      return list;
-    }
-
-    function buildDrillQuestions() {
-      const cfg = state.drillConfig;
-      const target = cfg.count;
-      const wrongPool = shuffleArr(collectWrongQuestions(cfg.scope));
-      const staticPool = shuffleArr(generateStaticFactPool(cfg.scope));
-      const recentSet = new Set(state.recentDrillKeys || []);
-
-      const sortFresh = (arr) => [
-        ...arr.filter(x => !recentSet.has(x.drillId)),
-        ...arr.filter(x => recentSet.has(x.drillId))
-      ];
-
-      const freshWrong = sortFresh(wrongPool);
-      const freshStatic = sortFresh(staticPool);
-      let picked = [];
-
-      if (cfg.mix === 'wrong') {
-        picked = freshWrong.slice(0, target);
-        if (picked.length < target) picked = picked.concat(freshStatic.slice(0, target - picked.length));
-      } else if (cfg.mix === 'static') {
-        picked = freshStatic.slice(0, target);
-      } else {
-        const wrongQuota = Math.min(freshWrong.length, Math.max(10, Math.floor(target * 0.5)));
-        picked = freshWrong.slice(0, wrongQuota);
-        const rem = target - picked.length;
-        picked = picked.concat(freshStatic.slice(0, rem));
-        if (picked.length < target && freshWrong.length > wrongQuota) {
-          picked = picked.concat(freshWrong.slice(wrongQuota, wrongQuota + (target - picked.length)));
-        }
-      }
-
-      if (picked.length < target) {
-        const usedIds = new Set(picked.map(x => x.drillId));
-        const bonus = shuffleArr(collectSubPartBonusPool(cfg.scope)).filter(x => !usedIds.has(x.drillId));
-        picked = picked.concat(bonus.slice(0, target - picked.length));
-      }
-
-      return shuffleArr(picked).slice(0, target);
-    }
-
-    // ==================== DRILL LIFECYCLE ====================
-    function startDrill() {
-      const qs = buildDrillQuestions();
-      if (!qs.length) {
-        showToast('Load at least one JSON bank (or Sample Preview) to start a drill.');
-        return;
-      }
-
-      const nextRecent = [...qs.map(q => q.drillId), ...(state.recentDrillKeys || [])].slice(0, 120);
-      state.recentDrillKeys = nextRecent;
-      writeStore('recent_drill_keys', nextRecent);
-
-      state.mode = 'drill';
-      state.drill = {
-        active: true,
-        finished: false,
-        questions: qs,
-        answers: {},
-        startedAt: Date.now(),
-        remainingSec: state.drillConfig.durationSec,
-        timerId: null,
-        summary: null
-      };
-      state.filteredQuestions = qs;
-      state.currentIndex = 0;
-      state.justAnsweredId = null;
-
-      $('quizSectionTitle').textContent = 'Active Recall Drill';
-      const wrongCt = qs.filter(q => q.sourceKind === 'wrong').length;
-      const staticCt = qs.length - wrongCt;
-      $('quizSectionMeta').textContent = qs.length + ' Qs · ' + wrongCt + ' Wrong Retry · ' + staticCt + ' Static Facts';
-
-      switchView('quiz', true);
-      startDrillCountdown();
-      renderQuiz();
-    }
-
-    function startDrillCountdown() {
-      stopDrillCountdown();
-      updateDrillTimerUI();
-      state.drill.timerId = setInterval(() => {
-        state.drill.remainingSec--;
-        updateDrillTimerUI();
-        if (state.drill.remainingSec <= 0) {
-          stopDrillCountdown();
-          finishDrill(true);
-        }
-      }, 1000);
-    }
-
-    function stopDrillCountdown() {
-      if (state.drill.timerId) { clearInterval(state.drill.timerId); state.drill.timerId = null; }
-    }
-
     function formatMinSec(sec) {
       const s = Math.max(0, sec);
       return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
-    }
-
-    function updateDrillTimerUI() {
-      const rem = state.drill.remainingSec;
-      const pill = $('drillTimerPill');
-      $('drillTimerText').textContent = formatMinSec(rem);
-      pill.classList.remove('border-amber-400', 'text-amber-600', 'dark:text-amber-400', 'border-rose-500', 'text-rose-600', 'dark:text-rose-400', 'anim-urgent');
-      if (rem <= 60) pill.classList.add('border-rose-500', 'text-rose-600', 'dark:text-rose-400', 'anim-urgent');
-      else if (rem <= 120) pill.classList.add('border-amber-400', 'text-amber-600', 'dark:text-amber-400');
-    }
-
-    function finishDrill(timedOut) {
-      stopDrillCountdown();
-      const qs = state.drill.questions;
-      const ans = state.drill.answers;
-      let correct = 0, wrong = 0, skipped = 0;
-      let wrongRetried = 0, wrongRecovered = 0;
-      let staticTotal = 0, staticCorrect = 0;
-
-      qs.forEach(q => {
-        const picked = ans[q.drillId];
-        const isStatic = q.sourceKind !== 'wrong';
-        if (isStatic) staticTotal++;
-        else wrongRetried++;
-
-        if (picked === undefined) skipped++;
-        else if (picked === q.correct_answer) {
-          correct++;
-          if (isStatic) staticCorrect++;
-          else wrongRecovered++;
-        } else wrong++;
-      });
-
-      const elapsedSec = Math.min(state.drillConfig.durationSec, state.drillConfig.durationSec - state.drill.remainingSec);
-      const accuracy = (correct + wrong) > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
-
-      const summary = {
-        date: new Date().toISOString(),
-        total: qs.length,
-        correct, wrong, skipped, accuracy,
-        elapsedSec,
-        durationSec: state.drillConfig.durationSec,
-        timedOut: !!timedOut,
-        wrongRetried, wrongRecovered,
-        staticTotal, staticCorrect,
-        mix: state.drillConfig.mix
-      };
-
-      state.drill.active = false;
-      state.drill.finished = true;
-      state.drill.summary = summary;
-      state.mode = 'practice';
-
-      const hist = getDrillHistory();
-      hist.unshift(summary);
-      saveDrillHistory(hist);
-
-      switchView('drill', true);
-      renderDrillResults();
-      if (timedOut) showToast('Time is up! Drill auto-submitted.');
     }
 
     // ==================== VIEW SWITCHING ====================
     function switchView(viewName, skipSave) {
       state.view = viewName;
       const isQuiz = viewName === 'quiz';
-      const isDrillActive = isQuiz && state.mode === 'drill';
 
       $('homeHeader').classList.toggle('hidden', isQuiz);
       $('quizHeader').classList.toggle('hidden', !isQuiz);
       $('quizBottomBar').classList.toggle('hidden', !isQuiz);
-
-      $('drillTimerPill').classList.toggle('hidden', !isDrillActive);
-      $('drillFinishHeaderBtn').classList.toggle('hidden', !isDrillActive);
-      $('toggleFiltersBtn').classList.toggle('hidden', isDrillActive);
-      $('bottomBookmarkBtn').classList.toggle('hidden', isDrillActive);
 
       const mainEl = $('mainContainer');
       mainEl.className = isQuiz
@@ -2254,32 +1485,19 @@
 
       $('view-home').classList.toggle('hidden', viewName !== 'home');
       $('view-quiz').classList.toggle('hidden', viewName !== 'quiz');
-      $('view-drill').classList.toggle('hidden', viewName !== 'drill');
       $('view-analysis').classList.toggle('hidden', viewName !== 'analysis');
 
       const activeCls = 'px-3 py-1 rounded-lg text-xs font-semibold transition-all bg-white dark:bg-zinc-800 text-zinc-900 dark:text-white shadow-xs';
       const idleCls = 'px-3 py-1 rounded-lg text-xs font-semibold transition-all text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100';
       $('navHomeBtn').className = viewName === 'home' ? activeCls : idleCls;
-      $('navDrillBtn').className = (viewName === 'drill' ? activeCls : idleCls) + ' inline-flex items-center gap-1.5';
       $('navAnalysisBtn').className = viewName === 'analysis' ? activeCls : idleCls;
 
       if (!isQuiz) {
         stopTimer();
-        stopDrillCountdown();
         closeGridDrawer();
         setFiltersOpen(false);
       }
       if (viewName === 'home') renderHome();
-      if (viewName === 'drill') {
-        if (state.drill.finished && state.drill.summary) {
-          $('drillSetupContainer').classList.add('hidden');
-          $('drillResultContainer').classList.remove('hidden');
-        } else {
-          $('drillSetupContainer').classList.remove('hidden');
-          $('drillResultContainer').classList.add('hidden');
-          renderDrillSetup();
-        }
-      }
       if (viewName === 'analysis') renderAnalysis();
       if (!skipSave) saveSessionState();
       window.scrollTo({ top: 0, behavior: 'instant' });
@@ -2317,11 +1535,7 @@
       const grid = $('sectionCardsGrid');
       let grandTotal = 0, grandAttempted = 0;
 
-      const wrongPoolCt = collectWrongQuestions('ALL').length;
-      const staticPoolCt = generateStaticFactPool('ALL').length;
-      $('homeDrillPoolChip').textContent = (wrongPoolCt + staticPoolCt) > 0
-        ? (wrongPoolCt + ' wrong · ' + staticPoolCt + ' facts')
-        : 'Load JSON to unlock';
+
 
       grid.innerHTML = SECTIONS.map((sec, idx) => {
         const status = state.availability[sec.id] || 'loading';
@@ -2374,7 +1588,7 @@
                 </div>
               ` : `
                 <p class="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
-                  Place <code class="font-mono text-zinc-700 dark:text-zinc-300">${sec.file}</code> beside <code class="font-mono text-zinc-700 dark:text-zinc-300">index.html</code> or load it directly from your device.
+                  Will activate automatically once <code class="font-mono text-zinc-700 dark:text-zinc-300">${sec.file}</code> is published to the repository.
                 </p>
               `}
             </div>
@@ -2390,9 +1604,9 @@
                   </svg>
                 </button>
               ` : `
-                <button type="button" data-upload-slot="${sec.id}" class="flex-1 py-2 px-3 rounded-xl border border-zinc-200 dark:border-zinc-700 hover:bg-zinc-50 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-200 text-xs font-semibold transition-colors">
-                  Upload ${sec.file}
-                </button>
+                <div class="flex-1 py-2 px-3 rounded-xl border border-dashed border-zinc-200 dark:border-zinc-800 text-center text-zinc-400 text-xs font-medium">
+                  Coming Soon
+                </div>
               `}
             </div>
           </div>
@@ -2402,9 +1616,6 @@
       $('homeTotalSummary').textContent = grandTotal ? (grandAttempted + ' / ' + grandTotal + ' answered across loaded sections') : 'No JSON banks loaded yet';
 
       grid.querySelectorAll('[data-open-sec]').forEach(btn => btn.addEventListener('click', () => openSection(btn.dataset.openSec)));
-      grid.querySelectorAll('[data-upload-slot]').forEach(btn => {
-        btn.addEventListener('click', () => { state.uploadTargetSlot = btn.dataset.uploadSlot; $('slotJsonUpload').click(); });
-      });
       grid.querySelectorAll('[data-reset-sec]').forEach(btn => {
         btn.addEventListener('click', () => {
           const sec = SECTIONS.find(s => s.id === btn.dataset.resetSec);
@@ -2425,7 +1636,7 @@
       if (!sec) return;
       if (!state.datasets[secId]) await probeSection(sec);
       if (!state.datasets[secId]) {
-        showToast('Could not find ' + sec.file + '. Upload it using "Upload ' + sec.file + '".');
+        showToast(sec.file + ' is not published in the repository yet.');
         return;
       }
 
@@ -2468,32 +1679,6 @@
       startTimer();
       renderQuiz();
       saveSessionState();
-    }
-
-    function openDemoPreview() {
-      const ds = normalizeDataset(DEMO_DATASET, 'Sample Preview', 'demo');
-      state.datasets['demo'] = ds;
-      state.mode = 'practice';
-      state.moduleId = 'demo';
-      state.metadata = ds.metadata;
-      state.allQuestions = ds.questions;
-      state.progress = getSectionProgress('demo');
-      state.categoryFilter = 'ALL';
-      state.statusFilter = 'ALL';
-      state.searchFilter = '';
-
-      $('quizSectionTitle').textContent = 'Sample Preview (Oct 2026)';
-      $('quizSectionMeta').textContent = ds.questions.length + ' Questions · Merged Schema';
-      const cats = Array.from(new Set(ds.questions.map(q => q.category)));
-      $('categoryFilter').innerHTML = '<option value="ALL">All Themes (' + ds.questions.length + ')</option>' +
-        cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
-      $('statusFilter').value = 'ALL';
-      $('searchFilter').value = '';
-      setFiltersOpen(false);
-      applyQuizFilters(true);
-      switchView('quiz', true);
-      startTimer();
-      renderQuiz();
     }
 
     function applyQuizFilters(resetIdx) {
@@ -2547,15 +1732,6 @@
     }
 
     function selectAnswer(q, letter) {
-      if (state.mode === 'drill') {
-        const isInstant = state.drillConfig.feedback === 'instant';
-        if (isInstant && state.drill.answers[q.drillId] !== undefined) return;
-        state.drill.answers[q.drillId] = letter;
-        state.justAnsweredId = q.drillId;
-        renderQuiz();
-        return;
-      }
-
       if (state.progress.answers[q.id] !== undefined) return;
       state.progress.answers[q.id] = letter;
       state.justAnsweredId = q.id;
@@ -2574,11 +1750,10 @@
 
     // ==================== RENDER QUESTION STAGE ====================
     function renderQuiz() {
-      const isDrill = state.mode === 'drill';
       const list = state.filteredQuestions;
       const stage = $('questionSwipeArea');
 
-      if (!isDrill) {
+      {
         const totalAll = state.allQuestions.length;
         let corrAll = 0, wrongAll = 0;
         state.allQuestions.forEach(q => {
@@ -2621,81 +1796,6 @@
       state.navAnim = '';
       stage.classList.remove('anim-next', 'anim-prev');
       if (animCls) { void stage.offsetWidth; stage.classList.add(animCls); }
-
-      if (isDrill) {
-        const picked = state.drill.answers[q.drillId];
-        const isInstant = state.drillConfig.feedback === 'instant';
-        const showFeedback = isInstant && picked !== undefined;
-        const justNow = state.justAnsweredId === q.drillId;
-        state.justAnsweredId = null;
-
-        const optKeys = Object.keys(q.options || {}).filter(k => q.options[k]);
-        const optsHtml = optKeys.map(letter => {
-          const isChosen = picked === letter;
-          const isCorrect = letter === q.correct_answer;
-          let cls = 'border-zinc-200/90 dark:border-zinc-800 bg-white dark:bg-zinc-900/60 hover:border-zinc-400 dark:hover:border-zinc-600 cursor-pointer';
-          let badgeCls = 'bg-zinc-100 dark:bg-zinc-800 text-zinc-600 dark:text-zinc-300';
-          let fx = '';
-
-          if (showFeedback) {
-            cls = 'border-zinc-200/60 dark:border-zinc-800/60 opacity-65 cursor-default';
-            if (isCorrect) {
-              cls = 'border-emerald-500 bg-emerald-50/70 dark:bg-emerald-950/35 opacity-100 cursor-default';
-              badgeCls = 'bg-emerald-600 text-white';
-              if (justNow && isChosen) fx = 'anim-correct';
-            } else if (isChosen && !isCorrect) {
-              cls = 'border-rose-500 bg-rose-50/70 dark:bg-rose-950/35 opacity-100 cursor-default';
-              badgeCls = 'bg-rose-600 text-white';
-              if (justNow) fx = 'anim-wrong';
-            }
-          } else if (!isInstant && isChosen) {
-            cls = 'border-indigo-500 bg-indigo-50/60 dark:bg-indigo-950/40 cursor-pointer';
-            badgeCls = 'bg-indigo-600 text-white';
-          }
-
-          return `
-            <button type="button" data-opt="${letter}" ${showFeedback ? 'disabled' : ''} class="opt-btn w-full text-left px-3.5 py-3 rounded-xl border flex items-start gap-3 focus:outline-none ${cls} ${fx}">
-              <span class="w-6 h-6 shrink-0 rounded-md font-mono text-xs font-bold flex items-center justify-center mt-0.5 ${badgeCls}">${letter}</span>
-              <span class="opt-text text-zinc-800 dark:text-zinc-100">${esc(q.options[letter])}</span>
-            </button>
-          `;
-        }).join('');
-
-        const answeredCount = Object.keys(state.drill.answers).length;
-        $('quizSectionMeta').textContent = 'Q' + (idx + 1) + '/' + list.length + ' · ' + q.tag + ' · ' + q.sourceLabel;
-
-        stage.innerHTML = `
-          <div>${formatStemHTML(q.stem, 'Q' + (idx + 1) + '.')}</div>
-          <div class="space-y-2.5">${optsHtml}</div>
-
-          ${showFeedback ? `
-            <div class="pt-4 mt-2 border-t border-zinc-200 dark:border-zinc-800 space-y-2.5 ${justNow ? 'anim-reveal' : ''}">
-              <div class="flex items-center justify-between gap-2">
-                <span class="text-xs font-bold ${picked === q.correct_answer ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">
-                  ${picked === q.correct_answer ? '&check; Correct Recall' : '&times; Correct Answer: Option ' + esc(q.correct_answer)}
-                </span>
-                <span class="text-[11px] font-mono text-zinc-400">${answeredCount}/${list.length} done</span>
-              </div>
-              ${renderPointsListHTML(q.reason || q.static_gk)}
-              ${(q.data_tables && q.data_tables.length) ? renderDataTablesHTML(q.data_tables) : ''}
-            </div>
-          ` : ''}
-
-          ${idx === list.length - 1 ? `
-            <div class="pt-2 flex justify-end">
-              <button id="finishDrillInlineBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold transition-colors">
-                Finish &amp; View Drill Report (${answeredCount}/${list.length})
-              </button>
-            </div>
-          ` : ''}
-        `;
-
-        stage.querySelectorAll('[data-opt]').forEach(btn => btn.addEventListener('click', () => selectAnswer(q, btn.dataset.opt)));
-        const finBtn = $('finishDrillInlineBtn');
-        if (finBtn) finBtn.addEventListener('click', () => finishDrill(false));
-        if (!$('gridDrawerBackdrop').classList.contains('hidden')) renderGridDrawer();
-        return;
-      }
 
       // PRACTICE MODE
       const picked = state.progress.answers[q.id];
@@ -2848,7 +1948,7 @@
         <div class="space-y-4">
           ${q.static_gk ? `
             <div class="space-y-2">
-              <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Static GK Facts (Used in Recall Drills)</span>
+              <span class="text-[11px] font-mono font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Static GK Facts</span>
               ${renderPointsListHTML(q.static_gk)}
             </div>
           ` : ''}
@@ -2982,242 +2082,6 @@
       `;
     }
 
-    // ==================== DRILL SETUP & RESULTS ====================
-    function renderDrillSetup() {
-      const cfg = state.drillConfig;
-      const wrongCt = collectWrongQuestions(cfg.scope).length;
-      const staticCt = generateStaticFactPool(cfg.scope).length;
-      const subBonusCt = collectSubPartBonusPool(cfg.scope).length;
-      const totalAvailable = wrongCt + staticCt + subBonusCt;
-      const readySections = SECTIONS.filter(s => !!state.datasets[s.id]);
-
-      const pillBtn = (active) => active
-        ? 'px-3 py-2 rounded-xl border border-zinc-900 dark:border-white bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-bold transition-all'
-        : 'px-3 py-2 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900 text-zinc-600 dark:text-zinc-300 hover:border-zinc-400 dark:hover:border-zinc-600 text-xs font-semibold transition-all';
-
-      $('drillSetupContainer').innerHTML = `
-        <div class="bg-white dark:bg-zinc-900/75 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-5 sm:p-7 space-y-6">
-          <div class="flex flex-wrap items-start justify-between gap-4">
-            <div class="space-y-1">
-              <div class="inline-flex items-center gap-2 text-[11px] font-mono uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
-                <span>Timed Active Recall</span>
-                <span>&bull;</span>
-                <span>25 Qs / 8 Min Standard</span>
-              </div>
-              <h1 class="text-2xl font-extrabold tracking-tight text-zinc-900 dark:text-white">Static Facts &amp; Mistakes Drill</h1>
-              <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400 max-w-xl leading-relaxed">
-                Randomly generates fresh questions from <strong class="text-zinc-800 dark:text-zinc-200">Static GK facts</strong> (Acts, sections, institutions, figures, definitions) and mixes them with your <strong class="text-zinc-800 dark:text-zinc-200">wrong answers</strong>.
-              </p>
-            </div>
-            <div class="text-right font-mono">
-              <div class="text-2xl font-extrabold text-zinc-900 dark:text-white">${cfg.count} Qs</div>
-              <div class="text-xs text-zinc-500">${formatMinSec(cfg.durationSec)} timer</div>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-3 gap-3">
-            <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-950/70 border border-zinc-200/70 dark:border-zinc-800">
-              <div class="text-[11px] text-zinc-500">Wrong Answers</div>
-              <div class="text-xl font-extrabold font-mono text-rose-600 dark:text-rose-400 mt-0.5">${wrongCt}</div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-950/70 border border-zinc-200/70 dark:border-zinc-800">
-              <div class="text-[11px] text-zinc-500">Static GK Prompts</div>
-              <div class="text-xl font-extrabold font-mono text-indigo-600 dark:text-indigo-400 mt-0.5">${staticCt}</div>
-            </div>
-            <div class="p-3.5 rounded-xl bg-zinc-50 dark:bg-zinc-950/70 border border-zinc-200/70 dark:border-zinc-800">
-              <div class="text-[11px] text-zinc-500">Loaded Banks</div>
-              <div class="text-xl font-extrabold font-mono text-zinc-900 dark:text-white mt-0.5">${readySections.length} / ${SECTIONS.length}</div>
-            </div>
-          </div>
-
-          <div class="space-y-2">
-            <label class="text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-400">Question Source Mix</label>
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
-              <button type="button" data-drill-mix="smart" class="${pillBtn(cfg.mix === 'smart')} text-left">
-                <div>Smart Mix</div>
-                <div class="text-[10px] opacity-75 font-normal mt-0.5">Wrong answers + Static facts</div>
-              </button>
-              <button type="button" data-drill-mix="static" class="${pillBtn(cfg.mix === 'static')} text-left">
-                <div>Static Facts Only</div>
-                <div class="text-[10px] opacity-75 font-normal mt-0.5">Freshly generated GK recall</div>
-              </button>
-              <button type="button" data-drill-mix="wrong" class="${pillBtn(cfg.mix === 'wrong')} text-left">
-                <div>Wrong Answers First</div>
-                <div class="text-[10px] opacity-75 font-normal mt-0.5">Prioritize all past mistakes</div>
-              </button>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="space-y-2">
-              <label class="text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-400">Section Scope</label>
-              <select id="drillScopeSelect" class="w-full text-xs font-semibold bg-zinc-50 dark:bg-zinc-950 border border-zinc-200 dark:border-zinc-800 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-indigo-500/40">
-                <option value="ALL" ${cfg.scope === 'ALL' ? 'selected' : ''}>All Loaded Sections</option>
-                ${SECTIONS.map(s => `<option value="${s.id}" ${cfg.scope === s.id ? 'selected' : ''} ${!state.datasets[s.id] ? 'disabled' : ''}>${s.title}${state.datasets[s.id] ? '' : ' (Not loaded)'}</option>`).join('')}
-              </select>
-            </div>
-
-            <div class="space-y-2">
-              <label class="text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-400">Feedback Style</label>
-              <div class="grid grid-cols-2 gap-2">
-                <button type="button" data-drill-fb="instant" class="${pillBtn(cfg.feedback === 'instant')}">Instant Recall</button>
-                <button type="button" data-drill-fb="exam" class="${pillBtn(cfg.feedback === 'exam')}">Exam Mode</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="space-y-2">
-            <label class="text-[11px] font-mono font-bold uppercase tracking-wider text-zinc-400">Drill Format</label>
-            <div class="flex flex-wrap gap-2">
-              <button type="button" data-drill-preset="25:480" class="${pillBtn(cfg.count === 25 && cfg.durationSec === 480)}">25 Qs · 8 min (Default)</button>
-              <button type="button" data-drill-preset="15:300" class="${pillBtn(cfg.count === 15 && cfg.durationSec === 300)}">15 Qs · 5 min</button>
-              <button type="button" data-drill-preset="10:180" class="${pillBtn(cfg.count === 10 && cfg.durationSec === 180)}">10 Qs · 3 min</button>
-            </div>
-          </div>
-
-          ${totalAvailable === 0 ? `
-            <div class="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-900/60 text-xs text-amber-800 dark:text-amber-300 flex flex-wrap items-center justify-between gap-2">
-              <span>No JSON banks are loaded yet. Load <code>1.json</code>–<code>4.json</code>, <code>10.json</code>, or the built-in Sample Preview to test drills right now.</span>
-              <button id="drillLoadDemoBtn" type="button" class="px-3 py-1.5 rounded-lg bg-amber-600 text-white font-semibold">Load Sample</button>
-            </div>
-          ` : ''}
-
-          <div class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-zinc-100 dark:border-zinc-800">
-            <span class="text-xs text-zinc-500">
-              ${totalAvailable > 0 ? Math.min(cfg.count, totalAvailable) + ' questions ready for this drill.' : 'Load data to begin.'}
-            </span>
-            <button id="launchDrillNowBtn" type="button" ${totalAvailable === 0 ? 'disabled' : ''} class="px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed text-white text-sm font-bold transition-all active:scale-[0.99]">
-              Start ${Math.min(cfg.count, totalAvailable || cfg.count)}-Question Drill &rarr;
-            </button>
-          </div>
-        </div>
-      `;
-
-      const root = $('drillSetupContainer');
-      root.querySelectorAll('[data-drill-mix]').forEach(b => b.addEventListener('click', () => { state.drillConfig.mix = b.dataset.drillMix; renderDrillSetup(); }));
-      root.querySelectorAll('[data-drill-fb]').forEach(b => b.addEventListener('click', () => { state.drillConfig.feedback = b.dataset.drillFb; renderDrillSetup(); }));
-      root.querySelectorAll('[data-drill-preset]').forEach(b => b.addEventListener('click', () => {
-        const [c, d] = b.dataset.drillPreset.split(':').map(Number);
-        state.drillConfig.count = c; state.drillConfig.durationSec = d; renderDrillSetup();
-      }));
-      const scopeSel = $('drillScopeSelect');
-      if (scopeSel) scopeSel.addEventListener('change', (e) => { state.drillConfig.scope = e.target.value; renderDrillSetup(); });
-      const demoBtn = $('drillLoadDemoBtn');
-      if (demoBtn) demoBtn.addEventListener('click', () => {
-        state.datasets['demo'] = normalizeDataset(DEMO_DATASET, 'Sample Preview', 'demo');
-        renderDrillSetup();
-        showToast('Sample dataset loaded for drill!');
-      });
-      const launchBtn = $('launchDrillNowBtn');
-      if (launchBtn) launchBtn.addEventListener('click', startDrill);
-    }
-
-    function renderDrillResults() {
-      const s = state.drill.summary;
-      const qs = state.drill.questions;
-      const ans = state.drill.answers;
-      if (!s) return;
-
-      const circ = 2 * Math.PI * 36;
-      const offset = circ - (s.accuracy / 100) * circ;
-
-      $('drillSetupContainer').classList.add('hidden');
-      const box = $('drillResultContainer');
-      box.classList.remove('hidden');
-
-      box.innerHTML = `
-        <div class="bg-white dark:bg-zinc-900/75 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-6 space-y-6 anim-reveal">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div class="flex items-center gap-4">
-              <div class="relative w-20 h-20 shrink-0">
-                <svg class="w-20 h-20 -rotate-90" viewBox="0 0 84 84">
-                  <circle cx="42" cy="42" r="36" fill="none" stroke-width="6" class="stroke-zinc-100 dark:stroke-zinc-800" />
-                  <circle cx="42" cy="42" r="36" fill="none" stroke-width="6" stroke-linecap="round"
-                    class="ring-progress ${s.accuracy >= 70 ? 'stroke-emerald-500' : (s.accuracy >= 45 ? 'stroke-amber-500' : 'stroke-rose-500')}"
-                    stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}" />
-                </svg>
-                <div class="absolute inset-0 flex items-center justify-center font-mono text-base font-extrabold text-zinc-900 dark:text-white">${s.accuracy}%</div>
-              </div>
-              <div>
-                <div class="text-[11px] font-mono uppercase tracking-wider text-zinc-400">${s.timedOut ? 'Time Expired' : 'Drill Completed'}</div>
-                <h2 class="text-2xl font-extrabold text-zinc-900 dark:text-white">${s.correct} / ${s.total} Correct</h2>
-                <p class="text-xs text-zinc-500 mt-0.5">Completed in <span class="font-mono font-semibold text-zinc-700 dark:text-zinc-300">${formatMinSec(s.elapsedSec)}</span> of ${formatMinSec(s.durationSec)}</p>
-              </div>
-            </div>
-
-            <div class="flex flex-wrap gap-2">
-              <button id="drillNewFreshBtn" type="button" class="px-4 py-2 rounded-xl bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 text-xs font-bold hover:opacity-90">
-                New 25-Q Drill
-              </button>
-              <button id="drillBackSetupBtn" type="button" class="px-4 py-2 rounded-xl border border-zinc-200 dark:border-zinc-700 text-xs font-semibold text-zinc-700 dark:text-zinc-200 hover:bg-zinc-50 dark:hover:bg-zinc-800">
-                Change Settings
-              </button>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <div class="p-3 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30">
-              <div class="text-[11px] text-zinc-500">Correct</div>
-              <div class="text-lg font-extrabold font-mono text-emerald-600 dark:text-emerald-400">${s.correct}</div>
-            </div>
-            <div class="p-3 rounded-xl bg-rose-50/70 dark:bg-rose-950/30">
-              <div class="text-[11px] text-zinc-500">Wrong</div>
-              <div class="text-lg font-extrabold font-mono text-rose-600 dark:text-rose-400">${s.wrong}</div>
-            </div>
-            <div class="p-3 rounded-xl bg-zinc-100 dark:bg-zinc-800/80">
-              <div class="text-[11px] text-zinc-500">Skipped</div>
-              <div class="text-lg font-extrabold font-mono text-zinc-700 dark:text-zinc-200">${s.skipped}</div>
-            </div>
-            <div class="p-3 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30">
-              <div class="text-[11px] text-zinc-500">Mistakes Recovered</div>
-              <div class="text-lg font-extrabold font-mono text-indigo-600 dark:text-indigo-400">${s.wrongRetried ? (s.wrongRecovered + '/' + s.wrongRetried) : '—'}</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="space-y-3">
-          <h3 class="text-xs font-mono font-bold uppercase tracking-wider text-zinc-500 px-1">Point-by-Point Drill Review</h3>
-          ${qs.map((q, i) => {
-            const p = ans[q.drillId];
-            const ok = p === q.correct_answer;
-            const statusPill = p === undefined
-              ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-zinc-100 dark:bg-zinc-800 text-zinc-500">Skipped</span>'
-              : (ok
-                ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">&check; Correct</span>'
-                : '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300">&times; Picked ' + esc(p) + '</span>');
-            return `
-              <div class="bg-white dark:bg-zinc-900/75 rounded-2xl border border-zinc-200/80 dark:border-zinc-800 p-4 space-y-2.5">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex items-center gap-2">
-                    <span class="font-mono text-xs font-bold text-zinc-900 dark:text-white">#${i + 1}</span>
-                    <span class="text-[11px] text-zinc-500">${esc(q.tag)} · ${esc(q.sourceLabel)}</span>
-                  </div>
-                  ${statusPill}
-                </div>
-                <div class="text-sm">${formatStemHTML(q.stem)}</div>
-                <div class="text-xs font-semibold text-emerald-700 dark:text-emerald-400">
-                  Correct: Option ${esc(q.correct_answer)} — ${esc(q.answer_text || (q.options && q.options[q.correct_answer]))}
-                </div>
-                <div class="pt-1 border-t border-zinc-100 dark:border-zinc-800 space-y-2.5">
-                  ${renderPointsListHTML(q.reason || q.static_gk)}
-                  ${(q.data_tables && q.data_tables.length) ? renderDataTablesHTML(q.data_tables) : ''}
-                </div>
-              </div>
-            `;
-          }).join('')}
-        </div>
-      `;
-
-      $('drillNewFreshBtn').addEventListener('click', startDrill);
-      $('drillBackSetupBtn').addEventListener('click', () => {
-        state.drill.finished = false;
-        state.drill.summary = null;
-        $('drillResultContainer').classList.add('hidden');
-        $('drillSetupContainer').classList.remove('hidden');
-        renderDrillSetup();
-      });
-    }
-
     // ==================== OVERALL ANALYSIS ====================
     function renderAnalysis() {
       let total = 0, correct = 0, wrong = 0, saved = 0;
@@ -3332,45 +2196,6 @@
         });
       });
 
-      const history = getDrillHistory();
-      $('analysisDrillHistoryCard').innerHTML = `
-        <div class="flex items-center justify-between">
-          <h2 class="text-sm font-bold text-zinc-900 dark:text-white">Recent Recall Drills</h2>
-          <span class="text-[11px] font-mono text-zinc-400">${history.length} logged</span>
-        </div>
-        ${history.length ? `
-          <div class="overflow-x-auto">
-            <table class="w-full text-xs text-left">
-              <thead class="text-[11px] font-mono uppercase text-zinc-400 border-b border-zinc-200 dark:border-zinc-800">
-                <tr>
-                  <th class="py-2 pr-3">Date</th>
-                  <th class="py-2 px-2">Mode</th>
-                  <th class="py-2 px-2 text-center">Score</th>
-                  <th class="py-2 px-2 text-center">Accuracy</th>
-                  <th class="py-2 px-2 text-center">Recovered</th>
-                  <th class="py-2 pl-2 text-right">Time</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${history.slice(0, 8).map(h => {
-                  const d = new Date(h.date);
-                  const dStr = d.toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) + ' ' + d.toLocaleTimeString(undefined, { hour: '2-digit', minute: '2-digit' });
-                  return `
-                    <tr class="border-b border-zinc-100 dark:border-zinc-800/70">
-                      <td class="py-2.5 pr-3 text-zinc-600 dark:text-zinc-300">${esc(dStr)}</td>
-                      <td class="py-2.5 px-2 font-medium capitalize text-zinc-800 dark:text-zinc-200">${esc(h.mix)}</td>
-                      <td class="py-2.5 px-2 text-center font-mono font-bold text-zinc-900 dark:text-white">${h.correct}/${h.total}</td>
-                      <td class="py-2.5 px-2 text-center font-mono font-bold ${h.accuracy >= 70 ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}">${h.accuracy}%</td>
-                      <td class="py-2.5 px-2 text-center font-mono text-zinc-500">${h.wrongRetried ? (h.wrongRecovered + '/' + h.wrongRetried) : '—'}</td>
-                      <td class="py-2.5 pl-2 text-right font-mono text-zinc-500">${formatMinSec(h.elapsedSec)}</td>
-                    </tr>
-                  `;
-                }).join('')}
-              </tbody>
-            </table>
-          </div>
-        ` : `<p class="text-xs text-zinc-500">Complete your first 25-question Recall Drill to track speed and retention over time.</p>`}
-      `;
     }
 
     // ==================== QUESTION GRID DRAWER ====================
@@ -3382,36 +2207,31 @@
     }
 
     function renderGridDrawer() {
-      const isDrill = state.mode === 'drill';
       const list = state.filteredQuestions;
-      let corr = 0, wrong = 0, left = 0, marked = 0;
+      let corr = 0, wrong = 0, left = 0;
 
       list.forEach(q => {
-        const p = isDrill ? state.drill.answers[q.drillId] : state.progress.answers[q.id];
+        const p = state.progress.answers[q.id];
         if (p === undefined) left++;
-        else if (isDrill && state.drillConfig.feedback === 'exam') marked++;
         else if (p === q.correct_answer) corr++;
         else wrong++;
       });
 
       $('gridDrawerSub').textContent = list.length + ' questions in current session';
-      $('gridDrawerStats').innerHTML = (isDrill && state.drillConfig.feedback === 'exam')
-        ? `<span class="font-semibold text-indigo-600">Answered: ${marked}</span><span class="font-semibold text-zinc-500">Left: ${left}</span>`
-        : `
-          <span class="font-semibold text-emerald-600 dark:text-emerald-400">&check; ${corr}</span>
-          <span class="font-semibold text-rose-600 dark:text-rose-400">&times; ${wrong}</span>
-          <span class="font-semibold text-zinc-500">Left ${left}</span>
-        `;
+      $('gridDrawerStats').innerHTML = `
+        <span class="font-semibold text-emerald-600 dark:text-emerald-400">&check; ${corr}</span>
+        <span class="font-semibold text-rose-600 dark:text-rose-400">&times; ${wrong}</span>
+        <span class="font-semibold text-zinc-500">Left ${left}</span>
+      `;
 
       $('gridDrawerNumbers').innerHTML = list.map((q, i) => {
-        const p = isDrill ? state.drill.answers[q.drillId] : state.progress.answers[q.id];
+        const p = state.progress.answers[q.id];
         let cls = 'bg-zinc-100 dark:bg-zinc-900 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-800';
         if (p !== undefined) {
-          if (isDrill && state.drillConfig.feedback === 'exam') cls = 'bg-indigo-600 text-white';
-          else cls = (p === q.correct_answer) ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
+          cls = (p === q.correct_answer) ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
         }
         const ring = i === state.currentIndex ? 'ring-2 ring-zinc-900 dark:ring-white ring-offset-2 dark:ring-offset-zinc-950' : '';
-        const bmDot = (!isDrill && state.progress.bookmarks[q.id]) ? '<span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-400"></span>' : '';
+        const bmDot = state.progress.bookmarks[q.id] ? '<span class="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-400"></span>' : '';
         return `<button type="button" data-jump-idx="${i}" class="relative h-9 rounded-lg font-mono text-xs font-bold transition-all ${cls} ${ring}">${i + 1}${bmDot}</button>`;
       }).join('');
 
@@ -3477,55 +2297,6 @@
       }
     }
 
-    function detectSlotFromFilename(name) {
-      const lower = name.toLowerCase();
-      const numM = lower.match(/^(10|[1-4])\.json$/);
-      if (numM) return numM[1];
-      if (lower.includes('10') || lower.includes('gk') || lower.includes('general') || lower.includes('static')) return '10';
-      if (lower.includes('oct')) return '1';
-      if (lower.includes('nov')) return '2';
-      if (lower.includes('dec')) return '3';
-      if (lower.includes('jan')) return '4';
-      return null;
-    }
-
-    function handleUploadedFiles(fileList, forcedSlot) {
-      const files = Array.from(fileList || []);
-      if (!files.length) return;
-      let loadedCount = 0;
-      let lastSecId = null;
-
-      files.forEach(file => {
-        const reader = new FileReader();
-        reader.onload = () => {
-          try {
-            const raw = JSON.parse(String(reader.result));
-            const targetId = forcedSlot || detectSlotFromFilename(file.name) || '1';
-            const sec = SECTIONS.find(s => s.id === targetId) || SECTIONS[0];
-            const ds = normalizeDataset(raw, sec.title, sec.id);
-            if (!ds.questions.length) throw new Error('No questions array found');
-
-            state.datasets[sec.id] = ds;
-            state.availability[sec.id] = 'ready';
-            const p = getSectionProgress(sec.id);
-            p.totalKnown = ds.questions.length;
-            saveSectionProgress(sec.id, p);
-
-            loadedCount++;
-            lastSecId = sec.id;
-            renderHome();
-            if (loadedCount === files.length) {
-              showToast('Loaded ' + ds.questions.length + ' Qs into ' + sec.title);
-              if (files.length === 1 && lastSecId && state.view === 'home') openSection(lastSecId);
-            }
-          } catch (err) {
-            showToast('Invalid JSON (' + file.name + '): ' + err.message);
-          }
-        };
-        reader.readAsText(file);
-      });
-    }
-
     function isSmallPhoneScreen() {
       return window.matchMedia('(max-width: 767px)').matches;
     }
@@ -3571,33 +2342,12 @@
 
       $('brandHomeBtn').addEventListener('click', () => switchView('home'));
       $('navHomeBtn').addEventListener('click', () => switchView('home'));
-      $('navDrillBtn').addEventListener('click', () => { state.drill.finished = false; state.drill.summary = null; switchView('drill'); });
       $('navAnalysisBtn').addEventListener('click', () => switchView('analysis'));
-      $('homeStartDrillBtn').addEventListener('click', () => { state.drill.finished = false; state.drill.summary = null; switchView('drill'); });
-      $('analysisStartDrillBtn').addEventListener('click', () => { state.drill.finished = false; state.drill.summary = null; switchView('drill'); });
-
-      $('quizHomeBtn').addEventListener('click', () => {
-        if (state.mode === 'drill' && state.drill.active) {
-          openConfirmModal(
-            'Exit Active Drill?',
-            'Your 8-minute recall drill is still running. Do you want to submit it now and view your score?',
-            'Submit & View Score',
-            () => { closeConfirmModal(); finishDrill(false); }
-          );
-          return;
-        }
-        switchView('home');
-      });
-
-      $('drillFinishHeaderBtn').addEventListener('click', () => {
-        const answered = Object.keys(state.drill.answers).length;
-        const total = state.drill.questions.length;
-        openConfirmModal(
-          'Submit Recall Drill?',
-          'You have answered ' + answered + ' of ' + total + ' questions with ' + formatMinSec(state.drill.remainingSec) + ' remaining.',
-          'Submit Drill',
-          () => { closeConfirmModal(); finishDrill(false); }
-        );
+      $('quizHomeBtn').addEventListener('click', () => switchView('home'));
+      $('refreshBanksBtn').addEventListener('click', async () => {
+        showToast('Syncing banks from repository...');
+        await probeAllSections();
+        showToast('Question banks synced.');
       });
 
       $('toggleFiltersBtn').addEventListener('click', () => setFiltersOpen(!state.filtersOpen));
@@ -3617,14 +2367,10 @@
       $('resetAllProgressBtn').addEventListener('click', () => {
         openConfirmModal(
           'Reset All Progress?',
-          'This clears saved answers, sub-parts, bookmarks, and drill history across October, November, December, January, and General Knowledge.',
+          'This clears saved answers, sub-parts, and bookmarks across October, November, December, January, and General Knowledge.',
           'Reset Everything',
           () => {
             SECTIONS.forEach(s => removeStore('prog_' + s.id));
-            removeStore('prog_demo');
-            removeStore('drill_history');
-            removeStore('recent_drill_keys');
-            state.recentDrillKeys = [];
             closeConfirmModal();
             renderHome();
             showToast('All progress reset.');
@@ -3635,11 +2381,6 @@
       $('confirmCancelBtn').addEventListener('click', closeConfirmModal);
       $('confirmModal').addEventListener('click', (e) => { if (e.target.id === 'confirmModal') closeConfirmModal(); });
       $('confirmOkBtn').addEventListener('click', () => { if (typeof state.pendingConfirm === 'function') state.pendingConfirm(); });
-
-      $('manualJsonUpload').addEventListener('change', (e) => { handleUploadedFiles(e.target.files, null); e.target.value = ''; });
-      $('slotJsonUpload').addEventListener('change', (e) => { handleUploadedFiles(e.target.files, state.uploadTargetSlot); state.uploadTargetSlot = null; e.target.value = ''; });
-
-      $('tryDemoBtn').addEventListener('click', openDemoPreview);
 
       $('categoryFilter').addEventListener('change', (e) => { state.categoryFilter = e.target.value; applyQuizFilters(true); renderQuiz(); saveSessionState(); });
       $('statusFilter').addEventListener('change', (e) => { state.statusFilter = e.target.value; applyQuizFilters(true); renderQuiz(); saveSessionState(); });
@@ -3673,7 +2414,7 @@
         else if (e.key === 'ArrowLeft') goPrevQuestion();
         else if (e.key === 'g' || e.key === 'G') toggleGridDrawer();
         else if ((e.key === 'b' || e.key === 'B') && state.mode !== 'drill') $('bottomBookmarkBtn').click();
-        else if (e.key === 'Escape') { closeGridDrawer(); setFiltersOpen(false); }
+        else if (e.key === 'Escape') { closeGridDrawer(); closePaletteModal(); setFiltersOpen(false); }
         else if (e.key >= '1' && e.key <= '4') {
           const pick = ['A', 'B', 'C', 'D'][Number(e.key) - 1];
           const q = state.filteredQuestions[state.currentIndex];
